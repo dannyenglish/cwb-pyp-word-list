@@ -501,8 +501,7 @@
       $("#search-clear").hidden = !state.query;
       clearTimeout(timer);
       timer = setTimeout(() => {
-        if (location.hash.startsWith("#/c/")) filterCurrent();
-        else if (state.query.length >= 1) globalSearch(state.query);
+        if (state.query.length >= 1) globalSearch(state.query);
         else route();
       }, 220);
     });
