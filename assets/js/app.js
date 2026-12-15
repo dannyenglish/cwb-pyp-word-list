@@ -273,9 +273,8 @@
     if (total === 0) {
       $("#callout", c).innerHTML = `<div class="empty" style="margin-top:16px">
         <b>这个词表还没有录入单词。</b><br>
-        用 <a href="studio.html" style="color:var(--accent);font-weight:600">Word Studio</a>
-        粘贴词表 → 导出 JSON → 覆盖 <code>${esc(found.collection.file)}</code> 并提交，
-        页面就会自动更新。下面的分组结构可以先保留。
+        更新词表文件 <code>${esc(found.collection.file)}</code> 并提交后，页面就会自动更新。
+        下面的分组结构可以先保留。
       </div>`;
     }
 
@@ -467,7 +466,7 @@
     const results = index.filter((entry) => entry.searchText.includes(query));
 
     if (!results.length) {
-      box.innerHTML = `<div class="empty">没有找到匹配的词条。<br>试试更短的词，或到 <b>Word Studio</b> 把它加进词表。</div>`;
+      box.innerHTML = `<div class="empty">没有找到匹配的词条。<br>试试更短的词，或检查对应词表是否已收录。</div>`;
       return;
     }
     box.innerHTML = `<p class="page-sub" style="margin-bottom:10px">共 ${results.length} 条结果</p>`;
