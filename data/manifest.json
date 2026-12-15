@@ -46,16 +46,9 @@
     {
      "id": "fce",
      "title": "FCE",
-     "subtitle": "B2 First · official Cambridge/CEFR vocabulary list",
+     "subtitle": "B2 First · core vocabulary with original topic-based supplements",
      "file": "data/cambridge/fce.json",
-     "count": 569
-    },
-    {
-     "id": "fce-topics",
-     "title": "FCE Topic Vocabulary",
-     "subtitle": "Original B2-level supplementary vocabulary by topic",
-     "file": "data/cambridge/fce-topics.json",
-     "count": 96
+     "count": 665
     }
    ]
   },

@@ -1,7 +1,7 @@
 {
  "id": "fce",
  "title": "FCE",
- "subtitle": "B2 First · official Cambridge/CEFR vocabulary list",
+ "subtitle": "B2 First · core vocabulary with original topic-based supplements",
  "groups": [
   {
    "id": "a",
@@ -264,6 +264,48 @@
      "pos": "n",
      "zh": "代理人",
      "ex": ""
+    },
+    {
+     "en": "accommodation",
+     "pos": "n",
+     "zh": "住宿；住处",
+     "ex": ""
+    },
+    {
+     "en": "acquaintance",
+     "pos": "n",
+     "zh": "熟人",
+     "ex": ""
+    },
+    {
+     "en": "allergy",
+     "pos": "n",
+     "zh": "过敏；过敏症",
+     "ex": ""
+    },
+    {
+     "en": "assignment",
+     "pos": "n",
+     "zh": "作业；任务",
+     "ex": ""
+    },
+    {
+     "en": "apply for",
+     "pos": "phr v",
+     "zh": "申请；应聘",
+     "ex": ""
+    },
+    {
+     "en": "artificial intelligence",
+     "pos": "n",
+     "zh": "人工智能",
+     "ex": ""
+    },
+    {
+     "en": "auditorium",
+     "pos": "n",
+     "zh": "礼堂；观众席",
+     "ex": ""
     }
    ]
   },
@@ -449,6 +491,30 @@
      "en": "both",
      "pos": "n",
      "zh": "两者都",
+     "ex": ""
+    },
+    {
+     "en": "biodiversity",
+     "pos": "n",
+     "zh": "生物多样性",
+     "ex": ""
+    },
+    {
+     "en": "bond",
+     "pos": "n",
+     "zh": "纽带；情感联系",
+     "ex": ""
+    },
+    {
+     "en": "boarding pass",
+     "pos": "n",
+     "zh": "登机牌",
+     "ex": ""
+    },
+    {
+     "en": "balanced diet",
+     "pos": "n",
+     "zh": "均衡饮食",
      "ex": ""
     }
    ]
@@ -786,6 +852,66 @@
      "pos": "n",
      "zh": "完全地",
      "ex": ""
+    },
+    {
+     "en": "carbon footprint",
+     "pos": "n",
+     "zh": "碳足迹",
+     "ex": ""
+    },
+    {
+     "en": "compromise",
+     "pos": "n",
+     "zh": "妥协；折中办法",
+     "ex": ""
+    },
+    {
+     "en": "conflict",
+     "pos": "n",
+     "zh": "冲突；矛盾",
+     "ex": ""
+    },
+    {
+     "en": "considerate",
+     "pos": "adj",
+     "zh": "体贴的；为他人着想的",
+     "ex": ""
+    },
+    {
+     "en": "calorie",
+     "pos": "n",
+     "zh": "卡路里；热量单位",
+     "ex": ""
+    },
+    {
+     "en": "chronic",
+     "pos": "adj",
+     "zh": "慢性的",
+     "ex": ""
+    },
+    {
+     "en": "candidate",
+     "pos": "n",
+     "zh": "候选人；应试者",
+     "ex": ""
+    },
+    {
+     "en": "coursework",
+     "pos": "n",
+     "zh": "课程作业",
+     "ex": ""
+    },
+    {
+     "en": "critique",
+     "pos": "n",
+     "zh": "评论；评论文章",
+     "ex": ""
+    },
+    {
+     "en": "compete",
+     "pos": "v",
+     "zh": "竞争；参赛",
+     "ex": ""
     }
    ]
   },
@@ -936,6 +1062,42 @@
      "pos": "p",
      "zh": "职责；义务",
      "ex": "roster a roster is a list which gives details of the order in which different people have to do"
+    },
+    {
+     "en": "deforestation",
+     "pos": "n",
+     "zh": "森林砍伐",
+     "ex": ""
+    },
+    {
+     "en": "diagnosis",
+     "pos": "n",
+     "zh": "诊断；诊断结果",
+     "ex": ""
+    },
+    {
+     "en": "device",
+     "pos": "n",
+     "zh": "设备；装置",
+     "ex": ""
+    },
+    {
+     "en": "download",
+     "pos": "v",
+     "zh": "下载",
+     "ex": ""
+    },
+    {
+     "en": "data breach",
+     "pos": "n",
+     "zh": "数据泄露",
+     "ex": ""
+    },
+    {
+     "en": "documentary",
+     "pos": "n",
+     "zh": "纪录片",
+     "ex": ""
     }
    ]
   },
@@ -1049,6 +1211,48 @@
      "en": "exists",
      "pos": "n",
      "zh": "存在",
+     "ex": ""
+    },
+    {
+     "en": "ecosystem",
+     "pos": "n",
+     "zh": "生态系统",
+     "ex": ""
+    },
+    {
+     "en": "emissions",
+     "pos": "n",
+     "zh": "排放物；排放量",
+     "ex": ""
+    },
+    {
+     "en": "endangered species",
+     "pos": "n",
+     "zh": "濒危物种",
+     "ex": ""
+    },
+    {
+     "en": "excursion",
+     "pos": "n",
+     "zh": "短途旅行；远足",
+     "ex": ""
+    },
+    {
+     "en": "employee",
+     "pos": "n",
+     "zh": "雇员",
+     "ex": ""
+    },
+    {
+     "en": "exhibition",
+     "pos": "n",
+     "zh": "展览；展览会",
+     "ex": ""
+    },
+    {
+     "en": "entertaining",
+     "pos": "adj",
+     "zh": "有趣的；令人愉快的",
      "ex": ""
     }
    ]
@@ -1278,6 +1482,18 @@
      "pos": "n",
      "zh": "预测；预报",
      "ex": ""
+    },
+    {
+     "en": "fossil fuel",
+     "pos": "n",
+     "zh": "化石燃料",
+     "ex": ""
+    },
+    {
+     "en": "fare",
+     "pos": "n",
+     "zh": "交通票价",
+     "ex": ""
     }
    ]
   },
@@ -1386,6 +1602,18 @@
      "pos": "p",
      "zh": "的确",
      "ex": ""
+    },
+    {
+     "en": "greenhouse gas",
+     "pos": "n",
+     "zh": "温室气体",
+     "ex": ""
+    },
+    {
+     "en": "get along with",
+     "pos": "phr v",
+     "zh": "与……相处融洽",
+     "ex": ""
     }
    ]
   },
@@ -1463,6 +1691,18 @@
      "en": "hurt",
      "pos": "v",
      "zh": "伤害",
+     "ex": ""
+    },
+    {
+     "en": "habitat",
+     "pos": "n",
+     "zh": "栖息地",
+     "ex": ""
+    },
+    {
+     "en": "housing estate",
+     "pos": "n",
+     "zh": "住宅区",
      "ex": ""
     }
    ]
@@ -1638,6 +1878,24 @@
      "pos": "adj",
      "zh": "它",
      "ex": ""
+    },
+    {
+     "en": "itinerary",
+     "pos": "n",
+     "zh": "行程安排",
+     "ex": ""
+    },
+    {
+     "en": "ingredient",
+     "pos": "n",
+     "zh": "食材；成分",
+     "ex": ""
+    },
+    {
+     "en": "interview",
+     "pos": "n",
+     "zh": "面试；采访",
+     "ex": ""
     }
    ]
   },
@@ -1806,6 +2064,18 @@
      "pos": "p",
      "zh": "后者",
      "ex": ""
+    },
+    {
+     "en": "luggage",
+     "pos": "n",
+     "zh": "行李",
+     "ex": ""
+    },
+    {
+     "en": "log in",
+     "pos": "phr v",
+     "zh": "登录",
+     "ex": ""
     }
    ]
   },
@@ -1914,6 +2184,24 @@
      "pos": "n",
      "zh": "制成",
      "ex": ""
+    },
+    {
+     "en": "mortgage",
+     "pos": "n",
+     "zh": "按揭贷款",
+     "ex": ""
+    },
+    {
+     "en": "misunderstanding",
+     "pos": "n",
+     "zh": "误会；误解",
+     "ex": ""
+    },
+    {
+     "en": "matinee",
+     "pos": "n",
+     "zh": "日场演出；午后场次",
+     "ex": ""
     }
    ]
   },
@@ -1955,6 +2243,12 @@
      "en": "net",
      "pos": "n",
      "zh": "网",
+     "ex": ""
+    },
+    {
+     "en": "nutritious",
+     "pos": "adj",
+     "zh": "有营养的",
      "ex": ""
     }
    ]
@@ -2069,6 +2363,12 @@
      "en": "outrageous",
      "pos": "adj",
      "zh": "令人发指的",
+     "ex": ""
+    },
+    {
+     "en": "outskirts",
+     "pos": "n",
+     "zh": "市郊；郊外",
      "ex": ""
     }
    ]
@@ -2304,6 +2604,42 @@
      "pos": "p",
      "zh": "按；出版社",
      "ex": ""
+    },
+    {
+     "en": "peak season",
+     "pos": "n",
+     "zh": "旺季",
+     "ex": ""
+    },
+    {
+     "en": "portion",
+     "pos": "n",
+     "zh": "一份（食物）；份量",
+     "ex": ""
+    },
+    {
+     "en": "promotion",
+     "pos": "n",
+     "zh": "晋升；升职",
+     "ex": ""
+    },
+    {
+     "en": "prospects",
+     "pos": "n",
+     "zh": "前景；发展机会",
+     "ex": ""
+    },
+    {
+     "en": "password",
+     "pos": "n",
+     "zh": "密码",
+     "ex": ""
+    },
+    {
+     "en": "plot",
+     "pos": "n",
+     "zh": "（故事或电影的）情节",
+     "ex": ""
     }
    ]
   },
@@ -2525,6 +2861,72 @@
      "en": "rule",
      "pos": "n",
      "zh": "规则",
+     "ex": ""
+    },
+    {
+     "en": "renewable energy",
+     "pos": "n",
+     "zh": "可再生能源",
+     "ex": ""
+    },
+    {
+     "en": "real estate",
+     "pos": "n",
+     "zh": "房地产",
+     "ex": ""
+    },
+    {
+     "en": "residential",
+     "pos": "adj",
+     "zh": "住宅的",
+     "ex": ""
+    },
+    {
+     "en": "residential area",
+     "pos": "n",
+     "zh": "住宅区；居住区",
+     "ex": ""
+    },
+    {
+     "en": "reconciliation",
+     "pos": "n",
+     "zh": "和解；和好",
+     "ex": ""
+    },
+    {
+     "en": "reliable",
+     "pos": "adj",
+     "zh": "可靠的",
+     "ex": ""
+    },
+    {
+     "en": "respectful",
+     "pos": "adj",
+     "zh": "尊重他人的",
+     "ex": ""
+    },
+    {
+     "en": "reservation",
+     "pos": "n",
+     "zh": "预订；预约",
+     "ex": ""
+    },
+    {
+     "en": "recover",
+     "pos": "v",
+     "zh": "康复；恢复",
+     "ex": ""
+    },
+    {
+     "en": "recipe",
+     "pos": "n",
+     "zh": "食谱；烹饪方法",
+     "ex": ""
+    },
+    {
+     "en": "rehearse",
+     "pos": "v",
+     "zh": "排练；预演",
      "ex": ""
     }
    ]
@@ -3072,6 +3474,72 @@
      "pos": "p",
      "zh": "故事",
      "ex": ""
+    },
+    {
+     "en": "sustainable",
+     "pos": "adj",
+     "zh": "可持续的",
+     "ex": ""
+    },
+    {
+     "en": "spacious",
+     "pos": "adj",
+     "zh": "宽敞的",
+     "ex": ""
+    },
+    {
+     "en": "supportive",
+     "pos": "adj",
+     "zh": "给予支持的",
+     "ex": ""
+    },
+    {
+     "en": "stopover",
+     "pos": "n",
+     "zh": "中途停留",
+     "ex": ""
+    },
+    {
+     "en": "sightseeing",
+     "pos": "n",
+     "zh": "观光；游览",
+     "ex": ""
+    },
+    {
+     "en": "scholarship",
+     "pos": "n",
+     "zh": "奖学金",
+     "ex": ""
+    },
+    {
+     "en": "salary",
+     "pos": "n",
+     "zh": "薪水；工资",
+     "ex": ""
+    },
+    {
+     "en": "social media",
+     "pos": "n",
+     "zh": "社交媒体",
+     "ex": ""
+    },
+    {
+     "en": "software",
+     "pos": "n",
+     "zh": "软件",
+     "ex": ""
+    },
+    {
+     "en": "streaming",
+     "pos": "n",
+     "zh": "流媒体播放",
+     "ex": ""
+    },
+    {
+     "en": "stage presence",
+     "pos": "n",
+     "zh": "舞台表现力",
+     "ex": ""
     }
    ]
   },
@@ -3246,6 +3714,54 @@
      "pos": "n",
      "zh": "双胞胎",
      "ex": ""
+    },
+    {
+     "en": "tenancy",
+     "pos": "n",
+     "zh": "租赁关系；租期",
+     "ex": ""
+    },
+    {
+     "en": "tenant",
+     "pos": "n",
+     "zh": "租户",
+     "ex": ""
+    },
+    {
+     "en": "trust",
+     "pos": "n",
+     "zh": "信任",
+     "ex": ""
+    },
+    {
+     "en": "transfer",
+     "pos": "n",
+     "zh": "换乘；中转",
+     "ex": ""
+    },
+    {
+     "en": "travel insurance",
+     "pos": "n",
+     "zh": "旅行保险",
+     "ex": ""
+    },
+    {
+     "en": "treatment",
+     "pos": "n",
+     "zh": "治疗；疗法",
+     "ex": ""
+    },
+    {
+     "en": "take up",
+     "pos": "phr v",
+     "zh": "开始从事（爱好或活动）",
+     "ex": ""
+    },
+    {
+     "en": "tournament",
+     "pos": "n",
+     "zh": "锦标赛；联赛",
+     "ex": ""
     }
    ]
   },
@@ -3342,6 +3858,24 @@
      "pos": "v",
      "zh": "敦促",
      "ex": ""
+    },
+    {
+     "en": "utility bill",
+     "pos": "n",
+     "zh": "水电煤气账单",
+     "ex": ""
+    },
+    {
+     "en": "user-friendly",
+     "pos": "adj",
+     "zh": "方便用户使用的",
+     "ex": ""
+    },
+    {
+     "en": "update",
+     "pos": "n",
+     "zh": "更新；最新消息",
+     "ex": ""
     }
    ]
   },
@@ -3407,6 +3941,18 @@
      "en": "volcano",
      "pos": "n",
      "zh": "火山",
+     "ex": ""
+    },
+    {
+     "en": "vacant",
+     "pos": "adj",
+     "zh": "空置的；无人居住的",
+     "ex": ""
+    },
+    {
+     "en": "vocational training",
+     "pos": "n",
+     "zh": "职业培训",
      "ex": ""
     }
    ]
@@ -3539,6 +4085,36 @@
      "en": "wrist",
      "pos": "n",
      "zh": "手腕",
+     "ex": ""
+    },
+    {
+     "en": "water scarcity",
+     "pos": "n",
+     "zh": "水资源短缺",
+     "ex": ""
+    },
+    {
+     "en": "worthwhile",
+     "pos": "adj",
+     "zh": "值得花时间（或金钱）的",
+     "ex": ""
+    },
+    {
+     "en": "well-being",
+     "pos": "n",
+     "zh": "健康；幸福",
+     "ex": ""
+    },
+    {
+     "en": "workforce",
+     "pos": "n",
+     "zh": "劳动力；全体员工",
+     "ex": ""
+    },
+    {
+     "en": "wireless",
+     "pos": "adj",
+     "zh": "无线的",
      "ex": ""
     }
    ]
