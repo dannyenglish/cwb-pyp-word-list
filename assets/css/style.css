@@ -112,6 +112,17 @@ mark { background: var(--amber-soft); color: var(--amber); border-radius: 3px; p
   font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
   color: var(--text-faint); padding: 0 8px; margin-bottom: 6px;
 }
+.nav-section-toggle {
+  width: 100%; justify-content: flex-start; cursor: pointer;
+  border: 0; background: transparent; font-family: inherit; text-align: left;
+}
+.nav-section-toggle:hover { color: var(--text); }
+.nav-chevron {
+  margin-left: auto; font-size: 15px; line-height: 1;
+  transition: transform .15s ease;
+}
+.nav-section-toggle[aria-expanded="true"] .nav-chevron { transform: rotate(180deg); }
+.nav-section-content[hidden] { display: none; }
 .nav-item {
   display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
   padding: 6px 9px; border-radius: 8px; font-size: 13.5px; color: var(--text-soft);

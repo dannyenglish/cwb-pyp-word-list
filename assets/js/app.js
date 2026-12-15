@@ -7,7 +7,9 @@
     manifest: null,
     cache: new Map(),      // id -> collection object
     currentId: null,
-    query: ""
+    query: "",
+    collapsedSections: new Set(),
+    sidebarInitialized: false
   };
 
   /* ------------------------------------------------------------ helpers -- */
@@ -109,6 +111,17 @@
     const sb = $("#sidebar");
     sb.innerHTML = "";
 
+    const activeCollection = state.currentId && findCollection(state.currentId);
+    const activeSectionId = activeCollection
+      ? activeCollection.section.id
+      : location.hash.startsWith("#/s/") ? decodeURIComponent(location.hash.slice(4)) : null;
+    if (!state.sidebarInitialized) {
+      state.manifest.sections.forEach((s) => {
+        if (s.id !== activeSectionId) state.collapsedSections.add(s.id);
+      });
+      state.sidebarInitialized = true;
+    }
+
     const home = el("a", "nav-item" + (location.hash === "" || location.hash === "#/" ? " active" : ""));
     home.href = "#/";
     home.innerHTML = "<span>🏠 全部词表</span>";
@@ -118,9 +131,18 @@
 
     state.manifest.sections.forEach((s) => {
       const box = el("div", "nav-section");
-      const title = el("div", "nav-section-title", esc(s.title));
+      const collapsed = state.collapsedSections.has(s.id);
+      const panelId = "nav-panel-" + s.id;
+      const title = el("button", "nav-section-title nav-section-toggle");
+      title.type = "button";
+      title.setAttribute("aria-expanded", String(!collapsed));
+      title.setAttribute("aria-controls", panelId);
+      title.innerHTML = `<span>${esc(s.title)}</span><span class="nav-chevron" aria-hidden="true">⌄</span>`;
       box.appendChild(title);
 
+      const panel = el("div", "nav-section-content");
+      panel.id = panelId;
+      panel.hidden = collapsed;
       const addColl = (c) => {
         const a = el("a", "nav-item");
         a.href = "#/c/" + c.id;
@@ -130,17 +152,25 @@
         if (ov && ov.groups) n = ov.groups.reduce((x, g) => x + (g.words || []).length, 0);
         else if (state.cache.has(c.id)) n = countWords(state.cache.get(c.id));
         a.innerHTML = `<span>${esc(c.short || c.title)}</span><span class="nav-count">${n || "—"}</span>`;
-        box.appendChild(a);
+        panel.appendChild(a);
       };
 
       if (s.groups) {
         s.groups.forEach((g) => {
-          box.appendChild(el("div", "nav-sub", esc(g.title)));
+          panel.appendChild(el("div", "nav-sub", esc(g.title)));
           g.collections.forEach(addColl);
         });
       } else {
         s.collections.forEach(addColl);
       }
+      title.addEventListener("click", () => {
+        const shouldCollapse = !state.collapsedSections.has(s.id);
+        if (shouldCollapse) state.collapsedSections.add(s.id);
+        else state.collapsedSections.delete(s.id);
+        panel.hidden = shouldCollapse;
+        title.setAttribute("aria-expanded", String(!shouldCollapse));
+      });
+      box.appendChild(panel);
       sb.appendChild(box);
     });
 
