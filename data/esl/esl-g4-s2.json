@@ -1,0 +1,238 @@
+{
+ "id": "esl-g4-s2",
+ "title": "Grade 4 · Semester 2",
+ "subtitle": "ESL 知识清单 · 4 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · Who is calling?",
+   "note": "用英语打电话；讨论学习、生活、工作计划；表达评价性意见",
+   "patterns": [
+    "—Which do you prefer, A or B?",
+    "—I prefer A to B.",
+    "Who's that speaking, please?",
+    "This is …"
+   ],
+   "grammar": "一般现在时 / 现在进行时 / 一般将来时；祈使句；宾语从句",
+   "words": [
+    {
+     "en": "a smartphone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hang up the phone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a street festival",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "answer the phone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "take a message",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · What to buy?",
+   "note": "表达喜恶和建议；注意“总—分—总”的语篇结构",
+   "patterns": [
+    "Have you done …?",
+    "What about …?"
+   ],
+   "grammar": "被动语态",
+   "words": [
+    {
+     "en": "a drawer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a wardrobe",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shopping mall",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a rocky road",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a mountain trail",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · English is spoken everywhere",
+   "note": "谈论生活、学习和个人喜恶；分享英语学习体会",
+   "patterns": [
+    "I think …",
+    "I believe …",
+    "I'm afraid …"
+   ],
+   "grammar": "现在完成时；被动语态",
+   "words": [
+    {
+     "en": "a radio",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a university",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a chalkboard",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a worksheet",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "multiply four by four",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "scratch her hair",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · My hometown has changed",
+   "note": "日常生活和学习生活；名胜古迹",
+   "patterns": [
+    "… have / has done sth.",
+    "It's so nice of you to say so."
+   ],
+   "grammar": "现在完成时；用 as well as 连接并列成分",
+   "words": [
+    {
+     "en": "a form",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a machine",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Yuelu Academy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a candy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pour",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "cut into pieces",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "be interested in sth. / doing sth.",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "be good for sb.",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grow up",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sorts of",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "be connected to",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "leave for",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lot",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "set up",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

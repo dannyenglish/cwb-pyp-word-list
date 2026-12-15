@@ -1,0 +1,284 @@
+{
+ "id": "esl-g3-s2",
+ "title": "Grade 3 · Semester 2",
+ "subtitle": "ESL 知识清单 · 6 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · How is rain formed?",
+   "note": "水循环；雨的形成",
+   "patterns": [],
+   "grammar": "",
+   "words": [
+    {
+     "en": "droplets",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "water vapor",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "evaporate",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "invisible",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "gravity",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · Making new friends",
+   "note": "友谊；与朋友相约看电影；认识新朋友",
+   "patterns": [],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a movie ticket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a plane ticket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bus ticket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a train ticket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a seat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an aisle",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · What did you do last night?",
+   "note": "运动与健康；提建议；阅读幽默故事",
+   "patterns": [
+    "spend … doing …",
+    "You should …",
+    "You can …",
+    "You can also …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a stationary bike",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a treadmill",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "weights",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an exercise mat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "squat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "push-up",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · Making a list",
+   "note": "购物清单；旅行计划",
+   "patterns": [],
+   "grammar": "一般将来时",
+   "words": [
+    {
+     "en": "a bag of salt",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bottle of soy sauce",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bottle of vinegar",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shopping list",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an airbus",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an airtrain",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · Five senses",
+   "note": "感官；阅读《盲人摸象》",
+   "patterns": [
+    "It feels …",
+    "It looks like …",
+    "Can I touch / taste / smell it?"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a rope",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a blind man",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a fan",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a snake",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "touch",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "taste",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · Making choices",
+   "note": "谈论食物",
+   "patterns": [
+    "I'd like to have …",
+    "Those look …",
+    "That one looks …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a vendor",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bowl of tofu pudding",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fried chicken steak",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a glass of bubble tea",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grilled squid",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bowl of fish soup",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

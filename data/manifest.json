@@ -1,0 +1,249 @@
+{
+ "site": {
+  "title": "WES Bilingual Academy English Vocabulary Database",
+  "subtitle": "Cambridge · Team Together · Crest Science · ESL"
+ },
+ "sections": [
+  {
+   "id": "cambridge",
+   "title": "Cambridge",
+   "collections": [
+    {
+     "id": "starters",
+     "title": "Starters",
+     "subtitle": "Pre A1 · Cambridge English Qualifications",
+     "file": "data/cambridge/starters.json",
+     "count": 237
+    },
+    {
+     "id": "movers",
+     "title": "Movers",
+     "subtitle": "A1 · Cambridge English Qualifications",
+     "file": "data/cambridge/movers.json",
+     "count": 167
+    },
+    {
+     "id": "flyers",
+     "title": "Flyers",
+     "subtitle": "A2 · Cambridge English Qualifications",
+     "file": "data/cambridge/flyers.json",
+     "count": 167
+    },
+    {
+     "id": "ket",
+     "title": "KET",
+     "subtitle": "A2 Key · official Cambridge KET/KET for Schools vocabulary list",
+     "file": "data/cambridge/ket.json",
+     "count": 1238
+    },
+    {
+     "id": "pet",
+     "title": "PET",
+     "subtitle": "B1 Preliminary · official Cambridge vocabulary list",
+     "file": "data/cambridge/pet.json",
+     "count": 2962
+    },
+    {
+     "id": "fce",
+     "title": "FCE",
+     "subtitle": "B2 First · official Cambridge/CEFR vocabulary list",
+     "file": "data/cambridge/fce.json",
+     "count": 569
+    }
+   ]
+  },
+  {
+   "id": "team-together",
+   "title": "Team Together",
+   "collections": [
+    {
+     "id": "book-1",
+     "title": "Book 1 · Grade 1",
+     "subtitle": "Team Together · Level 1",
+     "file": "data/team-together/book-1.json",
+     "count": 390
+    },
+    {
+     "id": "book-2",
+     "title": "Book 2 · Grade 2",
+     "subtitle": "Team Together · Level 2",
+     "file": "data/team-together/book-2.json",
+     "count": 325
+    },
+    {
+     "id": "book-3",
+     "title": "Book 3 · Grade 3",
+     "subtitle": "Team Together · Level 3",
+     "file": "data/team-together/book-3.json",
+     "count": 396
+    },
+    {
+     "id": "book-4",
+     "title": "Book 4 · Grade 4",
+     "subtitle": "Team Together · Level 4",
+     "file": "data/team-together/book-4.json",
+     "count": 338
+    },
+    {
+     "id": "book-5",
+     "title": "Book 5 · Grade 5",
+     "subtitle": "Team Together · Level 5",
+     "file": "data/team-together/book-5.json",
+     "count": 230
+    }
+   ]
+  },
+  {
+   "id": "crest-science",
+   "title": "Crest Science",
+   "collections": [
+    {
+     "id": "grade-1",
+     "title": "Grade 1",
+     "subtitle": "Star Awards",
+     "file": "data/crest-science/grade-1.json",
+     "count": 12
+    },
+    {
+     "id": "grade-2",
+     "title": "Grade 2",
+     "subtitle": "Star Awards Plus",
+     "file": "data/crest-science/grade-2.json",
+     "count": 0
+    },
+    {
+     "id": "grade-3",
+     "title": "Grade 3",
+     "subtitle": "Super Star Award",
+     "file": "data/crest-science/grade-3.json",
+     "count": 0
+    },
+    {
+     "id": "grade-4",
+     "title": "Grade 4",
+     "subtitle": "Super Star Awards Plus",
+     "file": "data/crest-science/grade-4.json",
+     "count": 0
+    },
+    {
+     "id": "grade-5",
+     "title": "Grade 5",
+     "subtitle": "Discovery Award",
+     "file": "data/crest-science/grade-5.json",
+     "count": 0
+    }
+   ]
+  },
+  {
+   "id": "esl",
+   "title": "ESL",
+   "groups": [
+    {
+     "title": "Grade 1",
+     "collections": [
+      {
+       "id": "esl-g1-s1",
+       "title": "Grade 1 · Semester 1",
+       "short": "Semester 1",
+       "subtitle": "10 units",
+       "file": "data/esl/esl-g1-s1.json",
+       "count": 116
+      },
+      {
+       "id": "esl-g1-s2",
+       "title": "Grade 1 · Semester 2",
+       "short": "Semester 2",
+       "subtitle": "10 units",
+       "file": "data/esl/esl-g1-s2.json",
+       "count": 88
+      }
+     ]
+    },
+    {
+     "title": "Grade 2",
+     "collections": [
+      {
+       "id": "esl-g2-s1",
+       "title": "Grade 2 · Semester 1",
+       "short": "Semester 1",
+       "subtitle": "8 units",
+       "file": "data/esl/esl-g2-s1.json",
+       "count": 107
+      },
+      {
+       "id": "esl-g2-s2",
+       "title": "Grade 2 · Semester 2",
+       "short": "Semester 2",
+       "subtitle": "8 units",
+       "file": "data/esl/esl-g2-s2.json",
+       "count": 74
+      }
+     ]
+    },
+    {
+     "title": "Grade 3",
+     "collections": [
+      {
+       "id": "esl-g3-s1",
+       "title": "Grade 3 · Semester 1",
+       "short": "Semester 1",
+       "subtitle": "6 units",
+       "file": "data/esl/esl-g3-s1.json",
+       "count": 48
+      },
+      {
+       "id": "esl-g3-s2",
+       "title": "Grade 3 · Semester 2",
+       "short": "Semester 2",
+       "subtitle": "6 units",
+       "file": "data/esl/esl-g3-s2.json",
+       "count": 35
+      }
+     ]
+    },
+    {
+     "title": "Grade 4",
+     "collections": [
+      {
+       "id": "esl-g4-s1",
+       "title": "Grade 4 · Semester 1",
+       "short": "Semester 1",
+       "subtitle": "6 units",
+       "file": "data/esl/esl-g4-s1.json",
+       "count": 35
+      },
+      {
+       "id": "esl-g4-s2",
+       "title": "Grade 4 · Semester 2",
+       "short": "Semester 2",
+       "subtitle": "4 units",
+       "file": "data/esl/esl-g4-s2.json",
+       "count": 30
+      }
+     ]
+    },
+    {
+     "title": "Grade 5",
+     "collections": [
+      {
+       "id": "esl-g5-s1",
+       "title": "Grade 5 · Semester 1",
+       "short": "Semester 1",
+       "subtitle": "4 units",
+       "file": "data/esl/esl-g5-s1.json",
+       "count": 23
+      },
+      {
+       "id": "esl-g5-s2",
+       "title": "Grade 5 · Semester 2",
+       "short": "Semester 2",
+       "subtitle": "4 units",
+       "file": "data/esl/esl-g5-s2.json",
+       "count": 25
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

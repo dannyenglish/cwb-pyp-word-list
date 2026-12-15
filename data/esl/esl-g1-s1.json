@@ -1,0 +1,834 @@
+{
+ "id": "esl-g1-s1",
+ "title": "Grade 1 · Semester 1",
+ "subtitle": "ESL 知识清单 · 10 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · It is a car",
+   "note": "",
+   "patterns": [
+    "What's this?",
+    "Is this a …?",
+    "Is that a …?",
+    "Yes, it is.",
+    "No, it isn't."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a car",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a ship",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bus",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a boat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an apple",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pear",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a banana",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an orange",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · Colors",
+   "note": "",
+   "patterns": [
+    "What color is it?",
+    "It is green.",
+    "Is this your …?",
+    "Is your toy plane purple?"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a bike",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a train",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a motorcycle",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a plane",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "red",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "yellow",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "blue",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "green",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "purple",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "orange",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · Stationery",
+   "note": "",
+   "patterns": [
+    "What's this?",
+    "It is a pen."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a pen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pencil",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a ballpoint pen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pencil box",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pencil case",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a schoolbag",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a desk",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a chair",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bag",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a ruler",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an eraser",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pencil sharpener",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a knife",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · Introductions and jobs",
+   "note": "",
+   "patterns": [
+    "I am a student.",
+    "She is a cook."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a boy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a girl",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a student",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a teacher",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a man",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a woman",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a doctor",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a nurse",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cook",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · Adjectives of size and type",
+   "note": "",
+   "patterns": [
+    "The giraffe is very tall and its neck is long."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "an elephant",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a giraffe",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a butterfly",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bee",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a swan",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a sparrow",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · Prepositions",
+   "note": "",
+   "patterns": [
+    "Where is it?",
+    "It's inside / in front of / outside / by / behind …"
+   ],
+   "grammar": "方位介词",
+   "words": [
+    {
+     "en": "a horse",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bear",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a rabbit",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tiger",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lion",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a dog",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a fish",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a frog",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-7",
+   "title": "Unit 7 · Describing positions",
+   "note": "",
+   "patterns": [
+    "It is on the right / left.",
+    "It is to the right of / left of …",
+    "It is outside the …",
+    "They are on the …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a pineapple",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a peach",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grapes",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a watermelon",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tomato",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a mango",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pumpkin",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a potato",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a basket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the left hand",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the right hand",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-8",
+   "title": "Unit 8 · Numbers 0–100",
+   "note": "",
+   "patterns": [
+    "How many cars are there?",
+    "There are …",
+    "The red one is bigger than the green one.",
+    "The tree on the right is taller, and the tree on the left is shorter."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "zero",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "one",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "two",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "three",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "four",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "five",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "six",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "seven",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "eight",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "nine",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "ten",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "eleven",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "twelve",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "thirteen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fourteen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fifteen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sixteen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "seventeen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "eighteen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "nineteen",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "twenty",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "thirty",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "forty",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fifty",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sixty",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "seventy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "eighty",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "ninety",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "one hundred",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-9",
+   "title": "Unit 9 · Clothes",
+   "note": "",
+   "patterns": [
+    "This shirt is nice / smart / pretty.",
+    "I like the green skirt more."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "black",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pink",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "white",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shirt",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a blouse",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a T-shirt",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a jacket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cap",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-10",
+   "title": "Unit 10 · School life",
+   "note": "",
+   "patterns": [
+    "Do you play …?",
+    "Yes, I do.",
+    "No, I don't.",
+    "I am good at …",
+    "I like … (doing)"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a ball",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a table tennis ball",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a football",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a basketball",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a badminton",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a volleyball",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "English",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Maths",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Music",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Art",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "greater than",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "less than",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

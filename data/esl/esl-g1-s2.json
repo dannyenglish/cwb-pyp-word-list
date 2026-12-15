@@ -1,0 +1,652 @@
+{
+ "id": "esl-g1-s2",
+ "title": "Grade 1 · Semester 2",
+ "subtitle": "ESL 知识清单 · 10 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · He is walking",
+   "note": "",
+   "patterns": [],
+   "grammar": "现在进行时",
+   "words": [
+    {
+     "en": "walk",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "run",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "jump",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "swim",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fly",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "skate",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "skip",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "watch",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "ski",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · Where is the boy",
+   "note": "",
+   "patterns": [
+    "There is / are … in / on / under the …",
+    "There are … left."
+   ],
+   "grammar": "方位介词",
+   "words": [
+    {
+     "en": "a fish in the river",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "stars in the sky",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a boat on the lake",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a ship on the sea",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "flowers in the vase",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bridge over the river",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · There is a lamp on the desk",
+   "note": "",
+   "patterns": [
+    "There is a … on the desk."
+   ],
+   "grammar": "用方位介词描述房间的陈设",
+   "words": [
+    {
+     "en": "a sofa",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an armchair",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a coffee table",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a computer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a keyboard",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a printer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a clock",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lamp",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bed",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · A cat comes into the kitchen",
+   "note": "",
+   "patterns": [
+    "—What time is it?",
+    "—It is … o'clock."
+   ],
+   "grammar": "用 at … o'clock 表达一日常规",
+   "words": [
+    {
+     "en": "a glass",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cup",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pot",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a teapot",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bowl",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a plate",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a dish",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a spoon",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · Lucy is a school girl",
+   "note": "",
+   "patterns": [
+    "She has …",
+    "Her hair is …",
+    "Her face is round."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a head",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hair",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an eye",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an ear",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a nose",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a mouth",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a face",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · Who is the baby",
+   "note": "",
+   "patterns": [],
+   "grammar": "",
+   "words": [
+    {
+     "en": "grandfather",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grandmother",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "mother",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "father",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "daughter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "son",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "is good at",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "do well in",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "runs fast",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "jumps high",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "plays … well",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-7",
+   "title": "Unit 7 · What do they do?",
+   "note": "",
+   "patterns": [],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a courier",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a driver",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a soldier",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a guide",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a postman",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shop assistant",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a policeman",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a policewoman",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-8",
+   "title": "Unit 8 · How much is this coat?",
+   "note": "",
+   "patterns": [
+    "Can I help you?",
+    "I want a …",
+    "How about this one?",
+    "How much is it?",
+    "It is … yuan.",
+    "Can you show me a …?",
+    "I'll take it."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a coat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a sweater",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a dress",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a vest",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a scarf",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a belt",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tie",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a mask",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a helmet",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-9",
+   "title": "Unit 9 · Nice to meet you",
+   "note": "",
+   "patterns": [
+    "Are you from …?",
+    "I am from …",
+    "Do you come from …?",
+    "I come from …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a child",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "children",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "China",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the USA",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Russia",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "France",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the UK",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Japan",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "India",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-10",
+   "title": "Unit 10 · He works in a factory",
+   "note": "",
+   "patterns": [
+    "He works in a …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a factory",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a company",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hospital",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shop",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a supermarket",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bus station",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a railway station",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a police station",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a post office",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a nursery",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a primary school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a middle school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1069 @@
+{
+ "id": "flyers",
+ "title": "Flyers",
+ "subtitle": "A2 · Cambridge English Qualifications",
+ "groups": [
+  {
+   "id": "animals",
+   "title": "Animals",
+   "words": [
+    {
+     "en": "dinosaur",
+     "pos": "n.",
+     "zh": "恐龙",
+     "ex": ""
+    },
+    {
+     "en": "eagle",
+     "pos": "n.",
+     "zh": "鹰",
+     "ex": ""
+    },
+    {
+     "en": "owl",
+     "pos": "n.",
+     "zh": "猫头鹰",
+     "ex": ""
+    },
+    {
+     "en": "squirrel",
+     "pos": "n.",
+     "zh": "松鼠",
+     "ex": ""
+    },
+    {
+     "en": "camel",
+     "pos": "n.",
+     "zh": "骆驼",
+     "ex": ""
+    },
+    {
+     "en": "octopus",
+     "pos": "n.",
+     "zh": "章鱼",
+     "ex": ""
+    },
+    {
+     "en": "jellyfish",
+     "pos": "n.",
+     "zh": "水母",
+     "ex": ""
+    },
+    {
+     "en": "wing",
+     "pos": "n.",
+     "zh": "翅膀",
+     "ex": ""
+    },
+    {
+     "en": "feather",
+     "pos": "n.",
+     "zh": "羽毛",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Body & health",
+   "words": [
+    {
+     "en": "elbow",
+     "pos": "n.",
+     "zh": "肘",
+     "ex": ""
+    },
+    {
+     "en": "wrist",
+     "pos": "n.",
+     "zh": "手腕",
+     "ex": ""
+    },
+    {
+     "en": "ankle",
+     "pos": "n.",
+     "zh": "脚踝",
+     "ex": ""
+    },
+    {
+     "en": "chest",
+     "pos": "n.",
+     "zh": "胸部",
+     "ex": ""
+    },
+    {
+     "en": "skin",
+     "pos": "n.",
+     "zh": "皮肤",
+     "ex": ""
+    },
+    {
+     "en": "bone",
+     "pos": "n.",
+     "zh": "骨头",
+     "ex": ""
+    },
+    {
+     "en": "blood",
+     "pos": "n.",
+     "zh": "血",
+     "ex": ""
+    },
+    {
+     "en": "brain",
+     "pos": "n.",
+     "zh": "大脑",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "title": "Clothes & accessories",
+   "words": [
+    {
+     "en": "belt",
+     "pos": "n.",
+     "zh": "腰带",
+     "ex": ""
+    },
+    {
+     "en": "bracelet",
+     "pos": "n.",
+     "zh": "手链",
+     "ex": ""
+    },
+    {
+     "en": "necklace",
+     "pos": "n.",
+     "zh": "项链",
+     "ex": ""
+    },
+    {
+     "en": "ring",
+     "pos": "n.",
+     "zh": "戒指",
+     "ex": ""
+    },
+    {
+     "en": "costume",
+     "pos": "n.",
+     "zh": "服装",
+     "ex": ""
+    },
+    {
+     "en": "pyjamas",
+     "pos": "n.",
+     "zh": "睡衣",
+     "ex": ""
+    },
+    {
+     "en": "sandals",
+     "pos": "n.",
+     "zh": "凉鞋",
+     "ex": ""
+    },
+    {
+     "en": "umbrella",
+     "pos": "n.",
+     "zh": "雨伞",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & drink",
+   "words": [
+    {
+     "en": "bean",
+     "pos": "n.",
+     "zh": "豆",
+     "ex": ""
+    },
+    {
+     "en": "cereal",
+     "pos": "n.",
+     "zh": "麦片",
+     "ex": ""
+    },
+    {
+     "en": "chopsticks",
+     "pos": "n.",
+     "zh": "筷子",
+     "ex": ""
+    },
+    {
+     "en": "fork",
+     "pos": "n.",
+     "zh": "叉子",
+     "ex": ""
+    },
+    {
+     "en": "knife",
+     "pos": "n.",
+     "zh": "刀",
+     "ex": ""
+    },
+    {
+     "en": "spoon",
+     "pos": "n.",
+     "zh": "勺子",
+     "ex": ""
+    },
+    {
+     "en": "plate",
+     "pos": "n.",
+     "zh": "盘子",
+     "ex": ""
+    },
+    {
+     "en": "bowl",
+     "pos": "n.",
+     "zh": "碗",
+     "ex": ""
+    },
+    {
+     "en": "cup",
+     "pos": "n.",
+     "zh": "杯子",
+     "ex": ""
+    },
+    {
+     "en": "bottle",
+     "pos": "n.",
+     "zh": "瓶子",
+     "ex": ""
+    },
+    {
+     "en": "dessert",
+     "pos": "n.",
+     "zh": "甜点",
+     "ex": ""
+    },
+    {
+     "en": "honey",
+     "pos": "n.",
+     "zh": "蜂蜜",
+     "ex": ""
+    },
+    {
+     "en": "olive",
+     "pos": "n.",
+     "zh": "橄榄",
+     "ex": ""
+    },
+    {
+     "en": "pizza",
+     "pos": "n.",
+     "zh": "披萨",
+     "ex": ""
+    },
+    {
+     "en": "seafood",
+     "pos": "n.",
+     "zh": "海鲜",
+     "ex": ""
+    },
+    {
+     "en": "vegetable",
+     "pos": "n.",
+     "zh": "蔬菜",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "The home",
+   "words": [
+    {
+     "en": "air conditioner",
+     "pos": "n.",
+     "zh": "空调",
+     "ex": ""
+    },
+    {
+     "en": "curtain",
+     "pos": "n.",
+     "zh": "窗帘",
+     "ex": ""
+    },
+    {
+     "en": "cushion",
+     "pos": "n.",
+     "zh": "靠垫",
+     "ex": ""
+    },
+    {
+     "en": "drawer",
+     "pos": "n.",
+     "zh": "抽屉",
+     "ex": ""
+    },
+    {
+     "en": "gate",
+     "pos": "n.",
+     "zh": "大门",
+     "ex": ""
+    },
+    {
+     "en": "key",
+     "pos": "n.",
+     "zh": "钥匙",
+     "ex": ""
+    },
+    {
+     "en": "roof",
+     "pos": "n.",
+     "zh": "屋顶",
+     "ex": ""
+    },
+    {
+     "en": "shelf",
+     "pos": "n.",
+     "zh": "架子",
+     "ex": ""
+    },
+    {
+     "en": "sink",
+     "pos": "n.",
+     "zh": "水槽",
+     "ex": ""
+    },
+    {
+     "en": "tap",
+     "pos": "n.",
+     "zh": "水龙头",
+     "ex": ""
+    },
+    {
+     "en": "toilet",
+     "pos": "n.",
+     "zh": "厕所",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "title": "Places & the world",
+   "words": [
+    {
+     "en": "harbour",
+     "pos": "n.",
+     "zh": "港口",
+     "ex": ""
+    },
+    {
+     "en": "hotel",
+     "pos": "n.",
+     "zh": "酒店",
+     "ex": ""
+    },
+    {
+     "en": "stadium",
+     "pos": "n.",
+     "zh": "体育场",
+     "ex": ""
+    },
+    {
+     "en": "theatre",
+     "pos": "n.",
+     "zh": "剧院",
+     "ex": ""
+    },
+    {
+     "en": "university",
+     "pos": "n.",
+     "zh": "大学",
+     "ex": ""
+    },
+    {
+     "en": "tower",
+     "pos": "n.",
+     "zh": "塔",
+     "ex": ""
+    },
+    {
+     "en": "waterfall",
+     "pos": "n.",
+     "zh": "瀑布",
+     "ex": ""
+    },
+    {
+     "en": "desert",
+     "pos": "n.",
+     "zh": "沙漠",
+     "ex": ""
+    },
+    {
+     "en": "forest",
+     "pos": "n.",
+     "zh": "森林",
+     "ex": ""
+    },
+    {
+     "en": "lake",
+     "pos": "n.",
+     "zh": "湖",
+     "ex": ""
+    },
+    {
+     "en": "ocean",
+     "pos": "n.",
+     "zh": "海洋",
+     "ex": ""
+    },
+    {
+     "en": "planet",
+     "pos": "n.",
+     "zh": "行星",
+     "ex": ""
+    },
+    {
+     "en": "space",
+     "pos": "n.",
+     "zh": "太空",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "title": "School subjects",
+   "words": [
+    {
+     "en": "biology",
+     "pos": "n.",
+     "zh": "生物",
+     "ex": ""
+    },
+    {
+     "en": "geography",
+     "pos": "n.",
+     "zh": "地理",
+     "ex": ""
+    },
+    {
+     "en": "history",
+     "pos": "n.",
+     "zh": "历史",
+     "ex": ""
+    },
+    {
+     "en": "chemistry",
+     "pos": "n.",
+     "zh": "化学",
+     "ex": ""
+    },
+    {
+     "en": "physics",
+     "pos": "n.",
+     "zh": "物理",
+     "ex": ""
+    },
+    {
+     "en": "literature",
+     "pos": "n.",
+     "zh": "文学",
+     "ex": ""
+    },
+    {
+     "en": "subject",
+     "pos": "n.",
+     "zh": "科目",
+     "ex": ""
+    },
+    {
+     "en": "term",
+     "pos": "n.",
+     "zh": "学期",
+     "ex": ""
+    },
+    {
+     "en": "timetable",
+     "pos": "n.",
+     "zh": "课程表",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work & jobs",
+   "words": [
+    {
+     "en": "artist",
+     "pos": "n.",
+     "zh": "艺术家",
+     "ex": ""
+    },
+    {
+     "en": "engineer",
+     "pos": "n.",
+     "zh": "工程师",
+     "ex": ""
+    },
+    {
+     "en": "journalist",
+     "pos": "n.",
+     "zh": "记者",
+     "ex": ""
+    },
+    {
+     "en": "lawyer",
+     "pos": "n.",
+     "zh": "律师",
+     "ex": ""
+    },
+    {
+     "en": "manager",
+     "pos": "n.",
+     "zh": "经理",
+     "ex": ""
+    },
+    {
+     "en": "mechanic",
+     "pos": "n.",
+     "zh": "机械师",
+     "ex": ""
+    },
+    {
+     "en": "musician",
+     "pos": "n.",
+     "zh": "音乐家",
+     "ex": ""
+    },
+    {
+     "en": "pilot",
+     "pos": "n.",
+     "zh": "飞行员",
+     "ex": ""
+    },
+    {
+     "en": "scientist",
+     "pos": "n.",
+     "zh": "科学家",
+     "ex": ""
+    },
+    {
+     "en": "soldier",
+     "pos": "n.",
+     "zh": "士兵",
+     "ex": ""
+    },
+    {
+     "en": "writer",
+     "pos": "n.",
+     "zh": "作家",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Verbs",
+   "words": [
+    {
+     "en": "accept",
+     "pos": "v.",
+     "zh": "接受",
+     "ex": ""
+    },
+    {
+     "en": "agree",
+     "pos": "v.",
+     "zh": "同意",
+     "ex": ""
+    },
+    {
+     "en": "allow",
+     "pos": "v.",
+     "zh": "允许",
+     "ex": ""
+    },
+    {
+     "en": "believe",
+     "pos": "v.",
+     "zh": "相信",
+     "ex": ""
+    },
+    {
+     "en": "borrow",
+     "pos": "v.",
+     "zh": "借入",
+     "ex": ""
+    },
+    {
+     "en": "break",
+     "pos": "v.",
+     "zh": "打破",
+     "ex": ""
+    },
+    {
+     "en": "build",
+     "pos": "v.",
+     "zh": "建造",
+     "ex": ""
+    },
+    {
+     "en": "carry",
+     "pos": "v.",
+     "zh": "携带",
+     "ex": ""
+    },
+    {
+     "en": "celebrate",
+     "pos": "v.",
+     "zh": "庆祝",
+     "ex": ""
+    },
+    {
+     "en": "change",
+     "pos": "v.",
+     "zh": "改变",
+     "ex": ""
+    },
+    {
+     "en": "check",
+     "pos": "v.",
+     "zh": "检查",
+     "ex": ""
+    },
+    {
+     "en": "collect",
+     "pos": "v.",
+     "zh": "收集",
+     "ex": ""
+    },
+    {
+     "en": "compare",
+     "pos": "v.",
+     "zh": "比较",
+     "ex": ""
+    },
+    {
+     "en": "continue",
+     "pos": "v.",
+     "zh": "继续",
+     "ex": ""
+    },
+    {
+     "en": "cover",
+     "pos": "v.",
+     "zh": "覆盖",
+     "ex": ""
+    },
+    {
+     "en": "cross",
+     "pos": "v.",
+     "zh": "穿过",
+     "ex": ""
+    },
+    {
+     "en": "describe",
+     "pos": "v.",
+     "zh": "描述",
+     "ex": ""
+    },
+    {
+     "en": "discover",
+     "pos": "v.",
+     "zh": "发现",
+     "ex": ""
+    },
+    {
+     "en": "dream",
+     "pos": "v.",
+     "zh": "做梦",
+     "ex": ""
+    },
+    {
+     "en": "enter",
+     "pos": "v.",
+     "zh": "进入",
+     "ex": ""
+    },
+    {
+     "en": "exercise",
+     "pos": "v.",
+     "zh": "锻炼",
+     "ex": ""
+    },
+    {
+     "en": "explore",
+     "pos": "v.",
+     "zh": "探索",
+     "ex": ""
+    },
+    {
+     "en": "follow",
+     "pos": "v.",
+     "zh": "跟随",
+     "ex": ""
+    },
+    {
+     "en": "hope",
+     "pos": "v.",
+     "zh": "希望",
+     "ex": ""
+    },
+    {
+     "en": "hurry",
+     "pos": "v.",
+     "zh": "匆忙",
+     "ex": ""
+    },
+    {
+     "en": "improve",
+     "pos": "v.",
+     "zh": "提高",
+     "ex": ""
+    },
+    {
+     "en": "invent",
+     "pos": "v.",
+     "zh": "发明",
+     "ex": ""
+    },
+    {
+     "en": "join",
+     "pos": "v.",
+     "zh": "加入",
+     "ex": ""
+    },
+    {
+     "en": "laugh",
+     "pos": "v.",
+     "zh": "笑",
+     "ex": ""
+    },
+    {
+     "en": "lift",
+     "pos": "v.",
+     "zh": "举起",
+     "ex": ""
+    },
+    {
+     "en": "move",
+     "pos": "v.",
+     "zh": "移动",
+     "ex": ""
+    },
+    {
+     "en": "notice",
+     "pos": "v.",
+     "zh": "注意到",
+     "ex": ""
+    },
+    {
+     "en": "offer",
+     "pos": "v.",
+     "zh": "提供",
+     "ex": ""
+    },
+    {
+     "en": "practise",
+     "pos": "v.",
+     "zh": "练习",
+     "ex": ""
+    },
+    {
+     "en": "prepare",
+     "pos": "v.",
+     "zh": "准备",
+     "ex": ""
+    },
+    {
+     "en": "promise",
+     "pos": "v.",
+     "zh": "承诺",
+     "ex": ""
+    },
+    {
+     "en": "protect",
+     "pos": "v.",
+     "zh": "保护",
+     "ex": ""
+    },
+    {
+     "en": "pull",
+     "pos": "v.",
+     "zh": "拉",
+     "ex": ""
+    },
+    {
+     "en": "push",
+     "pos": "v.",
+     "zh": "推",
+     "ex": ""
+    },
+    {
+     "en": "receive",
+     "pos": "v.",
+     "zh": "收到",
+     "ex": ""
+    },
+    {
+     "en": "repair",
+     "pos": "v.",
+     "zh": "修理",
+     "ex": ""
+    },
+    {
+     "en": "return",
+     "pos": "v.",
+     "zh": "返回",
+     "ex": ""
+    },
+    {
+     "en": "save",
+     "pos": "v.",
+     "zh": "拯救",
+     "ex": ""
+    },
+    {
+     "en": "score",
+     "pos": "v.",
+     "zh": "得分",
+     "ex": ""
+    },
+    {
+     "en": "sell",
+     "pos": "v.",
+     "zh": "卖",
+     "ex": ""
+    },
+    {
+     "en": "share",
+     "pos": "v.",
+     "zh": "分享",
+     "ex": ""
+    },
+    {
+     "en": "shout",
+     "pos": "v.",
+     "zh": "喊",
+     "ex": ""
+    },
+    {
+     "en": "solve",
+     "pos": "v.",
+     "zh": "解决",
+     "ex": ""
+    },
+    {
+     "en": "surprise",
+     "pos": "v.",
+     "zh": "使惊讶",
+     "ex": ""
+    },
+    {
+     "en": "throw",
+     "pos": "v.",
+     "zh": "扔",
+     "ex": ""
+    },
+    {
+     "en": "touch",
+     "pos": "v.",
+     "zh": "触摸",
+     "ex": ""
+    },
+    {
+     "en": "worry",
+     "pos": "v.",
+     "zh": "担心",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "title": "Adjectives",
+   "words": [
+    {
+     "en": "ancient",
+     "pos": "adj.",
+     "zh": "古老的",
+     "ex": ""
+    },
+    {
+     "en": "brave",
+     "pos": "adj.",
+     "zh": "勇敢的",
+     "ex": ""
+    },
+    {
+     "en": "bright",
+     "pos": "adj.",
+     "zh": "明亮的",
+     "ex": ""
+    },
+    {
+     "en": "comfortable",
+     "pos": "adj.",
+     "zh": "舒适的",
+     "ex": ""
+    },
+    {
+     "en": "dangerous",
+     "pos": "adj.",
+     "zh": "危险的",
+     "ex": ""
+    },
+    {
+     "en": "delicious",
+     "pos": "adj.",
+     "zh": "美味的",
+     "ex": ""
+    },
+    {
+     "en": "different",
+     "pos": "adj.",
+     "zh": "不同的",
+     "ex": ""
+    },
+    {
+     "en": "empty",
+     "pos": "adj.",
+     "zh": "空的",
+     "ex": ""
+    },
+    {
+     "en": "full",
+     "pos": "adj.",
+     "zh": "满的",
+     "ex": ""
+    },
+    {
+     "en": "favourite",
+     "pos": "adj.",
+     "zh": "最喜爱的",
+     "ex": ""
+    },
+    {
+     "en": "foreign",
+     "pos": "adj.",
+     "zh": "外国的",
+     "ex": ""
+    },
+    {
+     "en": "friendly",
+     "pos": "adj.",
+     "zh": "友好的",
+     "ex": ""
+    },
+    {
+     "en": "heavy",
+     "pos": "adj.",
+     "zh": "重的",
+     "ex": ""
+    },
+    {
+     "en": "light",
+     "pos": "adj.",
+     "zh": "轻的",
+     "ex": ""
+    },
+    {
+     "en": "modern",
+     "pos": "adj.",
+     "zh": "现代的",
+     "ex": ""
+    },
+    {
+     "en": "narrow",
+     "pos": "adj.",
+     "zh": "窄的",
+     "ex": ""
+    },
+    {
+     "en": "polite",
+     "pos": "adj.",
+     "zh": "礼貌的",
+     "ex": ""
+    },
+    {
+     "en": "popular",
+     "pos": "adj.",
+     "zh": "流行的",
+     "ex": ""
+    },
+    {
+     "en": "possible",
+     "pos": "adj.",
+     "zh": "可能的",
+     "ex": ""
+    },
+    {
+     "en": "proud",
+     "pos": "adj.",
+     "zh": "自豪的",
+     "ex": ""
+    },
+    {
+     "en": "serious",
+     "pos": "adj.",
+     "zh": "严肃的",
+     "ex": ""
+    },
+    {
+     "en": "sharp",
+     "pos": "adj.",
+     "zh": "锋利的",
+     "ex": ""
+    },
+    {
+     "en": "special",
+     "pos": "adj.",
+     "zh": "特别的",
+     "ex": ""
+    },
+    {
+     "en": "strange",
+     "pos": "adj.",
+     "zh": "奇怪的",
+     "ex": ""
+    },
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "zh": "可怕的",
+     "ex": ""
+    },
+    {
+     "en": "thick",
+     "pos": "adj.",
+     "zh": "厚的",
+     "ex": ""
+    },
+    {
+     "en": "thin",
+     "pos": "adj.",
+     "zh": "薄的",
+     "ex": ""
+    },
+    {
+     "en": "unusual",
+     "pos": "adj.",
+     "zh": "不寻常的",
+     "ex": ""
+    },
+    {
+     "en": "useful",
+     "pos": "adj.",
+     "zh": "有用的",
+     "ex": ""
+    },
+    {
+     "en": "wide",
+     "pos": "adj.",
+     "zh": "宽的",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

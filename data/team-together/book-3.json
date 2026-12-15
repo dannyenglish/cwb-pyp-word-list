@@ -1,0 +1,2460 @@
+{
+  "id": "book-3",
+  "title": "Book 3 · Grade 3",
+  "subtitle": "Team Together · Level 3",
+  "groups": [
+    {
+      "id": "unit-1",
+      "title": "Unit 1 · Starter",
+      "note": "Vocabulary: Starter",
+      "words": [
+        {
+          "en": "the UK",
+          "pos": "",
+          "zh": "英国",
+          "ex": "The UK is in Europe"
+        },
+        {
+          "en": "the USA",
+          "pos": "",
+          "zh": "美国",
+          "ex": "The USA is a big country in North America"
+        },
+        {
+          "en": "China",
+          "pos": "",
+          "zh": "中国",
+          "ex": "China is known for its rich history"
+        },
+        {
+          "en": "Turkey",
+          "pos": "",
+          "zh": "火鸡",
+          "ex": "I want to visit Turkey for my vacation.\""
+        },
+        {
+          "en": "Australia",
+          "pos": "",
+          "zh": "澳大利亚",
+          "ex": "Australia is famous for its unique wildlife"
+        },
+        {
+          "en": "Argentina",
+          "pos": "",
+          "zh": "阿根廷",
+          "ex": "Argentina is known for its tango music"
+        },
+        {
+          "en": "canoeing",
+          "pos": "",
+          "zh": "划独木舟",
+          "ex": "I enjoy canoeing in the summer"
+        },
+        {
+          "en": "going shopping",
+          "pos": "",
+          "zh": "去购物",
+          "ex": "He loves going shopping with his dad"
+        },
+        {
+          "en": "reading",
+          "pos": "",
+          "zh": "阅读",
+          "ex": "I like reading books in my free time"
+        },
+        {
+          "en": "playing tennis",
+          "pos": "",
+          "zh": "打网球",
+          "ex": "Playing tennis is a fun sport"
+        },
+        {
+          "en": "playing table tennis",
+          "pos": "",
+          "zh": "打乒乓球",
+          "ex": "I'm not very good at playing table tennis"
+        },
+        {
+          "en": "playing football",
+          "pos": "",
+          "zh": "踢足球",
+          "ex": "I play football with my friends on weekends"
+        },
+        {
+          "en": "basketball",
+          "pos": "",
+          "zh": "篮球",
+          "ex": "Basketball is an exciting sport to watch"
+        },
+        {
+          "en": "swimming",
+          "pos": "",
+          "zh": "游泳",
+          "ex": "Swimming is a great way to stay active"
+        },
+        {
+          "en": "plus",
+          "pos": "",
+          "zh": "加",
+          "ex": "Three plus seven equals ten"
+        },
+        {
+          "en": "minus",
+          "pos": "",
+          "zh": "减",
+          "ex": "30 minus 5 leaves 25"
+        },
+        {
+          "en": "equals",
+          "pos": "",
+          "zh": "等于",
+          "ex": "Thirty minus five equals twenty-five"
+        },
+        {
+          "en": "ten",
+          "pos": "",
+          "zh": "十",
+          "ex": "I have ten fingers on my hands"
+        },
+        {
+          "en": "twenty",
+          "pos": "",
+          "zh": "二十",
+          "ex": "There are twenty students in our class"
+        },
+        {
+          "en": "thirty",
+          "pos": "",
+          "zh": "三十",
+          "ex": "She is going to turn thirty years old next week"
+        },
+        {
+          "en": "forty",
+          "pos": "",
+          "zh": "四十",
+          "ex": "My dad is fourty"
+        },
+        {
+          "en": "fifty",
+          "pos": "",
+          "zh": "五十",
+          "ex": "I have fifty marbles in my collection"
+        },
+        {
+          "en": "sixty",
+          "pos": "",
+          "zh": "六十",
+          "ex": "She's sixty years old and still active"
+        },
+        {
+          "en": "seventy",
+          "pos": "",
+          "zh": "七十",
+          "ex": "Seventy is a big number"
+        },
+        {
+          "en": "eighty",
+          "pos": "",
+          "zh": "八十",
+          "ex": "I bought a book for eighty cents"
+        },
+        {
+          "en": "ninety",
+          "pos": "",
+          "zh": "九十",
+          "ex": "Ninety percent is almost the full amount"
+        },
+        {
+          "en": "one hundred",
+          "pos": "",
+          "zh": "一百",
+          "ex": "One hundred is a round number"
+        },
+        {
+          "en": "twenty-one",
+          "pos": "",
+          "zh": "二十一",
+          "ex": "I'll be twenty-one years old next month"
+        },
+        {
+          "en": "twenty-two",
+          "pos": "",
+          "zh": "二十二",
+          "ex": "My friend is turning twenty-two on her birthday"
+        },
+        {
+          "en": "twenty-three",
+          "pos": "",
+          "zh": "二十三",
+          "ex": "It's a warm day, and it's twenty-three degrees outside"
+        },
+        {
+          "en": "twenty-four",
+          "pos": "",
+          "zh": "二十四",
+          "ex": "I have twenty-four crayons in my box"
+        },
+        {
+          "en": "twenty-five",
+          "pos": "",
+          "zh": "二十五",
+          "ex": "The bus arrives at twenty-five past the hour"
+        },
+        {
+          "en": "twenty-six",
+          "pos": "",
+          "zh": "二十六",
+          "ex": "I'll be twenty-six in a few years"
+        },
+        {
+          "en": "twenty-seven",
+          "pos": "",
+          "zh": "二十七",
+          "ex": "I have twenty-seven marbles in my collection"
+        },
+        {
+          "en": "twenty-eight",
+          "pos": "",
+          "zh": "二十八",
+          "ex": "There are twenty-eight days in February"
+        },
+        {
+          "en": "twenty-nine",
+          "pos": "",
+          "zh": "二十九",
+          "ex": "She will be twenty-nine years old on her birthday"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "title": "Unit 2 · New School",
+      "note": "Vocabulary: New School",
+      "words": [
+        {
+          "en": "Maths",
+          "pos": "",
+          "zh": "数学",
+          "ex": "I have Maths class in the morning"
+        },
+        {
+          "en": "Natural Science",
+          "pos": "",
+          "zh": "自然科学",
+          "ex": "Natural Science is my favorite subject"
+        },
+        {
+          "en": "PE",
+          "pos": "",
+          "zh": "聚乙烯醇",
+          "ex": "I enjoy playing sports during PE"
+        },
+        {
+          "en": "Music",
+          "pos": "",
+          "zh": "音乐",
+          "ex": "We have Music there once a week"
+        },
+        {
+          "en": "science lab",
+          "pos": "",
+          "zh": "科学实验室",
+          "ex": "We did experiments in the science lab"
+        },
+        {
+          "en": "headteacher",
+          "pos": "",
+          "zh": "校长",
+          "ex": "This is our headteacher, Mr Morgan"
+        },
+        {
+          "en": "Spanish",
+          "pos": "",
+          "zh": "西班牙语",
+          "ex": "I'm learning Spanish as my second language"
+        },
+        {
+          "en": "Social Science",
+          "pos": "",
+          "zh": "社会科学",
+          "ex": "Social Science teaches us about society"
+        },
+        {
+          "en": "ICT",
+          "pos": "",
+          "zh": "信息通信技术",
+          "ex": "I'm good at using computers in ICT class"
+        },
+        {
+          "en": "English",
+          "pos": "",
+          "zh": "英语",
+          "ex": "I like reading English books"
+        },
+        {
+          "en": "Art",
+          "pos": "",
+          "zh": "艺术",
+          "ex": "I love painting and drawing in Art class"
+        },
+        {
+          "en": "dinner lady",
+          "pos": "",
+          "zh": "晚餐女士",
+          "ex": "The dinner ladies are really nice"
+        },
+        {
+          "en": "canteen",
+          "pos": "",
+          "zh": "食堂",
+          "ex": "This is the canteen"
+        },
+        {
+          "en": "always",
+          "pos": "",
+          "zh": "总是",
+          "ex": "But she's always so busy!"
+        },
+        {
+          "en": "often",
+          "pos": "",
+          "zh": "经常",
+          "ex": "What do you often do?"
+        },
+        {
+          "en": "usually",
+          "pos": "",
+          "zh": "通常",
+          "ex": "The school day in the UK usually starts at 9 o'clock"
+        },
+        {
+          "en": "sometimes",
+          "pos": "",
+          "zh": "有时",
+          "ex": "I play with my friends sometimes after school"
+        },
+        {
+          "en": "never",
+          "pos": "",
+          "zh": "从不",
+          "ex": "What do you never do?"
+        },
+        {
+          "en": "every day",
+          "pos": "",
+          "zh": "每天",
+          "ex": "She plays the piano every day"
+        },
+        {
+          "en": "twice a week",
+          "pos": "",
+          "zh": "每周两次",
+          "ex": "She plays tennis twice a week"
+        },
+        {
+          "en": "at the weekend",
+          "pos": "",
+          "zh": "在周末",
+          "ex": "I go swimming at the weekend"
+        },
+        {
+          "en": "three times a week",
+          "pos": "",
+          "zh": "每周三次",
+          "ex": "She goes swimming three times a week"
+        },
+        {
+          "en": "once a week",
+          "pos": "",
+          "zh": "每周一次",
+          "ex": "We have PE once a week"
+        },
+        {
+          "en": "primary school",
+          "pos": "",
+          "zh": "小学",
+          "ex": "This is a primary school in the UK"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "title": "Unit 3 · Picnic time!",
+      "note": "Vocabulary: Picnic time!",
+      "words": [
+        {
+          "en": "fruit",
+          "pos": "",
+          "zh": "水果",
+          "ex": "Apples and bananas are my favorite fruits"
+        },
+        {
+          "en": "vegetables",
+          "pos": "",
+          "zh": "蔬菜",
+          "ex": "It's bread with vegetables or meat curry inside"
+        },
+        {
+          "en": "sandwiches",
+          "pos": "",
+          "zh": "三明治",
+          "ex": "I can make some sandwiches"
+        },
+        {
+          "en": "cereal",
+          "pos": "",
+          "zh": "麦片",
+          "ex": "I like to have cereal for breakfast"
+        },
+        {
+          "en": "noodles",
+          "pos": "",
+          "zh": "面条",
+          "ex": "Noodles are a quick and easy meal"
+        },
+        {
+          "en": "milkshake",
+          "pos": "",
+          "zh": "奶昔",
+          "ex": "I enjoy a strawberry milkshake on a hot day"
+        },
+        {
+          "en": "crisps",
+          "pos": "",
+          "zh": "薯片",
+          "ex": "I have some crisps as a snack"
+        },
+        {
+          "en": "cupcakes",
+          "pos": "",
+          "zh": "纸杯蛋糕",
+          "ex": "She baked delicious cupcakes for the party"
+        },
+        {
+          "en": "salad",
+          "pos": "",
+          "zh": "沙拉",
+          "ex": "I'm having a salad with my lunch"
+        },
+        {
+          "en": "tea",
+          "pos": "",
+          "zh": "茶",
+          "ex": "And is there a lot of tea?"
+        },
+        {
+          "en": "coffee",
+          "pos": "",
+          "zh": "咖啡",
+          "ex": "I drink a cup of coffee in the morning"
+        },
+        {
+          "en": "lemonade",
+          "pos": "",
+          "zh": "柠檬水",
+          "ex": "Does lemonade come from the lemonade lake?"
+        },
+        {
+          "en": "sweet",
+          "pos": "",
+          "zh": "甜的",
+          "ex": "They make this sweet tea with milk or fruit"
+        },
+        {
+          "en": "savoury",
+          "pos": "",
+          "zh": "咸味的",
+          "ex": "I prefer savoury snacks over sweet ones"
+        },
+        {
+          "en": "a little",
+          "pos": "",
+          "zh": "一点",
+          "ex": "I put a little sugar in my tea"
+        },
+        {
+          "en": "a few",
+          "pos": "",
+          "zh": "几个",
+          "ex": "I have a few cookies left in the jar"
+        },
+        {
+          "en": "some",
+          "pos": "",
+          "zh": "一些",
+          "ex": "There are some apples in the fruit basket"
+        },
+        {
+          "en": "a lot of",
+          "pos": "",
+          "zh": "很多",
+          "ex": "I have a lot of books on my shelf"
+        },
+        {
+          "en": "a can of lemonade",
+          "pos": "",
+          "zh": "一罐柠檬水",
+          "ex": "He bought a can of lemonade at the store"
+        },
+        {
+          "en": "a bottle of water",
+          "pos": "",
+          "zh": "一瓶水",
+          "ex": "Are there any bottles of water?"
+        },
+        {
+          "en": "a bowl of soup",
+          "pos": "",
+          "zh": "一碗汤",
+          "ex": "I had a bowl of soup for dinner"
+        },
+        {
+          "en": "a cup of coffee",
+          "pos": "",
+          "zh": "一杯咖啡",
+          "ex": "She enjoys a cup of coffee with cream"
+        },
+        {
+          "en": "a glass of milk",
+          "pos": "",
+          "zh": "一杯牛奶",
+          "ex": "I'm drinking a glass of milk before bed"
+        },
+        {
+          "en": "a plate of sandwiches",
+          "pos": "",
+          "zh": "一盘三明治",
+          "ex": "Are there any plates of sandwiches?"
+        },
+        {
+          "en": "a box of cereal",
+          "pos": "",
+          "zh": "一盒麦片",
+          "ex": "We need to buy a box of cereal for breakfast"
+        },
+        {
+          "en": "a bag of fruit",
+          "pos": "",
+          "zh": "一袋水果",
+          "ex": "I picked up a bag of fresh fruit at the market"
+        },
+        {
+          "en": "spoon",
+          "pos": "",
+          "zh": "勺子",
+          "ex": "You don't need a plate, you just need a spoon!"
+        },
+        {
+          "en": "straw",
+          "pos": "",
+          "zh": "稻草",
+          "ex": "You drink it with a straw"
+        },
+        {
+          "en": "chopsticks",
+          "pos": "",
+          "zh": "筷子",
+          "ex": "Japanese people eat sushi with chopsticks"
+        },
+        {
+          "en": "stick",
+          "pos": "",
+          "zh": "戳",
+          "ex": "They put cake or fruit on sticks and dip them into warm chocolate"
+        },
+        {
+          "en": "delicious",
+          "pos": "",
+          "zh": "美味的",
+          "ex": "It is a really delicious apple pie!"
+        },
+        {
+          "en": "Anything else?",
+          "pos": "",
+          "zh": "还要别的吗？",
+          "ex": "Would you like anything else? No, that's it, thanks"
+        },
+        {
+          "en": "help",
+          "pos": "",
+          "zh": "帮助",
+          "ex": "How can I help you?"
+        },
+        {
+          "en": "put",
+          "pos": "",
+          "zh": "放",
+          "ex": "Then, you put cheese, an egg yolk, milk and a little salt into a bowl"
+        },
+        {
+          "en": "egg yolk",
+          "pos": "",
+          "zh": "蛋黄",
+          "ex": "I like to cook my eggs with the yellow egg yolk in the middle"
+        },
+        {
+          "en": "mix",
+          "pos": "",
+          "zh": "混合",
+          "ex": "Then, you mix it together"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "title": "Unit 4 · Along the river",
+      "note": "Vocabulary: Along the river",
+      "words": [
+        {
+          "en": "river",
+          "pos": "",
+          "zh": "河",
+          "ex": "Where's the widest river?"
+        },
+        {
+          "en": "town",
+          "pos": "",
+          "zh": "城镇",
+          "ex": "I live in a small town"
+        },
+        {
+          "en": "mountain",
+          "pos": "",
+          "zh": "山",
+          "ex": "Where's the highest mountain?"
+        },
+        {
+          "en": "forest",
+          "pos": "",
+          "zh": "森林",
+          "ex": "Wow, this forest is beautiful!"
+        },
+        {
+          "en": "hill",
+          "pos": "",
+          "zh": "爬坡道",
+          "ex": "The hill is steep and takes effort to climb"
+        },
+        {
+          "en": "island",
+          "pos": "",
+          "zh": "岛",
+          "ex": "Where's the most beautiful island?"
+        },
+        {
+          "en": "lake",
+          "pos": "",
+          "zh": "湖",
+          "ex": "We had a picnic by the lake"
+        },
+        {
+          "en": "waterfall",
+          "pos": "",
+          "zh": "瀑布",
+          "ex": "The waterfall is a beautiful natural wonder"
+        },
+        {
+          "en": "city",
+          "pos": "",
+          "zh": "城市",
+          "ex": "Where's the most interesting city?"
+        },
+        {
+          "en": "wide",
+          "pos": "",
+          "zh": "宽的",
+          "ex": "The river is wide and difficult to swim across"
+        },
+        {
+          "en": "deep",
+          "pos": "",
+          "zh": "深的",
+          "ex": "The well is deep, so be careful near it"
+        },
+        {
+          "en": "high",
+          "pos": "",
+          "zh": "高的",
+          "ex": "The mountain is high and covered in snow"
+        },
+        {
+          "en": "rubbish",
+          "pos": "",
+          "zh": "垃圾",
+          "ex": "OK, first, put the gloves on and pick up the rubbish"
+        },
+        {
+          "en": "wood",
+          "pos": "",
+          "zh": "木头",
+          "ex": "Put wood and cans in the biggest bags"
+        },
+        {
+          "en": "be careful",
+          "pos": "",
+          "zh": "当心",
+          "ex": "Be careful when crossing the street!"
+        },
+        {
+          "en": "exciting",
+          "pos": "",
+          "zh": "令人兴奋的",
+          "ex": "What's more exciting than swimming outside?"
+        },
+        {
+          "en": "interesting",
+          "pos": "",
+          "zh": "有趣的",
+          "ex": "The book I'm reading is very interesting"
+        },
+        {
+          "en": "delicious",
+          "pos": "",
+          "zh": "美味的",
+          "ex": "I made a delicious cake for dessert"
+        },
+        {
+          "en": "beautiful",
+          "pos": "",
+          "zh": "美丽的",
+          "ex": "The sunset is so beautiful tonight"
+        },
+        {
+          "en": "boring",
+          "pos": "",
+          "zh": "无聊的",
+          "ex": "Some people find math boring, but I like it"
+        },
+        {
+          "en": "famous",
+          "pos": "",
+          "zh": "著名的",
+          "ex": "Paris is famous for the Eiffel Tower"
+        },
+        {
+          "en": "dangerous",
+          "pos": "",
+          "zh": "危险的",
+          "ex": "Where's the most dangerous sea?"
+        },
+        {
+          "en": "difficult",
+          "pos": "",
+          "zh": "难的",
+          "ex": "Learning a new language can be difficult"
+        },
+        {
+          "en": "canyon",
+          "pos": "",
+          "zh": "峡谷",
+          "ex": "You can walk from the top of the canyon down to the Colorado River"
+        },
+        {
+          "en": "go along",
+          "pos": "",
+          "zh": "附和",
+          "ex": "We can go along the riverbank"
+        },
+        {
+          "en": "go across",
+          "pos": "",
+          "zh": "穿过",
+          "ex": "Go across the road"
+        },
+        {
+          "en": "go from to",
+          "pos": "",
+          "zh": "从 到",
+          "ex": "We will go from the town to the forest"
+        },
+        {
+          "en": "turn left",
+          "pos": "",
+          "zh": "左转",
+          "ex": "Turn left at the hospital"
+        },
+        {
+          "en": "right",
+          "pos": "",
+          "zh": "右边的",
+          "ex": "I wrire with my right pen"
+        },
+        {
+          "en": "go straight ahead",
+          "pos": "",
+          "zh": "直走",
+          "ex": "To get to the park, go straight ahead"
+        },
+        {
+          "en": "it's on the left",
+          "pos": "",
+          "zh": "它在左边",
+          "ex": "The bakery is easy to find; it's on the left side of the street"
+        },
+        {
+          "en": "up",
+          "pos": "",
+          "zh": "向上",
+          "ex": "We need to hike up the mountain"
+        },
+        {
+          "en": "down",
+          "pos": "",
+          "zh": "向下",
+          "ex": "Careful, don't slip and go down the hill"
+        },
+        {
+          "en": "top",
+          "pos": "",
+          "zh": "顶部",
+          "ex": "I placed the cup on the top shelf"
+        },
+        {
+          "en": "bottom",
+          "pos": "",
+          "zh": "底部",
+          "ex": "It's on the bottom shelf"
+        },
+        {
+          "en": "above",
+          "pos": "",
+          "zh": "多于",
+          "ex": "The airplane is above the clouds"
+        },
+        {
+          "en": "below",
+          "pos": "",
+          "zh": "以下",
+          "ex": "It's below the bread"
+        },
+        {
+          "en": "what",
+          "pos": "",
+          "zh": "什么",
+          "ex": "What is it?"
+        },
+        {
+          "en": "where",
+          "pos": "",
+          "zh": "在哪里",
+          "ex": "Where are you?"
+        },
+        {
+          "en": "why",
+          "pos": "",
+          "zh": "为什么",
+          "ex": "Why do you like it?"
+        },
+        {
+          "en": "when",
+          "pos": "",
+          "zh": "什么时候",
+          "ex": "When is the party?"
+        },
+        {
+          "en": "who",
+          "pos": "",
+          "zh": "谁",
+          "ex": "Who is she?"
+        },
+        {
+          "en": "pond",
+          "pos": "",
+          "zh": "池塘",
+          "ex": "Some plants grow in lakes and ponds"
+        },
+        {
+          "en": "freshwater",
+          "pos": "",
+          "zh": "淡水",
+          "ex": "The water in ponds and lakes is called freshwater"
+        },
+        {
+          "en": "water lily",
+          "pos": "",
+          "zh": "睡莲",
+          "ex": "A water lily can grow in freshwater"
+        },
+        {
+          "en": "float",
+          "pos": "",
+          "zh": "漂浮",
+          "ex": "It's got big leaves to help it float on the water"
+        },
+        {
+          "en": "seaweed",
+          "pos": "",
+          "zh": "海藻",
+          "ex": "Seaweed is a green or brown plant and it grows in the sea"
+        },
+        {
+          "en": "salty water",
+          "pos": "",
+          "zh": "咸水",
+          "ex": "Water in the sea isn't freshwater, it's salty water!"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "title": "Unit 5 · All about jobs",
+      "note": "Vocabulary: All about jobs",
+      "words": [
+        {
+          "en": "scientist",
+          "pos": "",
+          "zh": "科学家",
+          "ex": "A scientist studies many interesting things"
+        },
+        {
+          "en": "actor",
+          "pos": "",
+          "zh": "演员",
+          "ex": "The actor performed on stage last night"
+        },
+        {
+          "en": "farmer",
+          "pos": "",
+          "zh": "农夫",
+          "ex": "The farmer grows crops and raises animals"
+        },
+        {
+          "en": "mechanic",
+          "pos": "",
+          "zh": "机械师",
+          "ex": "I'm a mechanic!"
+        },
+        {
+          "en": "musician",
+          "pos": "",
+          "zh": "音乐家",
+          "ex": "The musician plays the guitar beautifully"
+        },
+        {
+          "en": "chef",
+          "pos": "",
+          "zh": "厨师",
+          "ex": "The chef cooks delicious meals in the restaurant"
+        },
+        {
+          "en": "firefighter",
+          "pos": "",
+          "zh": "消防队员",
+          "ex": "A firefighter helps in emergencies"
+        },
+        {
+          "en": "police officer",
+          "pos": "",
+          "zh": "警察",
+          "ex": "What's the police officer saying to you?"
+        },
+        {
+          "en": "waitress",
+          "pos": "",
+          "zh": "女服务员",
+          "ex": "The waiter and waitress serve customers in the cafe"
+        },
+        {
+          "en": "waiter",
+          "pos": "",
+          "zh": "服务员",
+          "ex": "The waiter served us delicious food at the restaurant"
+        },
+        {
+          "en": "actress",
+          "pos": "",
+          "zh": "演员",
+          "ex": "The actress was in a famous movie"
+        },
+        {
+          "en": "vet",
+          "pos": "",
+          "zh": "兽医",
+          "ex": "The vet takes care of sick animals"
+        },
+        {
+          "en": "singer",
+          "pos": "",
+          "zh": "歌手",
+          "ex": "The singer has a lovely voice"
+        },
+        {
+          "en": "bus driver",
+          "pos": "",
+          "zh": "公交车司机",
+          "ex": "The bus driver drives the school bus"
+        },
+        {
+          "en": "cook",
+          "pos": "",
+          "zh": "厨师",
+          "ex": "I am cooking soup"
+        },
+        {
+          "en": "sing",
+          "pos": "",
+          "zh": "唱歌",
+          "ex": "I like to sing songs in the shower"
+        },
+        {
+          "en": "play the violin",
+          "pos": "",
+          "zh": "拉小提琴",
+          "ex": "I can sing and play the violin"
+        },
+        {
+          "en": "look after a dog",
+          "pos": "",
+          "zh": "照顾狗",
+          "ex": "I look after a dog as a pet"
+        },
+        {
+          "en": "serve drinks",
+          "pos": "",
+          "zh": "提供饮料",
+          "ex": "The waitress serves drinks to customers"
+        },
+        {
+          "en": "grow vegetables",
+          "pos": "",
+          "zh": "种植蔬菜",
+          "ex": "My mom grows vegetables in our garden"
+        },
+        {
+          "en": "act",
+          "pos": "",
+          "zh": "表演",
+          "ex": "I like to act in school plays"
+        },
+        {
+          "en": "study Science",
+          "pos": "",
+          "zh": "学习科学",
+          "ex": "I study Science to learn about the world"
+        },
+        {
+          "en": "burglar",
+          "pos": "",
+          "zh": "窃贼",
+          "ex": "Maybe it's a burglar"
+        },
+        {
+          "en": "put litter in the bin",
+          "pos": "",
+          "zh": "把垃圾放进垃圾桶",
+          "ex": "You must put your litter in the bin"
+        },
+        {
+          "en": "drop litter",
+          "pos": "",
+          "zh": "乱扔垃圾",
+          "ex": "And you mustn't drop any litter!"
+        },
+        {
+          "en": "follow the rules",
+          "pos": "",
+          "zh": "遵守规则",
+          "ex": "It's important to follow the rules in class"
+        },
+        {
+          "en": "break the rules",
+          "pos": "",
+          "zh": "违反规则",
+          "ex": "You mustn't break the rules at school"
+        },
+        {
+          "en": "shout in class",
+          "pos": "",
+          "zh": "在课堂上大声喊叫",
+          "ex": "Please don't shout in class; be quiet"
+        },
+        {
+          "en": "be quiet in class",
+          "pos": "",
+          "zh": "课堂上保持安静",
+          "ex": "It's important to be quiet in class during lessons"
+        },
+        {
+          "en": "arrive on time",
+          "pos": "",
+          "zh": "准时到达",
+          "ex": "We need to arrive on time for the party"
+        },
+        {
+          "en": "be late",
+          "pos": "",
+          "zh": "迟到",
+          "ex": "He was late for the meeting"
+        },
+        {
+          "en": "must",
+          "pos": "",
+          "zh": "必须",
+          "ex": "You must finish your homework before bedtime"
+        },
+        {
+          "en": "mustn't",
+          "pos": "",
+          "zh": "不可以",
+          "ex": "You mustn't talk loudly during the movie"
+        },
+        {
+          "en": "raven",
+          "pos": "",
+          "zh": "乌鸦",
+          "ex": "A raven is a black bird"
+        },
+        {
+          "en": "need",
+          "pos": "",
+          "zh": "需要",
+          "ex": "I need an ambulance, please"
+        },
+        {
+          "en": "address",
+          "pos": "",
+          "zh": "地址",
+          "ex": "My address is 123 Main Street"
+        },
+        {
+          "en": "phone number",
+          "pos": "",
+          "zh": "电话号码",
+          "ex": "My phone number is 7933 473823"
+        },
+        {
+          "en": "rocket engineer",
+          "pos": "",
+          "zh": "火箭工程师",
+          "ex": "A rocket engineer designs spacecraft"
+        },
+        {
+          "en": "foley artist",
+          "pos": "",
+          "zh": "拟音艺术家",
+          "ex": "A foley artist creates sound effects for movies"
+        },
+        {
+          "en": "video game animator",
+          "pos": "",
+          "zh": "视频游戏动画师",
+          "ex": "A video game animator designs characters and animations"
+        }
+      ]
+    },
+    {
+      "id": "unit-6",
+      "title": "Unit 6 · Hobbies",
+      "note": "Vocabulary: Hobbies",
+      "words": [
+        {
+          "en": "go fishing",
+          "pos": "",
+          "zh": "钓鱼",
+          "ex": "When do you go fishing?"
+        },
+        {
+          "en": "play computer games",
+          "pos": "",
+          "zh": "玩电脑游戏",
+          "ex": "I like to play computer games with my friends"
+        },
+        {
+          "en": "go sailing",
+          "pos": "",
+          "zh": "去开船吧",
+          "ex": "They go sailing on the lake every summer"
+        },
+        {
+          "en": "go windsurfing",
+          "pos": "",
+          "zh": "去滑浪风帆",
+          "ex": "I'd rather go windsurfing"
+        },
+        {
+          "en": "play chess",
+          "pos": "",
+          "zh": "下棋",
+          "ex": "They're playing chess"
+        },
+        {
+          "en": "play board games",
+          "pos": "",
+          "zh": "玩棋盘游戏",
+          "ex": "We play board games on family game night"
+        },
+        {
+          "en": "build a robot",
+          "pos": "",
+          "zh": "建造一个机器人",
+          "ex": "I want to build a robot as a school project"
+        },
+        {
+          "en": "dress up",
+          "pos": "",
+          "zh": "装扮",
+          "ex": "Children enjoy dressing up in costumes for Halloween"
+        },
+        {
+          "en": "knit",
+          "pos": "",
+          "zh": "针织",
+          "ex": "My grandma knows how to knit warm scarves"
+        },
+        {
+          "en": "sew",
+          "pos": "",
+          "zh": "缝",
+          "ex": "She can sew beautiful dresses"
+        },
+        {
+          "en": "skip",
+          "pos": "",
+          "zh": "跳过",
+          "ex": "Let's skip rope together in the park"
+        },
+        {
+          "en": "kick",
+          "pos": "",
+          "zh": "踢",
+          "ex": "She's kicking a ball"
+        },
+        {
+          "en": "hobby",
+          "pos": "",
+          "zh": "爱好",
+          "ex": "What are your hobbies?"
+        },
+        {
+          "en": "want",
+          "pos": "",
+          "zh": "想",
+          "ex": "I want to go climbing, too"
+        },
+        {
+          "en": "breath",
+          "pos": "",
+          "zh": "气息",
+          "ex": "But why are you breathing loudly and quickly?"
+        },
+        {
+          "en": "nest",
+          "pos": "",
+          "zh": "巢",
+          "ex": "It can't get back to its nest!"
+        },
+        {
+          "en": "can",
+          "pos": "",
+          "zh": "能",
+          "ex": "I can go sailing"
+        },
+        {
+          "en": "can't",
+          "pos": "",
+          "zh": "不能",
+          "ex": "I can't play board games"
+        },
+        {
+          "en": "well",
+          "pos": "",
+          "zh": "出色地",
+          "ex": "Mary can dance well"
+        },
+        {
+          "en": "badly",
+          "pos": "",
+          "zh": "严重地",
+          "ex": "He sings badly, but he enjoys it"
+        },
+        {
+          "en": "loudly",
+          "pos": "",
+          "zh": "大声地",
+          "ex": "I can sing very loudly"
+        },
+        {
+          "en": "quiet",
+          "pos": "",
+          "zh": "安静的",
+          "ex": "Please be quiet while the baby is sleeping"
+        },
+        {
+          "en": "carefully",
+          "pos": "",
+          "zh": "小心",
+          "ex": "She can play chess carefully"
+        },
+        {
+          "en": "quickly",
+          "pos": "",
+          "zh": "迅速地",
+          "ex": "She can skip very quickly"
+        },
+        {
+          "en": "slowly",
+          "pos": "",
+          "zh": "慢慢地",
+          "ex": "She walks slowly because she injured her foot"
+        },
+        {
+          "en": "easily",
+          "pos": "",
+          "zh": "容易地",
+          "ex": "She can knit easily"
+        },
+        {
+          "en": "bat",
+          "pos": "",
+          "zh": "球棒",
+          "ex": "You play baseball with a bat and a ball"
+        },
+        {
+          "en": "diamond",
+          "pos": "",
+          "zh": "钻石",
+          "ex": "You must hit the ball, then you run quickly around the diamond"
+        },
+        {
+          "en": "wicket",
+          "pos": "",
+          "zh": "便门",
+          "ex": "You must stand at a wicket"
+        },
+        {
+          "en": "want to",
+          "pos": "",
+          "zh": "想要",
+          "ex": "Do you want to play a computer game?"
+        },
+        {
+          "en": "not really",
+          "pos": "",
+          "zh": "并不真地",
+          "ex": "I am not really sure about that idea"
+        },
+        {
+          "en": "I'd rather",
+          "pos": "",
+          "zh": "我宁愿",
+          "ex": "I'd rather play chess"
+        },
+        {
+          "en": "climbing",
+          "pos": "",
+          "zh": "攀登",
+          "ex": "Do you love climbing trees?"
+        },
+        {
+          "en": "races",
+          "pos": "",
+          "zh": "比赛",
+          "ex": "We've got a lot of fun races, too!"
+        },
+        {
+          "en": "trampoline",
+          "pos": "",
+          "zh": "蹦床",
+          "ex": "Jump as high as you can on our amazing trampolines!"
+        },
+        {
+          "en": "arts and crafts",
+          "pos": "",
+          "zh": "工艺品",
+          "ex": "Come and try your hand at lots of different arts and crafts!"
+        }
+      ]
+    },
+    {
+      "id": "unit-7",
+      "title": "Unit 7 · Our town",
+      "note": "Vocabulary: Our town",
+      "words": [
+        {
+          "en": "market",
+          "pos": "",
+          "zh": "市场",
+          "ex": "There were a lot of markets, but there weren't any cinemas"
+        },
+        {
+          "en": "square",
+          "pos": "",
+          "zh": "正方形",
+          "ex": "The town square is a popular meeting place"
+        },
+        {
+          "en": "shopping centre",
+          "pos": "",
+          "zh": "购物中心",
+          "ex": "There are a lot of shopping centres, markets and cinemas"
+        },
+        {
+          "en": "car park",
+          "pos": "",
+          "zh": "停车场",
+          "ex": "There weren't any cars or car parks, but there were a lot of horses"
+        },
+        {
+          "en": "train station",
+          "pos": "",
+          "zh": "火车站",
+          "ex": "There weren't any trains or train stations"
+        },
+        {
+          "en": "bus stop",
+          "pos": "",
+          "zh": "巴士站",
+          "ex": "I waited at the bus stop for the next bus"
+        },
+        {
+          "en": "hotel",
+          "pos": "",
+          "zh": "酒店",
+          "ex": "We stayed at a nice hotel during our vacation"
+        },
+        {
+          "en": "theatre",
+          "pos": "",
+          "zh": "剧院",
+          "ex": "Let's go to the theatre"
+        },
+        {
+          "en": "café",
+          "pos": "",
+          "zh": "咖啡馆",
+          "ex": "I like to have coffee at the café in the morning"
+        },
+        {
+          "en": "clothes shop",
+          "pos": "",
+          "zh": "服装店",
+          "ex": "The clothes shop has a sale on jeans"
+        },
+        {
+          "en": "bridge",
+          "pos": "",
+          "zh": "桥",
+          "ex": "Galata Bridge was the only bridge in Istanbul"
+        },
+        {
+          "en": "zoo",
+          "pos": "",
+          "zh": "动物园",
+          "ex": "We saw many animals at the zoo"
+        },
+        {
+          "en": "noisy",
+          "pos": "",
+          "zh": "吵闹的",
+          "ex": "There weren't a lot of noisy roads"
+        },
+        {
+          "en": "busy",
+          "pos": "",
+          "zh": "忙的",
+          "ex": "There are busy roads and car parks"
+        },
+        {
+          "en": "cheap",
+          "pos": "",
+          "zh": "便宜的",
+          "ex": "There were a lot of small, cheap shops"
+        },
+        {
+          "en": "expensive",
+          "pos": "",
+          "zh": "贵的",
+          "ex": "There weren't any expensive hotels"
+        },
+        {
+          "en": "quiet",
+          "pos": "",
+          "zh": "安静的",
+          "ex": "Today it's quiet inside, but many years ago it was very noisy"
+        },
+        {
+          "en": "safe",
+          "pos": "",
+          "zh": "安全的",
+          "ex": "This town was very quiet and safe"
+        },
+        {
+          "en": "ancient",
+          "pos": "",
+          "zh": "古老的",
+          "ex": "Our ancient square and park!"
+        },
+        {
+          "en": "modern",
+          "pos": "",
+          "zh": "现代的",
+          "ex": "Now there's a modern shopping centre"
+        },
+        {
+          "en": "tower",
+          "pos": "",
+          "zh": "塔",
+          "ex": "It was the tallest tower in the world for 34 years!"
+        },
+        {
+          "en": "view",
+          "pos": "",
+          "zh": "景色",
+          "ex": "At the top there's a restaurant, and you can see beautiful views of the busy city of Toronto"
+        },
+        {
+          "en": "Opera House",
+          "pos": "",
+          "zh": "歌剧院",
+          "ex": "Sydney Opera House looks like a boat, too"
+        },
+        {
+          "en": "popular",
+          "pos": "",
+          "zh": "流行的",
+          "ex": "In Roman times it was very popular and people watched shows there"
+        },
+        {
+          "en": "What was it like?",
+          "pos": "",
+          "zh": "是什么样子的？",
+          "ex": "What was it like? It was very new and modern"
+        },
+        {
+          "en": "should",
+          "pos": "",
+          "zh": "应该",
+          "ex": "You should go and see it!"
+        },
+        {
+          "en": "road",
+          "pos": "",
+          "zh": "道路",
+          "ex": "The roads weren't very"
+        },
+        {
+          "en": "careful",
+          "pos": "",
+          "zh": "小心的",
+          "ex": "Be careful when you cross the road"
+        },
+        {
+          "en": "pretty",
+          "pos": "",
+          "zh": "漂亮的",
+          "ex": "She's wearing a pretty dress today"
+        },
+        {
+          "en": "slow",
+          "pos": "",
+          "zh": "慢的",
+          "ex": "The turtle moves very slow"
+        },
+        {
+          "en": "bad",
+          "pos": "",
+          "zh": "坏的",
+          "ex": "He had a bad day at school"
+        },
+        {
+          "en": "naughty",
+          "pos": "",
+          "zh": "淘气",
+          "ex": "The naughty puppy chewed my shoes"
+        },
+        {
+          "en": "brave",
+          "pos": "",
+          "zh": "勇敢的",
+          "ex": "The firefighter is very brave"
+        }
+      ]
+    },
+    {
+      "id": "unit-8",
+      "title": "Unit 8 · In Roman times",
+      "note": "Vocabulary: In Roman times",
+      "words": [
+        {
+          "en": "rain",
+          "pos": "",
+          "zh": "雨",
+          "ex": "When it rains, the rainwater runs into a river on a hill or a mountain"
+        },
+        {
+          "en": "source",
+          "pos": "",
+          "zh": "来源",
+          "ex": "The start of a river is called its source"
+        },
+        {
+          "en": "flow",
+          "pos": "",
+          "zh": "流动",
+          "ex": "Rivers then flow or run down into a valley"
+        },
+        {
+          "en": "valley",
+          "pos": "",
+          "zh": "谷",
+          "ex": "We hiked through a beautiful valley"
+        },
+        {
+          "en": "lake",
+          "pos": "",
+          "zh": "湖",
+          "ex": "Some rivers make a lake in the valley"
+        },
+        {
+          "en": "river",
+          "pos": "",
+          "zh": "河",
+          "ex": "Some rivers have more than one tributary"
+        },
+        {
+          "en": "tributary",
+          "pos": "",
+          "zh": "支流",
+          "ex": "Some rivers have a tributary"
+        },
+        {
+          "en": "waterfall",
+          "pos": "",
+          "zh": "瀑布",
+          "ex": "Rivers can also have waterfalls and rockpools in them"
+        },
+        {
+          "en": "island",
+          "pos": "",
+          "zh": "岛",
+          "ex": "Big rivers sometimes have an island in them"
+        },
+        {
+          "en": "mouth",
+          "pos": "",
+          "zh": "嘴",
+          "ex": "This place is called the mouth of the river"
+        },
+        {
+          "en": "wall",
+          "pos": "",
+          "zh": "墙",
+          "ex": "I think they're the walls of a building!"
+        },
+        {
+          "en": "helmet",
+          "pos": "",
+          "zh": "头盔",
+          "ex": "You wear a helmet on your head for safety while biking"
+        },
+        {
+          "en": "coins",
+          "pos": "",
+          "zh": "硬币",
+          "ex": "I put my coins in a jar to save them"
+        },
+        {
+          "en": "jug",
+          "pos": "",
+          "zh": "壶",
+          "ex": "She poured juice from the jug into a glass"
+        },
+        {
+          "en": "shield",
+          "pos": "",
+          "zh": "盾",
+          "ex": "The knight held his shield to protect himself"
+        },
+        {
+          "en": "jewellery",
+          "pos": "",
+          "zh": "首饰",
+          "ex": "She wore beautiful jewellery, including a ring and a necklace"
+        },
+        {
+          "en": "ring",
+          "pos": "",
+          "zh": "戒指",
+          "ex": "I wear a ring on my finger"
+        },
+        {
+          "en": "necklace",
+          "pos": "",
+          "zh": "项链",
+          "ex": "You wear a necklace around your neck"
+        },
+        {
+          "en": "mosaic",
+          "pos": "",
+          "zh": "马赛克",
+          "ex": "It's a mosaic"
+        },
+        {
+          "en": "stone",
+          "pos": "",
+          "zh": "石头",
+          "ex": "This stone wall was 135 kilometres long!"
+        },
+        {
+          "en": "iron",
+          "pos": "",
+          "zh": "铁",
+          "ex": "Iron is a heavy metal"
+        },
+        {
+          "en": "clay",
+          "pos": "",
+          "zh": "黏土",
+          "ex": "And they used clay from the ground to make jugs!"
+        },
+        {
+          "en": "made of",
+          "pos": "",
+          "zh": "编成",
+          "ex": "It's made of stone"
+        },
+        {
+          "en": "wear",
+          "pos": "",
+          "zh": "穿",
+          "ex": "You wear it on your hand"
+        },
+        {
+          "en": "use",
+          "pos": "",
+          "zh": "使用情况",
+          "ex": "The Romans used stone from these hills to build their houses"
+        },
+        {
+          "en": "live",
+          "pos": "",
+          "zh": "住",
+          "ex": "The Romans lived around here"
+        },
+        {
+          "en": "work",
+          "pos": "",
+          "zh": "工作",
+          "ex": "She works at a hospital as a nurse"
+        },
+        {
+          "en": "visit",
+          "pos": "",
+          "zh": "拜访",
+          "ex": "When did you visit the museum?"
+        },
+        {
+          "en": "stop",
+          "pos": "",
+          "zh": "停止",
+          "ex": "He stopped to take a break from work"
+        },
+        {
+          "en": "need",
+          "pos": "",
+          "zh": "需要",
+          "ex": "Did they need warm clothes?"
+        },
+        {
+          "en": "arrive",
+          "pos": "",
+          "zh": "到达",
+          "ex": "When we arrived, I listened to all the people talking and shouting"
+        },
+        {
+          "en": "start",
+          "pos": "",
+          "zh": "开始",
+          "ex": "I need to start my homework now"
+        },
+        {
+          "en": "important",
+          "pos": "",
+          "zh": "重要的",
+          "ex": "The city of Bath, or Aquae Sulis, was an important Roman town"
+        },
+        {
+          "en": "soldier",
+          "pos": "",
+          "zh": "士兵",
+          "ex": "Roman soldiers walked along the wall every day"
+        },
+        {
+          "en": "do",
+          "pos": "",
+          "zh": "做",
+          "ex": "What should I do?"
+        },
+        {
+          "en": "should",
+          "pos": "",
+          "zh": "应该",
+          "ex": "You should wear old clothes"
+        },
+        {
+          "en": "diary",
+          "pos": "",
+          "zh": "日记",
+          "ex": "My name is Marcus Fabius Julius and this is my first diary"
+        },
+        {
+          "en": "people",
+          "pos": "",
+          "zh": "人们",
+          "ex": "My father says that 50,000 people can be inside the Colosseum!"
+        },
+        {
+          "en": "winner",
+          "pos": "",
+          "zh": "优胜者",
+          "ex": "But the Romans were the winners, of course!"
+        }
+      ]
+    },
+    {
+      "id": "unit-9",
+      "title": "Unit 9 · Let's celebrate",
+      "note": "Vocabulary: Let's celebrate",
+      "words": [
+        {
+          "en": "funfair",
+          "pos": "",
+          "zh": "游乐场",
+          "ex": "Were there funfairs when you were small, Granny?"
+        },
+        {
+          "en": "big wheel",
+          "pos": "",
+          "zh": "摩天轮",
+          "ex": "The big wheel at the amusement park is so tall"
+        },
+        {
+          "en": "rollercoaster",
+          "pos": "",
+          "zh": "过山车",
+          "ex": "We screamed on the rollercoaster"
+        },
+        {
+          "en": "band",
+          "pos": "",
+          "zh": "乐队",
+          "ex": "The band played our favorite songs at the concert"
+        },
+        {
+          "en": "wedding",
+          "pos": "",
+          "zh": "婚礼",
+          "ex": "Look, there's a wedding"
+        },
+        {
+          "en": "bride",
+          "pos": "",
+          "zh": "新娘",
+          "ex": "The bride looked beautiful in her white dress"
+        },
+        {
+          "en": "groom",
+          "pos": "",
+          "zh": "新郎",
+          "ex": "The groom wore a sharp suit on his wedding day"
+        },
+        {
+          "en": "invitation",
+          "pos": "",
+          "zh": "邀请函",
+          "ex": "I received an invitation to my friend's party"
+        },
+        {
+          "en": "party",
+          "pos": "",
+          "zh": "聚会",
+          "ex": "Did you have a birthday party?"
+        },
+        {
+          "en": "party games",
+          "pos": "",
+          "zh": "派对游戏",
+          "ex": "Did you play some party games?"
+        },
+        {
+          "en": "costume",
+          "pos": "",
+          "zh": "服装",
+          "ex": "I wore a funny costume on Halloween.\""
+        },
+        {
+          "en": "party hat",
+          "pos": "",
+          "zh": "派对帽",
+          "ex": "We all wore funny party hats!"
+        },
+        {
+          "en": "get married",
+          "pos": "",
+          "zh": "结婚",
+          "ex": "Where did you get married, Grandad?"
+        },
+        {
+          "en": "wore",
+          "pos": "",
+          "zh": "穿过",
+          "ex": "I wore this dress at our wedding"
+        },
+        {
+          "en": "had",
+          "pos": "",
+          "zh": "有过",
+          "ex": "\"She had a delicious cake for her birth"
+        },
+        {
+          "en": "drank",
+          "pos": "",
+          "zh": "喝过",
+          "ex": "We drank juice at the picnic"
+        },
+        {
+          "en": "gave",
+          "pos": "",
+          "zh": "给过",
+          "ex": "He gave me a gift for my graduation"
+        },
+        {
+          "en": "did",
+          "pos": "",
+          "zh": "做过",
+          "ex": "I did my homework after school"
+        },
+        {
+          "en": "went",
+          "pos": "",
+          "zh": "去了",
+          "ex": "We went to the beach for a swim"
+        },
+        {
+          "en": "saw",
+          "pos": "",
+          "zh": "看见",
+          "ex": "They saw a shooting star in the sky"
+        },
+        {
+          "en": "ate",
+          "pos": "",
+          "zh": "吃过",
+          "ex": "We ate pizza at the party"
+        },
+        {
+          "en": "got",
+          "pos": "",
+          "zh": "得到",
+          "ex": "I got a new bicycle for my sixth birthday"
+        },
+        {
+          "en": "first",
+          "pos": "",
+          "zh": "第一个",
+          "ex": "This is my first day at school"
+        },
+        {
+          "en": "second",
+          "pos": "",
+          "zh": "第二届",
+          "ex": "The second book on the shelf is my favorite"
+        },
+        {
+          "en": "third",
+          "pos": "",
+          "zh": "第三届",
+          "ex": "She came in third place in the race"
+        },
+        {
+          "en": "fourth",
+          "pos": "",
+          "zh": "第四届",
+          "ex": "Today is the fourth of July"
+        },
+        {
+          "en": "fifth",
+          "pos": "",
+          "zh": "第五届",
+          "ex": "He lives on the fifth floor of the apartment building"
+        },
+        {
+          "en": "sixth",
+          "pos": "",
+          "zh": "第六届",
+          "ex": "My sixth birthday party was a lot of fun"
+        },
+        {
+          "en": "seventh",
+          "pos": "",
+          "zh": "第七届",
+          "ex": "The seventh student in line will lead the class"
+        },
+        {
+          "en": "eighth",
+          "pos": "",
+          "zh": "第八届",
+          "ex": "She was born on the eighth of May"
+        },
+        {
+          "en": "ninth",
+          "pos": "",
+          "zh": "第九届",
+          "ex": "I'm on the ninth page of my book"
+        },
+        {
+          "en": "tenth",
+          "pos": "",
+          "zh": "第十届",
+          "ex": "He won the tenth place in the competition"
+        },
+        {
+          "en": "eleventh",
+          "pos": "",
+          "zh": "第十一届",
+          "ex": "On the eleventh day of Christmas, we sing carols"
+        },
+        {
+          "en": "twelfth",
+          "pos": "",
+          "zh": "第十二届",
+          "ex": "The twelfth month of the year is December"
+        },
+        {
+          "en": "thirteenth",
+          "pos": "",
+          "zh": "第十三届",
+          "ex": "The thirteenth floor is considered unlucky by some"
+        },
+        {
+          "en": "fourteenth",
+          "pos": "",
+          "zh": "第十四届",
+          "ex": "We're going on our fourteenth family vacation"
+        },
+        {
+          "en": "fifteenth",
+          "pos": "",
+          "zh": "第十五届",
+          "ex": "She celebrated her fifteenth birthday last week"
+        },
+        {
+          "en": "sixteenth",
+          "pos": "",
+          "zh": "第十六届",
+          "ex": "I'll see you on the sixteenth of this month"
+        },
+        {
+          "en": "seventeenth",
+          "pos": "",
+          "zh": "第十七届",
+          "ex": "He celebrated his seventeenth birthday last week"
+        },
+        {
+          "en": "eighteenth",
+          "pos": "",
+          "zh": "第十八届",
+          "ex": "The eighteenth of December is my sister's birthday"
+        },
+        {
+          "en": "nineteenth",
+          "pos": "",
+          "zh": "第十九届",
+          "ex": "She's turning nineteen years old tomorrow"
+        },
+        {
+          "en": "twentieth",
+          "pos": "",
+          "zh": "第二十届",
+          "ex": "Today is the twentieth of September"
+        },
+        {
+          "en": "thirtieth",
+          "pos": "",
+          "zh": "第三十届",
+          "ex": "We'll meet again on the thirtieth of the month"
+        },
+        {
+          "en": "lantern",
+          "pos": "",
+          "zh": "灯笼",
+          "ex": "People write messages on paper lanterns"
+        },
+        {
+          "en": "barbecue",
+          "pos": "",
+          "zh": "烧烤",
+          "ex": "Families like to have picnics and barbecues on Australia Day"
+        },
+        {
+          "en": "maypole",
+          "pos": "",
+          "zh": "五月柱舞",
+          "ex": "In many towns and villages, you can see traditional dances, like maypole dancing and morris dancing"
+        },
+        {
+          "en": "matter",
+          "pos": "",
+          "zh": "事项",
+          "ex": "What's the matter?I can't find my bag!"
+        }
+      ]
+    },
+    {
+      "id": "unit-10",
+      "title": "Unit 10 · Holiday time",
+      "note": "Vocabulary: Holiday time",
+      "words": [
+        {
+          "en": "build a sandcastle",
+          "pos": "",
+          "zh": "堆沙堡",
+          "ex": "I'm going to build a new sandcastle!"
+        },
+        {
+          "en": "go snorkelling",
+          "pos": "",
+          "zh": "去浮潜",
+          "ex": "I'm going to go snorkelling!"
+        },
+        {
+          "en": "swimsuit",
+          "pos": "",
+          "zh": "泳衣",
+          "ex": "I wore my swimsuit to the beach"
+        },
+        {
+          "en": "swimming trunks",
+          "pos": "",
+          "zh": "泳裤",
+          "ex": "He put on his swimming trunks and went to the pool"
+        },
+        {
+          "en": "sunhat",
+          "pos": "",
+          "zh": "遮阳帽",
+          "ex": "She wore a sunhat to protect herself from the sun"
+        },
+        {
+          "en": "go surfing",
+          "pos": "",
+          "zh": "去冲浪",
+          "ex": "Let's go surfing at the beach tomorrow"
+        },
+        {
+          "en": "ice cream",
+          "pos": "",
+          "zh": "冰淇淋",
+          "ex": "I want to buy an ice cream from the ice cream truck"
+        },
+        {
+          "en": "rockpool",
+          "pos": "",
+          "zh": "潮池",
+          "ex": "We explored the rockpool and found interesting creatures"
+        },
+        {
+          "en": "sunglasses",
+          "pos": "",
+          "zh": "太阳镜",
+          "ex": "Don't forget your sunglasses to shield your eyes from the sun"
+        },
+        {
+          "en": "beach towel",
+          "pos": "",
+          "zh": "沙滩浴巾",
+          "ex": "Unfortunalety, I left my beach towel at home"
+        },
+        {
+          "en": "bucket",
+          "pos": "",
+          "zh": "水桶",
+          "ex": "I used a bucket to build sandcastles at the beach"
+        },
+        {
+          "en": "fishing net",
+          "pos": "",
+          "zh": "渔网",
+          "ex": "It's trapped in a fishing net"
+        },
+        {
+          "en": "go sightseeing",
+          "pos": "",
+          "zh": "观光",
+          "ex": "Are we going to go sightseeing together?"
+        },
+        {
+          "en": "tahe a bus tour",
+          "pos": "",
+          "zh": "乘巴士游览",
+          "ex": "Are we going to take a bus tour?"
+        },
+        {
+          "en": "go hiking",
+          "pos": "",
+          "zh": "去远足",
+          "ex": "We plan to go hiking in the mountains next weekend"
+        },
+        {
+          "en": "go mountain biking",
+          "pos": "",
+          "zh": "去山地骑行",
+          "ex": "Are we going to go mountain biking?"
+        },
+        {
+          "en": "climb a mountain",
+          "pos": "",
+          "zh": "爬山",
+          "ex": "I dream to climb the highest mountain in the world"
+        },
+        {
+          "en": "go camping",
+          "pos": "",
+          "zh": "去露营",
+          "ex": "Are we going to go camping by a waterfall?"
+        },
+        {
+          "en": "visit a theme park",
+          "pos": "",
+          "zh": "去主题公园",
+          "ex": "This summer, we are going to visit a theme park and a festival"
+        },
+        {
+          "en": "visit a waterpark",
+          "pos": "",
+          "zh": "去水上乐园",
+          "ex": "I spent a lot of time at a local waterpark last summer"
+        },
+        {
+          "en": "holiday",
+          "pos": "",
+          "zh": "假期",
+          "ex": "What are we going to do on holiday?"
+        },
+        {
+          "en": "vacation",
+          "pos": "",
+          "zh": "假期",
+          "ex": "Our vacation to the seaside was so relaxing"
+        },
+        {
+          "en": "cottage",
+          "pos": "",
+          "zh": "小屋",
+          "ex": "We go to our summer cottage by the lake"
+        },
+        {
+          "en": "like to",
+          "pos": "",
+          "zh": "喜欢",
+          "ex": "I'd like to go to the beach!"
+        },
+        {
+          "en": "prefer to",
+          "pos": "",
+          "zh": "更喜欢",
+          "ex": "I'd prefer to swim in the pool"
+        },
+        {
+          "en": "Let's go",
+          "pos": "",
+          "zh": "我们走吧",
+          "ex": "Let's go to the waterpark!"
+        },
+        {
+          "en": "village",
+          "pos": "",
+          "zh": "村庄",
+          "ex": "I live in a small village in Turkey"
+        },
+        {
+          "en": "message",
+          "pos": "",
+          "zh": "信息",
+          "ex": "I'm going to tell you a story about a message in a bottle"
+        },
+        {
+          "en": "bottle",
+          "pos": "",
+          "zh": "瓶子",
+          "ex": "Aslan found a very old bottle on the beach"
+        },
+        {
+          "en": "get dressed",
+          "pos": "",
+          "zh": "穿衣服",
+          "ex": "I need to get dressed for the party tonight"
+        },
+        {
+          "en": "get undressed",
+          "pos": "",
+          "zh": "脱衣服",
+          "ex": "After swimming, I'll get undressed and change"
+        },
+        {
+          "en": "put on",
+          "pos": "",
+          "zh": "穿",
+          "ex": "She put on a beautiful dress for the special occasion"
+        },
+        {
+          "en": "take off",
+          "pos": "",
+          "zh": "起飞",
+          "ex": "Take off your shoes before entering the house"
+        },
+        {
+          "en": "invite",
+          "pos": "",
+          "zh": "邀请",
+          "ex": "We should invite our friends over for a barbecue"
+        },
+        {
+          "en": "lose",
+          "pos": "",
+          "zh": "丢失",
+          "ex": "I don't want to lose my sunglasses; they're my favorite"
+        }
+      ]
+    },
+    {
+      "id": "unit-11",
+      "title": "Unit 11 · Transport",
+      "note": "Vocabulary: Transport",
+      "words": [
+        {
+          "en": "horse and cart",
+          "pos": "",
+          "zh": "马车",
+          "ex": "Many people used a horse and cart to go from town to town"
+        },
+        {
+          "en": "outside steps",
+          "pos": "",
+          "zh": "室外台阶",
+          "ex": "He climbed the wooden outside steps and rang the bell"
+        },
+        {
+          "en": "steam train",
+          "pos": "",
+          "zh": "蒸汽火车",
+          "ex": "There were steam trains and trams 100 years ago, too"
+        },
+        {
+          "en": "tram",
+          "pos": "",
+          "zh": "有轨电车",
+          "ex": "We couldn't find a tram stop anywhere"
+        },
+        {
+          "en": "road crossing",
+          "pos": "",
+          "zh": "人行横道",
+          "ex": "Roads weren't safe because there were no traffic lights and no road crossings"
+        },
+        {
+          "en": "traffic lights",
+          "pos": "",
+          "zh": "交通信号灯",
+          "ex": "The traffic lights turned red, so we stopped our car"
+        },
+        {
+          "en": "transport",
+          "pos": "",
+          "zh": "交通工具",
+          "ex": "One hundred years ago transport was very different"
+        },
+        {
+          "en": "ambulance",
+          "pos": "",
+          "zh": "救护车",
+          "ex": "The ambulance arrived quickly to help the injured person"
+        },
+        {
+          "en": "fire engine",
+          "pos": "",
+          "zh": "消防车",
+          "ex": "When there's a fire, the fire engine rushes to the scene"
+        },
+        {
+          "en": "police car",
+          "pos": "",
+          "zh": "警车",
+          "ex": "The police car patrolled the neighborhood to keep it safe"
+        },
+        {
+          "en": "New Year",
+          "pos": "",
+          "zh": "新年",
+          "ex": "The 31st of December is New Year's Eve"
+        },
+        {
+          "en": "midnight",
+          "pos": "",
+          "zh": "午夜",
+          "ex": "At midnight we sing a song together"
+        },
+        {
+          "en": "firework",
+          "pos": "",
+          "zh": "焰火",
+          "ex": "Often there are some fireworks outside"
+        },
+        {
+          "en": "resolution",
+          "pos": "",
+          "zh": "新年愿望",
+          "ex": "A resolution is something you want to do in the new year"
+        },
+        {
+          "en": "friendship",
+          "pos": "",
+          "zh": "友谊",
+          "ex": "Our friendship started in kindergarden"
+        },
+        {
+          "en": "card",
+          "pos": "",
+          "zh": "卡片",
+          "ex": "Children sometimes make cards for their friends"
+        },
+        {
+          "en": "message",
+          "pos": "",
+          "zh": "信息",
+          "ex": "They write messages or poems inside the cards"
+        },
+        {
+          "en": "poem",
+          "pos": "",
+          "zh": "诗歌",
+          "ex": "I wrote a short poem about my favorite flower"
+        },
+        {
+          "en": "gift",
+          "pos": "",
+          "zh": "礼物",
+          "ex": "Some children give a small gift to their friend, like a friendship bracelet or some chocolate"
+        },
+        {
+          "en": "character",
+          "pos": "",
+          "zh": "角色",
+          "ex": "We all dress up as characters from our favourite books"
+        },
+        {
+          "en": "parade",
+          "pos": "",
+          "zh": "游行",
+          "ex": "There's a parade around the school"
+        },
+        {
+          "en": "assembly",
+          "pos": "",
+          "zh": "集会",
+          "ex": "We walk around the school and then there's a special assembly in the school hall"
+        }
+      ]
+    }
+  ]
+}

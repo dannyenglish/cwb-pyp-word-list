@@ -1,0 +1,386 @@
+{
+ "id": "esl-g3-s1",
+ "title": "Grade 3 · Semester 1",
+ "subtitle": "ESL 知识清单 · 6 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · Where were you born?",
+   "note": "询问与回答出生地、居住地；世界地理常识",
+   "patterns": [
+    "Where were you born?",
+    "I was born in …",
+    "Do you live in …?",
+    "Yes, I do. / No, I don't.",
+    "I live in …",
+    "When did you move to …?"
+   ],
+   "grammar": "一般过去时（was/were, moved, visited）；情态动词 may / can；比较级与最高级",
+   "words": [
+    {
+     "en": "China",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "America",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "England",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a primary school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a seaside city",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tourist",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · My hometown",
+   "note": "描述家乡、乡村生活；进行比较",
+   "patterns": [
+    "as + adj. + as（和……一样）",
+    "比较级 + than（比……更）",
+    "the + 最高级（最……）"
+   ],
+   "grammar": "形容词比较级和最高级；there be 结构；宾语从句；一般过去时",
+   "words": [
+    {
+     "en": "a hill",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a river",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pond",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an orchard",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a farm",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pine tree",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a peony",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a duck",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "do housework",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · Making a phone call",
+   "note": "打电话用语；表达意愿；介绍各国首都",
+   "patterns": [
+    "This is … speaking.",
+    "May I speak to …?",
+    "Hold on, please.",
+    "I'd like to call …",
+    "Could you please help me with …?",
+    "When is the best time to …?"
+   ],
+   "grammar": "一般过去时；现在进行时；You'd better do sth. 表建议",
+   "words": [
+    {
+     "en": "a phone call",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an email",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "WeChat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "London",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Paris",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Tokyo",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a market",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an employment exchange",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · A birthday present",
+   "note": "询问与识别物品；讨论礼物；问路与指路",
+   "patterns": [
+    "What's this? It looks like …",
+    "Guess.",
+    "You can make / send …",
+    "What about …?",
+    "Take the first turn on the left.",
+    "Go past the …"
+   ],
+   "grammar": "情态动词 can 表建议；介词短语描述位置；I don't think that + 从句",
+   "words": [
+    {
+     "en": "a birthday card",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a carnation",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a rose",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "bamboo",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lotus",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "cross the road",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "behind the post office",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · Holidays and festivals",
+   "note": "中外节日；节日活动；描述季节性活动",
+   "patterns": [
+    "What date is …?",
+    "When is …?",
+    "We usually … at …",
+    "My parents would give me …",
+    "What are you going to do?",
+    "I'm going to …"
+   ],
+   "grammar": "一般将来时 be going to；节日前的介词 at / on",
+   "words": [
+    {
+     "en": "Spring Festival",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Christmas",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "National Day",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "lucky money",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a red envelope",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a stocking",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an ice sculpture",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Arbor Day",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Tree Planting Day",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · What do you want to do?",
+   "note": "谈论理想职业；解释原因；阅读幽默故事",
+   "patterns": [
+    "What do you want to be / do when you grow up?",
+    "I want to be a …",
+    "because …",
+    "I like … / I'm good at …"
+   ],
+   "grammar": "want to be；because 原因状语从句；when 时间状语从句；if 条件状语从句",
+   "words": [
+    {
+     "en": "a doctor",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a farmer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a guide",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a scientist",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a policeman",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "help",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grow",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "design",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "learn",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

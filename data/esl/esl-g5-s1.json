@@ -1,0 +1,195 @@
+{
+ "id": "esl-g5-s1",
+ "title": "Grade 5 · Semester 1",
+ "subtitle": "ESL 知识清单 · 4 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · What's the matter with you?",
+   "note": "讨论身体状况",
+   "patterns": [
+    "Have you got a …?",
+    "I've got …"
+   ],
+   "grammar": "现在完成时",
+   "words": [
+    {
+     "en": "a clinic",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pain",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an operator",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a license plate",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a couch",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "some pills",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · At the tailor shop",
+   "note": "表达自己对服装的要求",
+   "patterns": [
+    "What kind of garments would you like?",
+    "What pattern do you prefer?",
+    "I'd prefer …",
+    "What style / fabric would you like?"
+   ],
+   "grammar": "介词的运用",
+   "words": [
+    {
+     "en": "a tailor",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tailor shop",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a piece of checked cloth",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an evening gown",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a collar",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sleeves",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · Get ready for Christmas Day",
+   "note": "圣诞节的习俗",
+   "patterns": [
+    "Shall we …?",
+    "What can we do to …?"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a living room",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a fireplace",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Father Christmas",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "youngsters",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "clean the window",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Great Britain",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · At a dinner party",
+   "note": "讨论派对的事情",
+   "patterns": [
+    "I'm glad you like it.",
+    "Thank you for …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "the roast duck",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "lungs",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a butcher",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a butcher's",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Cheers!",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

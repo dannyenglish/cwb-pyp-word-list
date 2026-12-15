@@ -1,0 +1,743 @@
+{
+ "id": "esl-g2-s1",
+ "title": "Grade 2 · Semester 1",
+ "subtitle": "ESL 知识清单 · 8 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · Days of the week",
+   "note": "表述一周的日程",
+   "patterns": [],
+   "grammar": "",
+   "words": [
+    {
+     "en": "Monday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Tuesday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Wednesday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Thursday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Friday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Saturday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Sunday",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "weekdays",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "weekends",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · Seasons and weather",
+   "note": "描述四季的特征",
+   "patterns": [
+    "What's the weather like today?"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "sunny",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "windy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "cloudy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "rainy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "snowy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Sun",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Moon",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "stars",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Earth",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "spring",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "summer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "autumn",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "winter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "before",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "between",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "after",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · Months of the year",
+   "note": "",
+   "patterns": [
+    "What do you usually do in …?",
+    "I sometimes / often …"
+   ],
+   "grammar": "一般现在时（Unit 1–3）",
+   "words": [
+    {
+     "en": "January",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "February",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "March",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "April",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "May",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "June",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "July",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "August",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "September",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "October",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "November",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "December",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "plant trees",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grow flowers",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "catch fireflies",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "eat ice cream",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pick apples",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pick pears",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "go fishing",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "go camping",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "go for a picnic",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · What's this in English?",
+   "note": "",
+   "patterns": [],
+   "grammar": "用 a pair of 谈论衣物与个人物品",
+   "words": [
+    {
+     "en": "a pair of boots",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of gloves",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of glasses",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of scissors",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of chopsticks",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of compasses",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of trousers",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of pants",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of jeans",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of shoes",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of stockings",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of socks",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · More or less?",
+   "note": "",
+   "patterns": [
+    "This building is 15 meters shorter than that building."
+   ],
+   "grammar": "比较级 Comparison",
+   "words": [
+    {
+     "en": "longer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "shorter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "wider",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "narrower",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "taller",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "bigger",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "smaller",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "heavier",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fewer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "more",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "than",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · Places in China",
+   "note": "",
+   "patterns": [
+    "Tian'anmen Square is in Beijing.",
+    "It's colorful and beautiful.",
+    "It rises in Qinghai, and flows through many places.",
+    "I'm going to visit …",
+    "Are you going to … by train?",
+    "I visited … last year."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "Tian'anmen Square",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Great Wall",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Palace Museum",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Summer Palace",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the West Lake",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Oriental Pearl TV Tower",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Zhongshan Mausoleum",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Potala Palace",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Mount Tai",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Suzhou Gardens",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Grand Canal",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Three Gorges on the Yangtze River",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Yangtze River",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Yellow River",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-7",
+   "title": "Unit 7 · What did your uncle do?",
+   "note": "",
+   "patterns": [
+    "Is she a …?",
+    "What does your uncle do?",
+    "I worked as a …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a cashier",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cleaner",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an accountant",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a designer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lawyer",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a judge",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a manager",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a gardener",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a firefighter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pilot",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a waiter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a waitress",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-8",
+   "title": "Unit 8 · What vegetables do you like?",
+   "note": "",
+   "patterns": [
+    "Do you like …?",
+    "Does your brother like …?",
+    "I had a good time on the farm."
+   ],
+   "grammar": "一般过去时（Unit 6–8）",
+   "words": [
+    {
+     "en": "cabbage",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Chinese cabbage",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "cauliflower",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "spinach",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "broccoli",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "string bean",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "bean sprouts",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "leek",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "eggplant",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "cucumber",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pumpkin",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "white gourd",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

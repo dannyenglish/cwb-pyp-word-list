@@ -1,0 +1,47 @@
+{
+ "id": "grade-4",
+ "title": "Grade 4",
+ "subtitle": "Super Star Awards Plus",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1",
+   "words": []
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2",
+   "words": []
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3",
+   "words": []
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4",
+   "words": []
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5",
+   "words": []
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6",
+   "words": []
+  },
+  {
+   "id": "unit-7",
+   "title": "Unit 7",
+   "words": []
+  },
+  {
+   "id": "unit-8",
+   "title": "Unit 8",
+   "words": []
+  }
+ ]
+}

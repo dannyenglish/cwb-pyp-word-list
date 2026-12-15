@@ -1,0 +1,556 @@
+{
+ "id": "esl-g2-s2",
+ "title": "Grade 2 · Semester 2",
+ "subtitle": "ESL 知识清单 · 8 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · What time is it?",
+   "note": "",
+   "patterns": [
+    "What time is it?",
+    "It's …",
+    "It's time to …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "o'clock",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "half past",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a quarter past",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a quarter to",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · How can I get to the hospital?",
+   "note": "",
+   "patterns": [
+    "It's on the … floor.",
+    "How can I get to …?"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a cinema",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a theatre",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a gym",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a zoo",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a swimming pool",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a music room",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an art room",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lab",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a computer room",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a dining room",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a playground",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "go along",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "turn right",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "turn left",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "at the … crossing",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "walk ahead",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "take the bus",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "get off",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · How far is the supermarket?",
+   "note": "",
+   "patterns": [
+    "How far is …?",
+    "It depends.",
+    "The distance between … and … is about …",
+    "far from",
+    "I go to … by plane / bus / train / …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a bike",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a taxi",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a truck",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lorry",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a motorcycle",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tractor",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a plane",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a helicopter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a spaceship",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · Whose wallet is this?",
+   "note": "",
+   "patterns": [
+    "Whose wallet is this?"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a wallet",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a purse",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a comb",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a mirror",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tooth",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a toothbrush",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a tube of toothpaste",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bar of fancy soap",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · Telephone and messages",
+   "note": "",
+   "patterns": [
+    "Who is speaking?",
+    "May I speak to …, please?",
+    "Hold on, please.",
+    "What are you going to do tomorrow?",
+    "I'm going to …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a telephone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cell phone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a letter",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an envelope",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a stamp",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an email",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a text message",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · Which do you prefer?",
+   "note": "",
+   "patterns": [
+    "Which do you prefer, … or …?",
+    "I prefer … to …",
+    "Would you like to have some …?",
+    "Yes, please."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a cup of coffee",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cup of tea",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a glass of milk",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bottle of mineral water",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bottle of cola",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a can of soda",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an ice cream cone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cupcake",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a glass of juice",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-7",
+   "title": "Unit 7 · Food and sports",
+   "note": "",
+   "patterns": [
+    "You need to eat more …",
+    "You eat too much …"
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "a bowl of porridge",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bowl of rice",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bowl of noodles",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a sandwich",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hot dog",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hamburger",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "three pieces of bread",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "two pieces of meat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shrimp",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "overweight",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "healthy food",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-8",
+   "title": "Unit 8 · The summer holiday is coming",
+   "note": "",
+   "patterns": [
+    "It is in the south / north / east / west of …",
+    "You can see … there.",
+    "I'm going to … there."
+   ],
+   "grammar": "",
+   "words": [
+    {
+     "en": "Huangshan Mountain",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Stone Forest",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Huangguoshu Waterfall",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Lushan Mountain",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Hukou Waterfall",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Jiuzhai Valley",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Gulangyu Island",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Inner Mongolia Grassland",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

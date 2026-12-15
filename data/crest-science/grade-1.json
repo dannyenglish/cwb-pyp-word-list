@@ -1,0 +1,120 @@
+{
+ "id": "grade-1",
+ "title": "Grade 1",
+ "subtitle": "Star Awards",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1",
+   "words": [
+    {
+     "en": "plant",
+     "pos": "n.",
+     "zh": "植物",
+     "ex": ""
+    },
+    {
+     "en": "leaf",
+     "pos": "n.",
+     "zh": "叶子",
+     "ex": ""
+    },
+    {
+     "en": "root",
+     "pos": "n.",
+     "zh": "根",
+     "ex": ""
+    },
+    {
+     "en": "stem",
+     "pos": "n.",
+     "zh": "茎",
+     "ex": ""
+    },
+    {
+     "en": "seed",
+     "pos": "n.",
+     "zh": "种子",
+     "ex": ""
+    },
+    {
+     "en": "soil",
+     "pos": "n.",
+     "zh": "土壤",
+     "ex": ""
+    },
+    {
+     "en": "water",
+     "pos": "n.",
+     "zh": "水",
+     "ex": ""
+    },
+    {
+     "en": "light",
+     "pos": "n.",
+     "zh": "光",
+     "ex": ""
+    },
+    {
+     "en": "air",
+     "pos": "n.",
+     "zh": "空气",
+     "ex": ""
+    },
+    {
+     "en": "grow",
+     "pos": "v.",
+     "zh": "生长",
+     "ex": ""
+    },
+    {
+     "en": "living thing",
+     "pos": "n.",
+     "zh": "生物",
+     "ex": ""
+    },
+    {
+     "en": "habitat",
+     "pos": "n.",
+     "zh": "栖息地",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2",
+   "words": []
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3",
+   "words": []
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4",
+   "words": []
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5",
+   "words": []
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6",
+   "words": []
+  },
+  {
+   "id": "unit-7",
+   "title": "Unit 7",
+   "words": []
+  },
+  {
+   "id": "unit-8",
+   "title": "Unit 8",
+   "words": []
+  }
+ ]
+}

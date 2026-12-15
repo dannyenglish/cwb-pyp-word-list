@@ -1,0 +1,2459 @@
+{
+  "id": "book-1",
+  "title": "Book 1 · Grade 1",
+  "subtitle": "Team Together · Level 1",
+  "groups": [
+    {
+      "id": "unit-1",
+      "title": "Unit 1 · Classroom Language",
+      "note": "Vocabulary: Classroom Language",
+      "words": [
+        {
+          "en": "write",
+          "pos": "",
+          "zh": "写",
+          "ex": "Write your name on the paper"
+        },
+        {
+          "en": "read",
+          "pos": "",
+          "zh": "读",
+          "ex": "Read the story"
+        },
+        {
+          "en": "draw",
+          "pos": "",
+          "zh": "画",
+          "ex": "Draw a picture of your family"
+        },
+        {
+          "en": "listen",
+          "pos": "",
+          "zh": "听",
+          "ex": "Listen to the music"
+        },
+        {
+          "en": "look",
+          "pos": "",
+          "zh": "看",
+          "ex": "Look at the flowers"
+        },
+        {
+          "en": "point",
+          "pos": "",
+          "zh": "指向",
+          "ex": "Point to the red ball"
+        },
+        {
+          "en": "open",
+          "pos": "",
+          "zh": "打开",
+          "ex": "Open your book, please"
+        },
+        {
+          "en": "wave goodbye",
+          "pos": "",
+          "zh": "挥手告别",
+          "ex": "Wave goodbye to your friend, we need to go"
+        },
+        {
+          "en": "sit down",
+          "pos": "",
+          "zh": "坐下",
+          "ex": "Sit down in the chair"
+        },
+        {
+          "en": "pick up",
+          "pos": "",
+          "zh": "捡起",
+          "ex": "Pick up your book from the desk"
+        },
+        {
+          "en": "stand up",
+          "pos": "",
+          "zh": "站起来",
+          "ex": "Stand up and stretch"
+        },
+        {
+          "en": "close your book",
+          "pos": "",
+          "zh": "合上你的书",
+          "ex": "Close your book when you're finished"
+        },
+        {
+          "en": "Hello!",
+          "pos": "",
+          "zh": "你好！",
+          "ex": "Hello! My name is Alex"
+        },
+        {
+          "en": "Hi",
+          "pos": "",
+          "zh": "你好",
+          "ex": "Hi, Max. How are you?"
+        },
+        {
+          "en": "name",
+          "pos": "",
+          "zh": "名字",
+          "ex": "What's your name?"
+        },
+        {
+          "en": "I'm",
+          "pos": "",
+          "zh": "我是",
+          "ex": "I'm Lola. What's your name?"
+        },
+        {
+          "en": "My name",
+          "pos": "",
+          "zh": "我的名字",
+          "ex": "Hello! My name's Max"
+        },
+        {
+          "en": "How old are you?",
+          "pos": "",
+          "zh": "你几岁了？",
+          "ex": "How old are you?  I'm seven"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "title": "Unit 2 · Numbers",
+      "note": "Vocabulary: Numbers",
+      "words": [
+        {
+          "en": "one",
+          "pos": "",
+          "zh": "一",
+          "ex": "I have one apple in my hand"
+        },
+        {
+          "en": "two",
+          "pos": "",
+          "zh": "二",
+          "ex": "There are two dogs playing in the park"
+        },
+        {
+          "en": "three",
+          "pos": "",
+          "zh": "三",
+          "ex": "I ate three cookies for dessert"
+        },
+        {
+          "en": "four",
+          "pos": "",
+          "zh": "四",
+          "ex": "There are four chairs around the table"
+        },
+        {
+          "en": "five",
+          "pos": "",
+          "zh": "五",
+          "ex": "I have five fingers on my left hand"
+        },
+        {
+          "en": "six",
+          "pos": "",
+          "zh": "六",
+          "ex": "There are six students in the classroom"
+        },
+        {
+          "en": "seven",
+          "pos": "",
+          "zh": "七",
+          "ex": "There are seven days in a week"
+        },
+        {
+          "en": "eight",
+          "pos": "",
+          "zh": "八",
+          "ex": "I have eight crayons in my pencil case"
+        },
+        {
+          "en": "nine",
+          "pos": "",
+          "zh": "九",
+          "ex": "There are nine planets in our solar system"
+        },
+        {
+          "en": "ten",
+          "pos": "",
+          "zh": "十",
+          "ex": "I can count from one to ten"
+        },
+        {
+          "en": "how many",
+          "pos": "",
+          "zh": "多少",
+          "ex": "How many balloons?"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "title": "Unit 3 · Colours",
+      "note": "Vocabulary: Colours",
+      "words": [
+        {
+          "en": "red",
+          "pos": "",
+          "zh": "红色的",
+          "ex": "I see a big red balloon"
+        },
+        {
+          "en": "yellow",
+          "pos": "",
+          "zh": "黄色的",
+          "ex": "The sun is  yellow"
+        },
+        {
+          "en": "blue",
+          "pos": "",
+          "zh": "蓝色的",
+          "ex": "My favorite color is blue"
+        },
+        {
+          "en": "green",
+          "pos": "",
+          "zh": "绿色的",
+          "ex": "Look at the green car"
+        },
+        {
+          "en": "black",
+          "pos": "",
+          "zh": "黑色的",
+          "ex": "The cat is black"
+        },
+        {
+          "en": "purple",
+          "pos": "",
+          "zh": "紫色的",
+          "ex": "I like purple flowers"
+        },
+        {
+          "en": "orange",
+          "pos": "",
+          "zh": "橙色的",
+          "ex": "Oranges are tasty and orange"
+        },
+        {
+          "en": "brown",
+          "pos": "",
+          "zh": "棕色的",
+          "ex": "The teddy bear is brown"
+        },
+        {
+          "en": "pink",
+          "pos": "",
+          "zh": "粉色的",
+          "ex": "I love my pink dress"
+        },
+        {
+          "en": "white",
+          "pos": "",
+          "zh": "白色的",
+          "ex": "The snow is white"
+        },
+        {
+          "en": "color",
+          "pos": "",
+          "zh": "颜色",
+          "ex": "What color is it?"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "title": "Unit 4 · Indoor Toys",
+      "note": "Vocabulary: Indoor Toys",
+      "words": [
+        {
+          "en": "car",
+          "pos": "",
+          "zh": "小汽车",
+          "ex": "I have a toy car!"
+        },
+        {
+          "en": "plane",
+          "pos": "",
+          "zh": "飞机",
+          "ex": "The plane is in the sky"
+        },
+        {
+          "en": "puzzle",
+          "pos": "",
+          "zh": "谜",
+          "ex": "Let's play a puzzle together"
+        },
+        {
+          "en": "yoyo",
+          "pos": "",
+          "zh": "溜溜球",
+          "ex": "I have a yoyo"
+        },
+        {
+          "en": "building set",
+          "pos": "",
+          "zh": "建筑套装",
+          "ex": "We play a building set"
+        },
+        {
+          "en": "doll",
+          "pos": "",
+          "zh": "娃娃",
+          "ex": "My doll has clothes"
+        },
+        {
+          "en": "action figure",
+          "pos": "",
+          "zh": "动作人物",
+          "ex": "Look at my action figure!"
+        },
+        {
+          "en": "robot",
+          "pos": "",
+          "zh": "机器人",
+          "ex": "The robot can dance"
+        },
+        {
+          "en": "teddy",
+          "pos": "",
+          "zh": "泰迪熊",
+          "ex": "My teddy bear is soft"
+        },
+        {
+          "en": "dinosaur",
+          "pos": "",
+          "zh": "恐龙",
+          "ex": "I like dinosaurs"
+        },
+        {
+          "en": "alien",
+          "pos": "",
+          "zh": "外星人",
+          "ex": "I like to play with an alien"
+        },
+        {
+          "en": "monster",
+          "pos": "",
+          "zh": "怪物",
+          "ex": "The monster is not scary"
+        },
+        {
+          "en": "helicopter",
+          "pos": "",
+          "zh": "直升机",
+          "ex": "The helicopter is in the air"
+        },
+        {
+          "en": "toy",
+          "pos": "",
+          "zh": "玩具",
+          "ex": "Look at my toys"
+        },
+        {
+          "en": "what",
+          "pos": "",
+          "zh": "什么",
+          "ex": "What is this ?"
+        },
+        {
+          "en": "it is",
+          "pos": "",
+          "zh": "这是",
+          "ex": "It is a car"
+        },
+        {
+          "en": "come in",
+          "pos": "",
+          "zh": "进来",
+          "ex": "Please, come in"
+        },
+        {
+          "en": "know",
+          "pos": "",
+          "zh": "知道",
+          "ex": "I don't know"
+        },
+        {
+          "en": "ready",
+          "pos": "",
+          "zh": "准备好",
+          "ex": "Ready, steady, go! Let's start the race"
+        },
+        {
+          "en": "Yes",
+          "pos": "",
+          "zh": "是的",
+          "ex": "Yes, it is. This is my favorite toy"
+        },
+        {
+          "en": "No",
+          "pos": "",
+          "zh": "不",
+          "ex": "No, it isn't. It's a toy car"
+        },
+        {
+          "en": "museum",
+          "pos": "",
+          "zh": "博物馆",
+          "ex": "It's a museum of toys!"
+        },
+        {
+          "en": "jungle gym",
+          "pos": "",
+          "zh": "攀登架",
+          "ex": "You can play on a jungle gym outside"
+        },
+        {
+          "en": "board game",
+          "pos": "",
+          "zh": "棋盘游戏",
+          "ex": "It's a board game"
+        },
+        {
+          "en": "this is",
+          "pos": "",
+          "zh": "这是",
+          "ex": "This is my teddy"
+        },
+        {
+          "en": "great",
+          "pos": "",
+          "zh": "伟大的",
+          "ex": "Great! I'm happy to play with you"
+        },
+        {
+          "en": "slide",
+          "pos": "",
+          "zh": "滑动",
+          "ex": "I love to slide at the park"
+        },
+        {
+          "en": "bike",
+          "pos": "",
+          "zh": "自行车",
+          "ex": "I ride my bike"
+        },
+        {
+          "en": "scooter",
+          "pos": "",
+          "zh": "小型摩托车",
+          "ex": "I like my scooter"
+        },
+        {
+          "en": "kite",
+          "pos": "",
+          "zh": "风筝",
+          "ex": "Let's fly a kite!"
+        },
+        {
+          "en": "ball",
+          "pos": "",
+          "zh": "球",
+          "ex": "We play with a ball"
+        },
+        {
+          "en": "swing",
+          "pos": "",
+          "zh": "摇摆",
+          "ex": "I like to swing"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "title": "Unit 5 · Classroom Objects",
+      "note": "Vocabulary: Classroom Objects",
+      "words": [
+        {
+          "en": "bag",
+          "pos": "",
+          "zh": "书包",
+          "ex": "I have a bag for things"
+        },
+        {
+          "en": "book",
+          "pos": "",
+          "zh": "书",
+          "ex": "I like to read a book"
+        },
+        {
+          "en": "pencil case",
+          "pos": "",
+          "zh": "铅笔盒",
+          "ex": "All my pencils ad pens are in a pencil case"
+        },
+        {
+          "en": "pen",
+          "pos": "",
+          "zh": "钢笔",
+          "ex": "I have a blue pen"
+        },
+        {
+          "en": "crayon",
+          "pos": "",
+          "zh": "蜡笔",
+          "ex": "I color with crayons"
+        },
+        {
+          "en": "ruler",
+          "pos": "",
+          "zh": "尺子",
+          "ex": "I have a long ruler"
+        },
+        {
+          "en": "pencil sharpener",
+          "pos": "",
+          "zh": "卷笔刀",
+          "ex": "I sharpen my pencil with a sharpener"
+        },
+        {
+          "en": "rubber",
+          "pos": "",
+          "zh": "橡皮",
+          "ex": "I have white rubber"
+        },
+        {
+          "en": "scissors",
+          "pos": "",
+          "zh": "剪刀",
+          "ex": "Be careful with sharp scissors"
+        },
+        {
+          "en": "computer",
+          "pos": "",
+          "zh": "电脑",
+          "ex": "I play games on the computer"
+        },
+        {
+          "en": "cool",
+          "pos": "",
+          "zh": "凉爽的",
+          "ex": "What a cool dinosaur!"
+        },
+        {
+          "en": "stop",
+          "pos": "",
+          "zh": "停止",
+          "ex": "Please stop running in the hall"
+        },
+        {
+          "en": "where",
+          "pos": "",
+          "zh": "在哪里",
+          "ex": "Where's my pen?"
+        },
+        {
+          "en": "mess",
+          "pos": "",
+          "zh": "混乱",
+          "ex": "What a mess!"
+        },
+        {
+          "en": "tidy up",
+          "pos": "",
+          "zh": "整理",
+          "ex": "Let's tidy up"
+        },
+        {
+          "en": "thank you",
+          "pos": "",
+          "zh": "谢谢",
+          "ex": "Thank you for help"
+        },
+        {
+          "en": "well done",
+          "pos": "",
+          "zh": "干得好",
+          "ex": "Well done on completing the task!"
+        },
+        {
+          "en": "on",
+          "pos": "",
+          "zh": "在",
+          "ex": "It's on the desk"
+        },
+        {
+          "en": "under",
+          "pos": "",
+          "zh": "在下面",
+          "ex": "It's under the table"
+        },
+        {
+          "en": "in",
+          "pos": "",
+          "zh": "在",
+          "ex": "It's in the cupboard"
+        },
+        {
+          "en": "school",
+          "pos": "",
+          "zh": "学校",
+          "ex": "Come and see my school"
+        },
+        {
+          "en": "classroom",
+          "pos": "",
+          "zh": "教室",
+          "ex": "This is my classroom"
+        },
+        {
+          "en": "teacher",
+          "pos": "",
+          "zh": "老师",
+          "ex": "My teacher is Mrs Richmond"
+        },
+        {
+          "en": "playground",
+          "pos": "",
+          "zh": "操场",
+          "ex": "This is the playground"
+        },
+        {
+          "en": "library",
+          "pos": "",
+          "zh": "图书馆",
+          "ex": "This is the library"
+        },
+        {
+          "en": "hall",
+          "pos": "",
+          "zh": "大厅",
+          "ex": "I'm in the hall with my friends"
+        },
+        {
+          "en": "lunchtime",
+          "pos": "",
+          "zh": "午餐时间",
+          "ex": "It's lunchtime; let's eat our sandwiches"
+        },
+        {
+          "en": "friend",
+          "pos": "",
+          "zh": "朋友",
+          "ex": "She is my best friend in school"
+        },
+        {
+          "en": "big",
+          "pos": "",
+          "zh": "大的",
+          "ex": "Six big cats sit in a bag"
+        },
+        {
+          "en": "small",
+          "pos": "",
+          "zh": "小的",
+          "ex": "I have a small dog as a pet"
+        },
+        {
+          "en": "our",
+          "pos": "",
+          "zh": "我们的",
+          "ex": "This is our school"
+        },
+        {
+          "en": "here you are",
+          "pos": "",
+          "zh": "给你",
+          "ex": "Here you are, your favorite book"
+        },
+        {
+          "en": "shelf",
+          "pos": "",
+          "zh": "架子",
+          "ex": "My books are on the shelf"
+        },
+        {
+          "en": "cupboard",
+          "pos": "",
+          "zh": "橱柜",
+          "ex": "We keep dishes in the cupboard"
+        },
+        {
+          "en": "desk",
+          "pos": "",
+          "zh": "课桌",
+          "ex": "I do homework at my desk"
+        },
+        {
+          "en": "chair",
+          "pos": "",
+          "zh": "椅子",
+          "ex": "I sit on a chair"
+        },
+        {
+          "en": "table",
+          "pos": "",
+          "zh": "桌子",
+          "ex": "We eat at the table"
+        }
+      ]
+    },
+    {
+      "id": "unit-6",
+      "title": "Unit 6 · Body",
+      "note": "Vocabulary: Body",
+      "words": [
+        {
+          "en": "head",
+          "pos": "",
+          "zh": "头",
+          "ex": "I wear a hat on my head"
+        },
+        {
+          "en": "face",
+          "pos": "",
+          "zh": "脸",
+          "ex": "I have a happy face"
+        },
+        {
+          "en": "tummy",
+          "pos": "",
+          "zh": "肚子",
+          "ex": "My tummy is full after dinner"
+        },
+        {
+          "en": "arms",
+          "pos": "",
+          "zh": "武器",
+          "ex": "I wave with my arms and hands"
+        },
+        {
+          "en": "hands",
+          "pos": "",
+          "zh": "手",
+          "ex": "I clap my hands"
+        },
+        {
+          "en": "fingers",
+          "pos": "",
+          "zh": "手指",
+          "ex": "I have 10 fingers on my hands"
+        },
+        {
+          "en": "legs",
+          "pos": "",
+          "zh": "腿",
+          "ex": "I walk with my legs"
+        },
+        {
+          "en": "knees",
+          "pos": "",
+          "zh": "膝盖",
+          "ex": "I have 2 knees"
+        },
+        {
+          "en": "feet",
+          "pos": "",
+          "zh": "脚",
+          "ex": "I wear funny socks on my feet"
+        },
+        {
+          "en": "toes",
+          "pos": "",
+          "zh": "脚趾",
+          "ex": "I have 10 toes on my feet"
+        },
+        {
+          "en": "body",
+          "pos": "",
+          "zh": "身体",
+          "ex": "This is my body"
+        },
+        {
+          "en": "see",
+          "pos": "",
+          "zh": "看",
+          "ex": "Who can you see?"
+        },
+        {
+          "en": "have",
+          "pos": "",
+          "zh": "有",
+          "ex": "I have got one head"
+        },
+        {
+          "en": "together",
+          "pos": "",
+          "zh": "一起",
+          "ex": "Let's put it together!"
+        },
+        {
+          "en": "robot",
+          "pos": "",
+          "zh": "机器人",
+          "ex": "My toy robot can walk and talk"
+        },
+        {
+          "en": "dragon",
+          "pos": "",
+          "zh": "龙",
+          "ex": "Look at our dragon costume!"
+        },
+        {
+          "en": "New Year",
+          "pos": "",
+          "zh": "新年",
+          "ex": "I like Chinese New Year at school"
+        },
+        {
+          "en": "picture",
+          "pos": "",
+          "zh": "图片",
+          "ex": "Look at my picture"
+        },
+        {
+          "en": "dinosaur",
+          "pos": "",
+          "zh": "恐龙",
+          "ex": "I have a really cool dinosaur bone"
+        },
+        {
+          "en": "van",
+          "pos": "",
+          "zh": "货车",
+          "ex": "I buy ice cream from a van"
+        },
+        {
+          "en": "fantastic",
+          "pos": "",
+          "zh": "极好的",
+          "ex": "The book is fantastic"
+        },
+        {
+          "en": "noisy",
+          "pos": "",
+          "zh": "吵闹的",
+          "ex": "The helicopter is noisy"
+        },
+        {
+          "en": "funny",
+          "pos": "",
+          "zh": "有趣的",
+          "ex": "The alien is funny"
+        },
+        {
+          "en": "scary",
+          "pos": "",
+          "zh": "可怕的",
+          "ex": "The monster is scary"
+        },
+        {
+          "en": "favourite",
+          "pos": "",
+          "zh": "最喜爱的",
+          "ex": "What's your favourite book?"
+        },
+        {
+          "en": "Cinderella",
+          "pos": "",
+          "zh": "灰姑娘",
+          "ex": "My favourite Disney princess is Cinderella"
+        },
+        {
+          "en": "The Jungle Book",
+          "pos": "",
+          "zh": "丛林之书",
+          "ex": "The Jungle Book is about animals"
+        },
+        {
+          "en": "The Gingerbread Man",
+          "pos": "",
+          "zh": "姜饼人",
+          "ex": "My favourite book is the Gingerbread Man"
+        }
+      ]
+    },
+    {
+      "id": "unit-7",
+      "title": "Unit 7 · Movement Verbs",
+      "note": "Vocabulary: Movement Verbs",
+      "words": [
+        {
+          "en": "move",
+          "pos": "",
+          "zh": "移动",
+          "ex": "I can move my arms and legs"
+        },
+        {
+          "en": "bend",
+          "pos": "",
+          "zh": "弯曲",
+          "ex": "I can bend my knees"
+        },
+        {
+          "en": "stretch",
+          "pos": "",
+          "zh": "拉紧",
+          "ex": "I stretch my arms up high"
+        },
+        {
+          "en": "touch",
+          "pos": "",
+          "zh": "触摸",
+          "ex": "We can touch with our hands and feet"
+        },
+        {
+          "en": "stamp",
+          "pos": "",
+          "zh": "邮票",
+          "ex": "I like to stamp my feet"
+        },
+        {
+          "en": "clap",
+          "pos": "",
+          "zh": "拍",
+          "ex": "I clap my hands to the music"
+        },
+        {
+          "en": "sight",
+          "pos": "",
+          "zh": "视线",
+          "ex": "My sight is good"
+        },
+        {
+          "en": "hear",
+          "pos": "",
+          "zh": "听见",
+          "ex": "We can hear with our ears"
+        },
+        {
+          "en": "smell",
+          "pos": "",
+          "zh": "闻",
+          "ex": "We can smell with our noses"
+        },
+        {
+          "en": "taste",
+          "pos": "",
+          "zh": "品尝",
+          "ex": "We can taste with our tongues"
+        },
+        {
+          "en": "sense",
+          "pos": "",
+          "zh": "感觉",
+          "ex": "We've got five senses"
+        }
+      ]
+    },
+    {
+      "id": "unit-8",
+      "title": "Unit 8 · Family",
+      "note": "Vocabulary: Family",
+      "words": [
+        {
+          "en": "granny",
+          "pos": "",
+          "zh": "奶奶",
+          "ex": "Granny cooks pizza"
+        },
+        {
+          "en": "grandad",
+          "pos": "",
+          "zh": "爷爷",
+          "ex": "Grandad plays board games"
+        },
+        {
+          "en": "mum",
+          "pos": "",
+          "zh": "妈妈",
+          "ex": "Mum is good"
+        },
+        {
+          "en": "dad",
+          "pos": "",
+          "zh": "爸爸",
+          "ex": "Dad plays football"
+        },
+        {
+          "en": "uncle",
+          "pos": "",
+          "zh": "叔/舅",
+          "ex": "I like to play with my uncle"
+        },
+        {
+          "en": "aunt",
+          "pos": "",
+          "zh": "姑/姨",
+          "ex": "My aunt gives me nice presents"
+        },
+        {
+          "en": "brother",
+          "pos": "",
+          "zh": "兄弟",
+          "ex": "My brother and I play video games"
+        },
+        {
+          "en": "sister",
+          "pos": "",
+          "zh": "姐妹",
+          "ex": "My sister loves her cat very much"
+        },
+        {
+          "en": "me",
+          "pos": "",
+          "zh": "我",
+          "ex": "That's me, standing on the left"
+        },
+        {
+          "en": "cousin",
+          "pos": "",
+          "zh": "堂/表兄弟姐妹",
+          "ex": "I love my cousin"
+        },
+        {
+          "en": "who",
+          "pos": "",
+          "zh": "谁",
+          "ex": "Who is this?"
+        },
+        {
+          "en": "happy",
+          "pos": "",
+          "zh": "高兴的",
+          "ex": "I'm happy!"
+        },
+        {
+          "en": "family",
+          "pos": "",
+          "zh": "家庭",
+          "ex": "This is my family and me"
+        },
+        {
+          "en": "welcome",
+          "pos": "",
+          "zh": "欢迎",
+          "ex": "You're welcome!"
+        },
+        {
+          "en": "later",
+          "pos": "",
+          "zh": "之后",
+          "ex": "We can play in the park later"
+        },
+        {
+          "en": "name",
+          "pos": "",
+          "zh": "名字",
+          "ex": "Her name's Claire"
+        },
+        {
+          "en": "find",
+          "pos": "",
+          "zh": "找到",
+          "ex": "Can you find my sister Claire?"
+        },
+        {
+          "en": "birthday",
+          "pos": "",
+          "zh": "生日",
+          "ex": "It's my grandad's birthday today"
+        },
+        {
+          "en": "cake",
+          "pos": "",
+          "zh": "蛋糕",
+          "ex": "Look at his cake"
+        },
+        {
+          "en": "grey hair",
+          "pos": "",
+          "zh": "白发",
+          "ex": "He's got grey hair and blue eyes"
+        },
+        {
+          "en": "happy smile",
+          "pos": "",
+          "zh": "幸福的微笑",
+          "ex": "He's got a happy smile"
+        },
+        {
+          "en": "present",
+          "pos": "",
+          "zh": "展示",
+          "ex": "This is my present for my Dad"
+        },
+        {
+          "en": "meet",
+          "pos": "",
+          "zh": "遇见",
+          "ex": "Nice to meet you. My name is Sarah"
+        },
+        {
+          "en": "nest",
+          "pos": "",
+          "zh": "巢",
+          "ex": "My mum and my sister see a nest at the zoo"
+        },
+        {
+          "en": "hair",
+          "pos": "",
+          "zh": "头发",
+          "ex": "She has long hair"
+        },
+        {
+          "en": "eyes",
+          "pos": "",
+          "zh": "眼睛",
+          "ex": "He has blue eyes"
+        },
+        {
+          "en": "mouth",
+          "pos": "",
+          "zh": "嘴",
+          "ex": "My mouth is big"
+        },
+        {
+          "en": "ears",
+          "pos": "",
+          "zh": "耳朵",
+          "ex": "His ears are small"
+        },
+        {
+          "en": "nose",
+          "pos": "",
+          "zh": "鼻子",
+          "ex": "My nose is small"
+        },
+        {
+          "en": "blond",
+          "pos": "",
+          "zh": "金发",
+          "ex": "I have blond hair"
+        },
+        {
+          "en": "brown",
+          "pos": "",
+          "zh": "棕色的",
+          "ex": "He has short brown hair"
+        },
+        {
+          "en": "red",
+          "pos": "",
+          "zh": "红色的",
+          "ex": "My friend has red hair"
+        },
+        {
+          "en": "black",
+          "pos": "",
+          "zh": "黑色的",
+          "ex": "Her hair is black"
+        }
+      ]
+    },
+    {
+      "id": "unit-9",
+      "title": "Unit 9 · Pets",
+      "note": "Vocabulary: Pets",
+      "words": [
+        {
+          "en": "cat",
+          "pos": "",
+          "zh": "猫",
+          "ex": "A cat has no wings"
+        },
+        {
+          "en": "dog",
+          "pos": "",
+          "zh": "狗",
+          "ex": "A dog has teeth"
+        },
+        {
+          "en": "rabbit",
+          "pos": "",
+          "zh": "兔子",
+          "ex": "My sister has a rabbit"
+        },
+        {
+          "en": "guinea pig",
+          "pos": "",
+          "zh": "豚鼠",
+          "ex": "I have a guinea pig"
+        },
+        {
+          "en": "mouse",
+          "pos": "",
+          "zh": "老鼠",
+          "ex": "A mouse can eat cheese"
+        },
+        {
+          "en": "parrot",
+          "pos": "",
+          "zh": "鹦鹉",
+          "ex": "The parrot can talk"
+        },
+        {
+          "en": "tortoise",
+          "pos": "",
+          "zh": "龟",
+          "ex": "The tortoise is slow"
+        },
+        {
+          "en": "snake",
+          "pos": "",
+          "zh": "蛇",
+          "ex": "I am afraid of snakes"
+        },
+        {
+          "en": "fish",
+          "pos": "",
+          "zh": "鱼",
+          "ex": "My granny gave me a gold fish"
+        },
+        {
+          "en": "spider",
+          "pos": "",
+          "zh": "蜘蛛",
+          "ex": "I don't like spiders"
+        },
+        {
+          "en": "mice",
+          "pos": "",
+          "zh": "老鼠",
+          "ex": "Mice are grey"
+        },
+        {
+          "en": "find",
+          "pos": "",
+          "zh": "找到",
+          "ex": "Can you help me find some more?"
+        },
+        {
+          "en": "these",
+          "pos": "",
+          "zh": "这些",
+          "ex": "What are these?"
+        },
+        {
+          "en": "they",
+          "pos": "",
+          "zh": "他们",
+          "ex": "They are parrots"
+        },
+        {
+          "en": "good idea",
+          "pos": "",
+          "zh": "好主意",
+          "ex": "Good idea! Let's go to the park this afternoon"
+        },
+        {
+          "en": "like",
+          "pos": "",
+          "zh": "喜欢",
+          "ex": "I like animals!"
+        },
+        {
+          "en": "worry",
+          "pos": "",
+          "zh": "担心",
+          "ex": "Don't worry!"
+        },
+        {
+          "en": "bad",
+          "pos": "",
+          "zh": "坏的",
+          "ex": "Bad dog!"
+        },
+        {
+          "en": "careful",
+          "pos": "",
+          "zh": "小心的",
+          "ex": "Be careful!"
+        },
+        {
+          "en": "baby",
+          "pos": "",
+          "zh": "婴儿",
+          "ex": "It's a baby tortoise!"
+        },
+        {
+          "en": "pet",
+          "pos": "",
+          "zh": "宠物",
+          "ex": "I've got a new pet"
+        },
+        {
+          "en": "guess",
+          "pos": "",
+          "zh": "猜测",
+          "ex": "Can you guess what's this?"
+        },
+        {
+          "en": "dog show",
+          "pos": "",
+          "zh": "狗展",
+          "ex": "I'm at a dog show in my town"
+        },
+        {
+          "en": "prize",
+          "pos": "",
+          "zh": "奖品",
+          "ex": "This dog has got a prize"
+        },
+        {
+          "en": "socks",
+          "pos": "",
+          "zh": "袜子",
+          "ex": "My pet dog has got ten red socks"
+        },
+        {
+          "en": "tail",
+          "pos": "",
+          "zh": "尾巴",
+          "ex": "The cat's tail is long and fluffy"
+        },
+        {
+          "en": "fur",
+          "pos": "",
+          "zh": "毛皮",
+          "ex": "The dog's fur is long"
+        },
+        {
+          "en": "teeth",
+          "pos": "",
+          "zh": "牙齿",
+          "ex": "Lions have big and sharp teeth"
+        },
+        {
+          "en": "wings",
+          "pos": "",
+          "zh": "翅膀",
+          "ex": "Birds have wings"
+        },
+        {
+          "en": "feathers",
+          "pos": "",
+          "zh": "羽毛",
+          "ex": "Birds have feathers"
+        },
+        {
+          "en": "shell",
+          "pos": "",
+          "zh": "壳",
+          "ex": "Turtles have a hard shell"
+        },
+        {
+          "en": "big",
+          "pos": "",
+          "zh": "大的",
+          "ex": "Elephants are big and strong animals"
+        },
+        {
+          "en": "small",
+          "pos": "",
+          "zh": "小的",
+          "ex": "Ladybugs are small and colorful"
+        },
+        {
+          "en": "long",
+          "pos": "",
+          "zh": "长的",
+          "ex": "Giraffes have a long neck"
+        },
+        {
+          "en": "short",
+          "pos": "",
+          "zh": "短的",
+          "ex": "The rabbit's tail is short and fluffy"
+        }
+      ]
+    },
+    {
+      "id": "unit-10",
+      "title": "Unit 10 · Food 1",
+      "note": "Vocabulary: Food 1",
+      "words": [
+        {
+          "en": "apple",
+          "pos": "",
+          "zh": "苹果",
+          "ex": "I like to eat an apple"
+        },
+        {
+          "en": "orange",
+          "pos": "",
+          "zh": "橙色的",
+          "ex": "Oranges are sweet"
+        },
+        {
+          "en": "banana",
+          "pos": "",
+          "zh": "香蕉",
+          "ex": "Banana is yellow"
+        },
+        {
+          "en": "tomato",
+          "pos": "",
+          "zh": "西红柿",
+          "ex": "Tomatoes are red"
+        },
+        {
+          "en": "carrot",
+          "pos": "",
+          "zh": "胡萝卜",
+          "ex": "I don't like carrots"
+        },
+        {
+          "en": "potato",
+          "pos": "",
+          "zh": "土豆",
+          "ex": "I like sausages with potatoes"
+        },
+        {
+          "en": "beans",
+          "pos": "",
+          "zh": "豆子",
+          "ex": "I don't like beans"
+        },
+        {
+          "en": "pea",
+          "pos": "",
+          "zh": "豌豆",
+          "ex": "I don't like pea soup"
+        },
+        {
+          "en": "rice",
+          "pos": "",
+          "zh": "米饭",
+          "ex": "I eat rice"
+        },
+        {
+          "en": "pasta",
+          "pos": "",
+          "zh": "意大利面",
+          "ex": "Pasta with sauce is my favorite"
+        },
+        {
+          "en": "but",
+          "pos": "",
+          "zh": "但",
+          "ex": "I like rice, but I don't like pasta"
+        },
+        {
+          "en": "and",
+          "pos": "",
+          "zh": "和",
+          "ex": "I like apples and I like oranges"
+        },
+        {
+          "en": "vegetable",
+          "pos": "",
+          "zh": "蔬菜",
+          "ex": "Let's plant some vegetables!"
+        },
+        {
+          "en": "plant",
+          "pos": "",
+          "zh": "植物",
+          "ex": "Is rice a plant?"
+        },
+        {
+          "en": "garden",
+          "pos": "",
+          "zh": "花园",
+          "ex": "Look at this garden!"
+        },
+        {
+          "en": "hungry",
+          "pos": "",
+          "zh": "饿的",
+          "ex": "I'm hungry"
+        },
+        {
+          "en": "too",
+          "pos": "",
+          "zh": "也",
+          "ex": "I love ice cream! Me, too!"
+        },
+        {
+          "en": "pancake",
+          "pos": "",
+          "zh": "煎饼",
+          "ex": "People like pancakes in lots of different countries"
+        },
+        {
+          "en": "Japan",
+          "pos": "",
+          "zh": "日本",
+          "ex": "These pancakes are from Japan!"
+        },
+        {
+          "en": "fruit",
+          "pos": "",
+          "zh": "水果",
+          "ex": "I like them with fruit"
+        },
+        {
+          "en": "France",
+          "pos": "",
+          "zh": "法国",
+          "ex": "These pancakes are from France"
+        },
+        {
+          "en": "chocolate",
+          "pos": "",
+          "zh": "巧克力",
+          "ex": "I like them with chocolate or with cheese and vegetables"
+        },
+        {
+          "en": "goat",
+          "pos": "",
+          "zh": "山羊",
+          "ex": "Carlos gives the goat juice and a carrot"
+        }
+      ]
+    },
+    {
+      "id": "unit-11",
+      "title": "Unit 11 · Food 2",
+      "note": "Vocabulary: Food 2",
+      "words": [
+        {
+          "en": "chicken",
+          "pos": "",
+          "zh": "鸡",
+          "ex": "I like to eat chicken"
+        },
+        {
+          "en": "water",
+          "pos": "",
+          "zh": "水",
+          "ex": "I drink water"
+        },
+        {
+          "en": "meat",
+          "pos": "",
+          "zh": "肉",
+          "ex": "Meat is delicious for dinner"
+        },
+        {
+          "en": "juice",
+          "pos": "",
+          "zh": "果汁",
+          "ex": "I like orange juice"
+        },
+        {
+          "en": "milk",
+          "pos": "",
+          "zh": "牛奶",
+          "ex": "I love drinking milk before bed"
+        },
+        {
+          "en": "fish",
+          "pos": "",
+          "zh": "鱼",
+          "ex": "I don't like fish"
+        },
+        {
+          "en": "eggs",
+          "pos": "",
+          "zh": "鸡蛋",
+          "ex": "I eat eggs for breakfast"
+        },
+        {
+          "en": "cheese",
+          "pos": "",
+          "zh": "奶酪",
+          "ex": "Cheese is great on pizza"
+        },
+        {
+          "en": "bread",
+          "pos": "",
+          "zh": "面包",
+          "ex": "I make sandwiches with bread"
+        },
+        {
+          "en": "tall",
+          "pos": "",
+          "zh": "高的",
+          "ex": "He's tall"
+        },
+        {
+          "en": "young",
+          "pos": "",
+          "zh": "年轻的",
+          "ex": "She's young"
+        },
+        {
+          "en": "old",
+          "pos": "",
+          "zh": "旧的",
+          "ex": "The old tree in the park is very tall"
+        },
+        {
+          "en": "ugly",
+          "pos": "",
+          "zh": "丑陋的",
+          "ex": "I don't like that vase; it's ugly"
+        },
+        {
+          "en": "beautiful",
+          "pos": "",
+          "zh": "美丽的",
+          "ex": "It's beautiful"
+        },
+        {
+          "en": "short",
+          "pos": "",
+          "zh": "短的",
+          "ex": "This dress is short"
+        },
+        {
+          "en": "soil",
+          "pos": "",
+          "zh": "土壤",
+          "ex": "Seeds need soil to grow"
+        },
+        {
+          "en": "sunlight",
+          "pos": "",
+          "zh": "阳光",
+          "ex": "Flowers need sunlight to grow"
+        },
+        {
+          "en": "air",
+          "pos": "",
+          "zh": "空气",
+          "ex": "They need water and air to grow"
+        },
+        {
+          "en": "grow",
+          "pos": "",
+          "zh": "生长",
+          "ex": "Soil, sunlight, water and air help the seeds grow"
+        },
+        {
+          "en": "orange juice",
+          "pos": "",
+          "zh": "橙汁",
+          "ex": "I like orange juice for breakfast"
+        },
+        {
+          "en": "olive oil",
+          "pos": "",
+          "zh": "橄榄油",
+          "ex": "Olive oil is healthy"
+        },
+        {
+          "en": "strawberry jam",
+          "pos": "",
+          "zh": "草莓酱",
+          "ex": "My favorite breakfast is a toast with strawberry jam"
+        }
+      ]
+    },
+    {
+      "id": "unit-12",
+      "title": "Unit 12 · Weather",
+      "note": "Vocabulary: Weather",
+      "words": [
+        {
+          "en": "sunny",
+          "pos": "",
+          "zh": "阳光明媚",
+          "ex": "It's sunny, so we can play outside"
+        },
+        {
+          "en": "cloudy",
+          "pos": "",
+          "zh": "多云",
+          "ex": "The sky is cloudy today"
+        },
+        {
+          "en": "rainy",
+          "pos": "",
+          "zh": "下雨的",
+          "ex": "I don't like rainy weather"
+        },
+        {
+          "en": "windy",
+          "pos": "",
+          "zh": "有风的",
+          "ex": "The autumn is very windy"
+        },
+        {
+          "en": "foggy",
+          "pos": "",
+          "zh": "有雾的",
+          "ex": "It is a foggy morning"
+        },
+        {
+          "en": "stormy",
+          "pos": "",
+          "zh": "暴风雨的",
+          "ex": "Stormy days have thunder"
+        },
+        {
+          "en": "snowy",
+          "pos": "",
+          "zh": "下雪的",
+          "ex": "Today is a snowy winter day"
+        },
+        {
+          "en": "hot",
+          "pos": "",
+          "zh": "热的",
+          "ex": "It's hot, so we can swim in the pool"
+        },
+        {
+          "en": "cold",
+          "pos": "",
+          "zh": "冷的",
+          "ex": "I wear a warm coat when it's cold"
+        },
+        {
+          "en": "weather",
+          "pos": "",
+          "zh": "天气",
+          "ex": "What's the weather like?"
+        },
+        {
+          "en": "garden",
+          "pos": "",
+          "zh": "花园",
+          "ex": "It's sunny in my garden"
+        },
+        {
+          "en": "wear",
+          "pos": "",
+          "zh": "穿",
+          "ex": "I'm wearing a T-shirt and shorts"
+        },
+        {
+          "en": "sculpture",
+          "pos": "",
+          "zh": "雕塑",
+          "ex": "You can see ice and snow sculptures"
+        },
+        {
+          "en": "castle",
+          "pos": "",
+          "zh": "城堡",
+          "ex": "Look at this big castle"
+        },
+        {
+          "en": "sled",
+          "pos": "",
+          "zh": "雪橇",
+          "ex": "You can ride in a dog sled"
+        },
+        {
+          "en": "firework",
+          "pos": "",
+          "zh": "焰火",
+          "ex": "At night you can see fireworks at the festivall"
+        },
+        {
+          "en": "visit",
+          "pos": "",
+          "zh": "拜访",
+          "ex": "Come and visit next year"
+        },
+        {
+          "en": "put on",
+          "pos": "",
+          "zh": "穿",
+          "ex": "Put on your coat!"
+        },
+        {
+          "en": "take off",
+          "pos": "",
+          "zh": "起飞",
+          "ex": "Take off your sweater!"
+        },
+        {
+          "en": "duck",
+          "pos": "",
+          "zh": "鸭子",
+          "ex": "I like to watch ducks in the lake"
+        },
+        {
+          "en": "shorts",
+          "pos": "",
+          "zh": "短裤",
+          "ex": "It's hot outside, so I'm wearing shorts and a T-shirt"
+        },
+        {
+          "en": "T-shirt",
+          "pos": "",
+          "zh": "T恤衫",
+          "ex": "She likes to wear jeans and T-shirts"
+        },
+        {
+          "en": "skirt",
+          "pos": "",
+          "zh": "裙子",
+          "ex": "She is wearing a pretty skirt and a colorful T-shirt"
+        },
+        {
+          "en": "shoes",
+          "pos": "",
+          "zh": "鞋",
+          "ex": "I need to put on my shoes"
+        },
+        {
+          "en": "sweater",
+          "pos": "",
+          "zh": "毛衣",
+          "ex": "I'll wear a cozy sweater"
+        },
+        {
+          "en": "trousers",
+          "pos": "",
+          "zh": "长裤",
+          "ex": "He is wearing trousers for the party"
+        },
+        {
+          "en": "coat",
+          "pos": "",
+          "zh": "外套",
+          "ex": "I wear my warm coat"
+        },
+        {
+          "en": "boots",
+          "pos": "",
+          "zh": "靴子",
+          "ex": "Don't forget to put on your boots"
+        }
+      ]
+    },
+    {
+      "id": "unit-13",
+      "title": "Unit 13 · House",
+      "note": "Vocabulary: House",
+      "words": [
+        {
+          "en": "flat",
+          "pos": "",
+          "zh": "平坦的",
+          "ex": "Our flat is big"
+        },
+        {
+          "en": "house",
+          "pos": "",
+          "zh": "房子",
+          "ex": "Our house has a beautiful garden"
+        },
+        {
+          "en": "hall",
+          "pos": "",
+          "zh": "大厅",
+          "ex": "There is a long hall here"
+        },
+        {
+          "en": "kitchen",
+          "pos": "",
+          "zh": "厨房",
+          "ex": "We cook in the kitchen"
+        },
+        {
+          "en": "living room",
+          "pos": "",
+          "zh": "客厅",
+          "ex": "The living room has a TV"
+        },
+        {
+          "en": "bedroom",
+          "pos": "",
+          "zh": "卧室",
+          "ex": "I sleep in my bedroom"
+        },
+        {
+          "en": "bathroom",
+          "pos": "",
+          "zh": "浴室",
+          "ex": "We take baths in the bathroom"
+        },
+        {
+          "en": "attic",
+          "pos": "",
+          "zh": "阁楼",
+          "ex": "The attic is a secret space"
+        },
+        {
+          "en": "garden",
+          "pos": "",
+          "zh": "花园",
+          "ex": "We play in the garden"
+        },
+        {
+          "en": "garage",
+          "pos": "",
+          "zh": "车库",
+          "ex": "The car is in the garage"
+        },
+        {
+          "en": "where",
+          "pos": "",
+          "zh": "在哪里",
+          "ex": "Where is my dad?"
+        },
+        {
+          "en": "map",
+          "pos": "",
+          "zh": "地图",
+          "ex": "It's a map!"
+        },
+        {
+          "en": "treasure",
+          "pos": "",
+          "zh": "宝藏",
+          "ex": "this stone is a real treasure!"
+        },
+        {
+          "en": "time capsule",
+          "pos": "",
+          "zh": "时间胶囊",
+          "ex": "Let's make a time capsule!"
+        },
+        {
+          "en": "tidy up",
+          "pos": "",
+          "zh": "整理",
+          "ex": "She's tidying up"
+        },
+        {
+          "en": "unusual",
+          "pos": "",
+          "zh": "不寻常的",
+          "ex": "I see many unusual homes"
+        },
+        {
+          "en": "bed",
+          "pos": "",
+          "zh": "床",
+          "ex": "Can you see four beds?"
+        },
+        {
+          "en": "tent",
+          "pos": "",
+          "zh": "帐篷",
+          "ex": "This bedroom is in a tent"
+        },
+        {
+          "en": "read",
+          "pos": "",
+          "zh": "读",
+          "ex": "He's reading a book"
+        },
+        {
+          "en": "cave",
+          "pos": "",
+          "zh": "洞穴",
+          "ex": "This home is in a cave"
+        },
+        {
+          "en": "boat",
+          "pos": "",
+          "zh": "小船",
+          "ex": "This dining room is on a boat"
+        },
+        {
+          "en": "chair",
+          "pos": "",
+          "zh": "椅子",
+          "ex": "There's a big table and eight chairs"
+        },
+        {
+          "en": "dining room",
+          "pos": "",
+          "zh": "饭厅",
+          "ex": "It is the dining room, too"
+        },
+        {
+          "en": "help",
+          "pos": "",
+          "zh": "帮助",
+          "ex": "Can you help me, please?"
+        },
+        {
+          "en": "sure",
+          "pos": "",
+          "zh": "当然",
+          "ex": "Sure, I can lend you my pencil"
+        },
+        {
+          "en": "can",
+          "pos": "",
+          "zh": "能",
+          "ex": "What can I do?"
+        },
+        {
+          "en": "of course",
+          "pos": "",
+          "zh": "当然",
+          "ex": "Yes, of course"
+        },
+        {
+          "en": "lamp",
+          "pos": "",
+          "zh": "台灯",
+          "ex": "The lamp and the lizard are on the rug in the room"
+        },
+        {
+          "en": "lizard",
+          "pos": "",
+          "zh": "蜥蜴",
+          "ex": "Green lizard is in the room"
+        },
+        {
+          "en": "rug",
+          "pos": "",
+          "zh": "小地毯",
+          "ex": "Mother is on the rug"
+        },
+        {
+          "en": "make the bed",
+          "pos": "",
+          "zh": "整理床铺",
+          "ex": "Don't forget to make your bed in the morning"
+        },
+        {
+          "en": "feed",
+          "pos": "",
+          "zh": "喂养",
+          "ex": "I feed the cat every day"
+        },
+        {
+          "en": "clean the floor",
+          "pos": "",
+          "zh": "清洁地板",
+          "ex": "We clean the floor after dinner"
+        },
+        {
+          "en": "lay the table",
+          "pos": "",
+          "zh": "摆好桌子",
+          "ex": "Mom helps me to lay the table"
+        },
+        {
+          "en": "wash the car",
+          "pos": "",
+          "zh": "洗车",
+          "ex": "Dad and I wash the car together"
+        }
+      ]
+    },
+    {
+      "id": "unit-14",
+      "title": "Unit 14 · Actions",
+      "note": "Vocabulary: Actions",
+      "words": [
+        {
+          "en": "walk",
+          "pos": "",
+          "zh": "走",
+          "ex": "I can walk, kick a ball and play with a yoyo!"
+        },
+        {
+          "en": "run",
+          "pos": "",
+          "zh": "跑",
+          "ex": "I love to run"
+        },
+        {
+          "en": "jump",
+          "pos": "",
+          "zh": "跳",
+          "ex": "Look how I can jump!"
+        },
+        {
+          "en": "skip",
+          "pos": "",
+          "zh": "跳过",
+          "ex": "Let's skip together"
+        },
+        {
+          "en": "climb",
+          "pos": "",
+          "zh": "爬",
+          "ex": "I want to climb that tree"
+        },
+        {
+          "en": "swim",
+          "pos": "",
+          "zh": "游泳",
+          "ex": "We swim in the pool"
+        },
+        {
+          "en": "ride a bike",
+          "pos": "",
+          "zh": "骑自行车",
+          "ex": "I like to ride a bike with my friends"
+        },
+        {
+          "en": "fly a kite",
+          "pos": "",
+          "zh": "放风筝",
+          "ex": "We can fly a kite in the wind"
+        },
+        {
+          "en": "play football",
+          "pos": "",
+          "zh": "踢足球",
+          "ex": "Let's play football in the field"
+        },
+        {
+          "en": "play baseball",
+          "pos": "",
+          "zh": "打棒球",
+          "ex": "My dad teaches me to play baseball"
+        },
+        {
+          "en": "play hockey",
+          "pos": "",
+          "zh": "打曲棍球",
+          "ex": "I like to play hockey on ice"
+        },
+        {
+          "en": "play badminton",
+          "pos": "",
+          "zh": "打羽毛球",
+          "ex": "We play badminton with my sister"
+        },
+        {
+          "en": "play tennis",
+          "pos": "",
+          "zh": "打网球",
+          "ex": "I love playing tennis"
+        },
+        {
+          "en": "play table tennis",
+          "pos": "",
+          "zh": "打乒乓球",
+          "ex": "I play table tennis with my grandfather"
+        },
+        {
+          "en": "can",
+          "pos": "",
+          "zh": "能",
+          "ex": "I can climb a tree"
+        },
+        {
+          "en": "sea",
+          "pos": "",
+          "zh": "海",
+          "ex": "Let's swim in the sea"
+        },
+        {
+          "en": "island",
+          "pos": "",
+          "zh": "岛",
+          "ex": "Let's walk to the island"
+        },
+        {
+          "en": "clean up",
+          "pos": "",
+          "zh": "清理",
+          "ex": "I clean up my table"
+        },
+        {
+          "en": "rubbish",
+          "pos": "",
+          "zh": "垃圾",
+          "ex": "Look at this rubbish"
+        },
+        {
+          "en": "holiday",
+          "pos": "",
+          "zh": "假期",
+          "ex": "I love the holiday!"
+        },
+        {
+          "en": "cowboy",
+          "pos": "",
+          "zh": "牛仔",
+          "ex": "It's a fun place with cowboys and horses"
+        },
+        {
+          "en": "ride horse",
+          "pos": "",
+          "zh": "骑马",
+          "ex": "So you can ride horses here!"
+        },
+        {
+          "en": "campfire",
+          "pos": "",
+          "zh": "营火",
+          "ex": "At night, you can sing songs by a campfire"
+        },
+        {
+          "en": "ask",
+          "pos": "",
+          "zh": "问",
+          "ex": "Let's ask mum"
+        },
+        {
+          "en": "let's go",
+          "pos": "",
+          "zh": "我们走吧",
+          "ex": "Let's go to the park"
+        },
+        {
+          "en": "yoyo",
+          "pos": "",
+          "zh": "溜溜球",
+          "ex": "I like to play yoyo"
+        },
+        {
+          "en": "kick",
+          "pos": "",
+          "zh": "踢",
+          "ex": "I like football, so I like to kick the ball"
+        },
+        {
+          "en": "enjoy",
+          "pos": "",
+          "zh": "享受",
+          "ex": "I enjoy tennis"
+        },
+        {
+          "en": "sing",
+          "pos": "",
+          "zh": "唱歌",
+          "ex": "I love to sing songs"
+        },
+        {
+          "en": "dance",
+          "pos": "",
+          "zh": "跳舞",
+          "ex": "Let's dance together"
+        },
+        {
+          "en": "paint",
+          "pos": "",
+          "zh": "画",
+          "ex": "I like to paint so much"
+        },
+        {
+          "en": "draw",
+          "pos": "",
+          "zh": "画",
+          "ex": "I enjoy drawing with my pencils"
+        },
+        {
+          "en": "take photos",
+          "pos": "",
+          "zh": "拍照",
+          "ex": "I have a camera, and I like to take photos"
+        }
+      ]
+    },
+    {
+      "id": "unit-15",
+      "title": "Unit 15 · What's a beach like",
+      "note": "Vocabulary: What's a beach like",
+      "words": [
+        {
+          "en": "beach",
+          "pos": "",
+          "zh": "海滩",
+          "ex": "Beaches are near the sea"
+        },
+        {
+          "en": "sea",
+          "pos": "",
+          "zh": "海",
+          "ex": "You can swim in the sea"
+        },
+        {
+          "en": "crab",
+          "pos": "",
+          "zh": "螃蟹",
+          "ex": "Crabs are small beach animals"
+        },
+        {
+          "en": "sand",
+          "pos": "",
+          "zh": "沙子",
+          "ex": "They have got sand"
+        },
+        {
+          "en": "shell",
+          "pos": "",
+          "zh": "壳",
+          "ex": "You can find shells in the sand"
+        },
+        {
+          "en": "starfish",
+          "pos": "",
+          "zh": "海星",
+          "ex": "You can see crabs and starfish"
+        },
+        {
+          "en": "rock pool",
+          "pos": "",
+          "zh": "岩石池",
+          "ex": "In the rocks you can find rock pools"
+        },
+        {
+          "en": "rock",
+          "pos": "",
+          "zh": "岩石",
+          "ex": "You can see rocks on beaches, too"
+        },
+        {
+          "en": "fireworks",
+          "pos": "",
+          "zh": "烟花",
+          "ex": "We watch the fireworks light up the sky"
+        },
+        {
+          "en": "rocket",
+          "pos": "",
+          "zh": "火箭",
+          "ex": "I can see a rocket"
+        },
+        {
+          "en": "night",
+          "pos": "",
+          "zh": "夜晚",
+          "ex": "I sleep at night"
+        },
+        {
+          "en": "moon",
+          "pos": "",
+          "zh": "月亮",
+          "ex": "I can see the moon"
+        },
+        {
+          "en": "November",
+          "pos": "",
+          "zh": "十一月",
+          "ex": "We celebrate in November"
+        },
+        {
+          "en": "gloves",
+          "pos": "",
+          "zh": "手套",
+          "ex": "It's cold, wear gloves"
+        },
+        {
+          "en": "sparkler",
+          "pos": "",
+          "zh": "烟花",
+          "ex": "I held a sparkler"
+        },
+        {
+          "en": "bonfire",
+          "pos": "",
+          "zh": "篝火",
+          "ex": "We had a big bonfire"
+        }
+      ]
+    },
+    {
+      "id": "unit-16",
+      "title": "Unit 16 · Earth Day",
+      "note": "Vocabulary: Earth Day",
+      "words": [
+        {
+          "en": "pick up",
+          "pos": "",
+          "zh": "捡起",
+          "ex": "I pick up my toys"
+        },
+        {
+          "en": "recycle",
+          "pos": "",
+          "zh": "回收",
+          "ex": "We recycle cans and bottles"
+        },
+        {
+          "en": "rubbish",
+          "pos": "",
+          "zh": "垃圾",
+          "ex": "Put the paper in the rubbish"
+        },
+        {
+          "en": "cans",
+          "pos": "",
+          "zh": "罐头",
+          "ex": "I collect cans"
+        },
+        {
+          "en": "bottles",
+          "pos": "",
+          "zh": "瓶子",
+          "ex": "I recycle plastic bottles"
+        },
+        {
+          "en": "paper",
+          "pos": "",
+          "zh": "纸",
+          "ex": "Do you have a pen and paper?"
+        },
+        {
+          "en": "plant",
+          "pos": "",
+          "zh": "植物",
+          "ex": "Don't forget to water the plants"
+        },
+        {
+          "en": "tree",
+          "pos": "",
+          "zh": "树",
+          "ex": "Let's plant a tree in the garden"
+        },
+        {
+          "en": "Earth",
+          "pos": "",
+          "zh": "地球",
+          "ex": "The Earth is home for you and me"
+        },
+        {
+          "en": "kite",
+          "pos": "",
+          "zh": "风筝",
+          "ex": "I fly a kite in the sky"
+        },
+        {
+          "en": "bird",
+          "pos": "",
+          "zh": "鸟",
+          "ex": "A bird has feathers and wings"
+        },
+        {
+          "en": "fish",
+          "pos": "",
+          "zh": "鱼",
+          "ex": "Fish swim in the water"
+        },
+        {
+          "en": "horse",
+          "pos": "",
+          "zh": "马",
+          "ex": "I love to ride a horse"
+        },
+        {
+          "en": "string",
+          "pos": "",
+          "zh": "细绳",
+          "ex": "I use a string for my kite"
+        },
+        {
+          "en": "sky",
+          "pos": "",
+          "zh": "天空",
+          "ex": "The sky is so blue"
+        },
+        {
+          "en": "tail",
+          "pos": "",
+          "zh": "尾巴",
+          "ex": "The cat has a long tail"
+        },
+        {
+          "en": "teddy",
+          "pos": "",
+          "zh": "泰迪熊",
+          "ex": "My teddy bear is so soft"
+        }
+      ]
+    }
+  ]
+}

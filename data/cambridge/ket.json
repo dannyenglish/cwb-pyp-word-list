@@ -1,0 +1,7585 @@
+{
+ "id": "ket",
+ "title": "KET",
+ "subtitle": "A2 Key · official Cambridge KET/KET for Schools vocabulary list",
+ "groups": [
+  {
+   "id": "a",
+   "title": "A",
+   "words": [
+    {
+     "en": "a, an",
+     "pos": "art",
+     "zh": "一；一个",
+     "ex": ""
+    },
+    {
+     "en": "able",
+     "pos": "adj",
+     "zh": "能够；有能力的",
+     "ex": ""
+    },
+    {
+     "en": "about",
+     "pos": "adv & prep",
+     "zh": "关于；大约",
+     "ex": ""
+    },
+    {
+     "en": "above",
+     "pos": "prep",
+     "zh": "在……上方",
+     "ex": ""
+    },
+    {
+     "en": "act",
+     "pos": "v",
+     "zh": "行为",
+     "ex": ""
+    },
+    {
+     "en": "accident",
+     "pos": "n",
+     "zh": "事故",
+     "ex": ""
+    },
+    {
+     "en": "across",
+     "pos": "prep",
+     "zh": "穿过",
+     "ex": ""
+    },
+    {
+     "en": "activity",
+     "pos": "n",
+     "zh": "活动",
+     "ex": ""
+    },
+    {
+     "en": "actor",
+     "pos": "n",
+     "zh": "演员",
+     "ex": ""
+    },
+    {
+     "en": "actually",
+     "pos": "adv",
+     "zh": "实际上",
+     "ex": ""
+    },
+    {
+     "en": "add",
+     "pos": "v",
+     "zh": "添加",
+     "ex": ""
+    },
+    {
+     "en": "address",
+     "pos": "n",
+     "zh": "地址",
+     "ex": ""
+    },
+    {
+     "en": "adult",
+     "pos": "adj & n",
+     "zh": "成人",
+     "ex": ""
+    },
+    {
+     "en": "advanced",
+     "pos": "adj",
+     "zh": "先进的",
+     "ex": ""
+    },
+    {
+     "en": "adventure",
+     "pos": "n",
+     "zh": "冒险",
+     "ex": ""
+    },
+    {
+     "en": "advertisement",
+     "pos": "n",
+     "zh": "广告",
+     "ex": ""
+    },
+    {
+     "en": "aeroplane",
+     "pos": "n",
+     "zh": "飞机",
+     "ex": ""
+    },
+    {
+     "en": "afraid",
+     "pos": "adj",
+     "zh": "害怕的",
+     "ex": ""
+    },
+    {
+     "en": "after",
+     "pos": "adv & prep",
+     "zh": "在……之后",
+     "ex": ""
+    },
+    {
+     "en": "afternoon",
+     "pos": "n",
+     "zh": "下午",
+     "ex": ""
+    },
+    {
+     "en": "afterwards",
+     "pos": "adv",
+     "zh": "然后",
+     "ex": ""
+    },
+    {
+     "en": "again",
+     "pos": "adv",
+     "zh": "再次",
+     "ex": ""
+    },
+    {
+     "en": "against",
+     "pos": "prep",
+     "zh": "反对；抵着",
+     "ex": ""
+    },
+    {
+     "en": "age",
+     "pos": "n",
+     "zh": "年龄",
+     "ex": ""
+    },
+    {
+     "en": "ago",
+     "pos": "adv",
+     "zh": "以前",
+     "ex": ""
+    },
+    {
+     "en": "agree",
+     "pos": "v",
+     "zh": "同意",
+     "ex": ""
+    },
+    {
+     "en": "air",
+     "pos": "n",
+     "zh": "空气",
+     "ex": ""
+    },
+    {
+     "en": "airport",
+     "pos": "n",
+     "zh": "飞机场",
+     "ex": ""
+    },
+    {
+     "en": "all",
+     "pos": "det & pron",
+     "zh": "全部",
+     "ex": ""
+    },
+    {
+     "en": "all right/alright",
+     "pos": "adv",
+     "zh": "好的；没问题",
+     "ex": ""
+    },
+    {
+     "en": "almost",
+     "pos": "adv",
+     "zh": "几乎",
+     "ex": ""
+    },
+    {
+     "en": "alone",
+     "pos": "adj & adv",
+     "zh": "独自的",
+     "ex": ""
+    },
+    {
+     "en": "already",
+     "pos": "adv",
+     "zh": "已经",
+     "ex": ""
+    },
+    {
+     "en": "also",
+     "pos": "adv",
+     "zh": "也",
+     "ex": ""
+    },
+    {
+     "en": "always",
+     "pos": "adv",
+     "zh": "总是",
+     "ex": ""
+    },
+    {
+     "en": "a.m.",
+     "pos": "adv",
+     "zh": "上午",
+     "ex": ""
+    },
+    {
+     "en": "amazing",
+     "pos": "adj",
+     "zh": "惊人的",
+     "ex": ""
+    },
+    {
+     "en": "ambulance",
+     "pos": "n",
+     "zh": "救护车",
+     "ex": ""
+    },
+    {
+     "en": "and",
+     "pos": "conj",
+     "zh": "和",
+     "ex": ""
+    },
+    {
+     "en": "angry",
+     "pos": "adj",
+     "zh": "生气的",
+     "ex": ""
+    },
+    {
+     "en": "animal",
+     "pos": "n",
+     "zh": "动物",
+     "ex": ""
+    },
+    {
+     "en": "another",
+     "pos": "det & pron",
+     "zh": "其他",
+     "ex": ""
+    },
+    {
+     "en": "answer",
+     "pos": "n & v",
+     "zh": "回答",
+     "ex": ""
+    },
+    {
+     "en": "any",
+     "pos": "det and pron",
+     "zh": "任何",
+     "ex": ""
+    },
+    {
+     "en": "anybody",
+     "pos": "pron",
+     "zh": "任何人",
+     "ex": ""
+    },
+    {
+     "en": "anyone",
+     "pos": "pron",
+     "zh": "任何人",
+     "ex": ""
+    },
+    {
+     "en": "anything",
+     "pos": "pron",
+     "zh": "任何事",
+     "ex": ""
+    },
+    {
+     "en": "anyway",
+     "pos": "adv",
+     "zh": "反正",
+     "ex": ""
+    },
+    {
+     "en": "anywhere",
+     "pos": "adv",
+     "zh": "任何地方",
+     "ex": ""
+    },
+    {
+     "en": "apartment",
+     "pos": "n",
+     "zh": "公寓",
+     "ex": ""
+    },
+    {
+     "en": "apple",
+     "pos": "n",
+     "zh": "苹果",
+     "ex": ""
+    },
+    {
+     "en": "appointment",
+     "pos": "n",
+     "zh": "预约",
+     "ex": ""
+    },
+    {
+     "en": "area",
+     "pos": "n",
+     "zh": "区域",
+     "ex": ""
+    },
+    {
+     "en": "arm",
+     "pos": "n",
+     "zh": "手臂",
+     "ex": ""
+    },
+    {
+     "en": "(a)round",
+     "pos": "adv & prep",
+     "zh": "（大约",
+     "ex": ""
+    },
+    {
+     "en": "arrive",
+     "pos": "v",
+     "zh": "到达",
+     "ex": ""
+    },
+    {
+     "en": "art",
+     "pos": "n",
+     "zh": "艺术",
+     "ex": ""
+    },
+    {
+     "en": "article",
+     "pos": "n",
+     "zh": "文章",
+     "ex": ""
+    },
+    {
+     "en": "artist",
+     "pos": "n",
+     "zh": "艺术家",
+     "ex": ""
+    },
+    {
+     "en": "as",
+     "pos": "prep",
+     "zh": "当；作为；像",
+     "ex": ""
+    },
+    {
+     "en": "ask",
+     "pos": "v",
+     "zh": "问",
+     "ex": ""
+    },
+    {
+     "en": "assistant",
+     "pos": "n",
+     "zh": "助手",
+     "ex": ""
+    },
+    {
+     "en": "as well",
+     "pos": "adv",
+     "zh": "还有",
+     "ex": ""
+    },
+    {
+     "en": "as well as",
+     "pos": "prep phr",
+     "zh": "以及；除……之外",
+     "ex": ""
+    },
+    {
+     "en": "at",
+     "pos": "prep",
+     "zh": "在",
+     "ex": ""
+    },
+    {
+     "en": "at / @",
+     "pos": "n",
+     "zh": "在；位于；@符号",
+     "ex": ""
+    },
+    {
+     "en": "at all",
+     "pos": "adv",
+     "zh": "根本（不）",
+     "ex": ""
+    },
+    {
+     "en": "aunt",
+     "pos": "n",
+     "zh": "阿姨",
+     "ex": ""
+    },
+    {
+     "en": "autumn",
+     "pos": "n",
+     "zh": "秋天",
+     "ex": ""
+    },
+    {
+     "en": "away",
+     "pos": "adv",
+     "zh": "离开",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "B",
+   "words": [
+    {
+     "en": "baby",
+     "pos": "n",
+     "zh": "婴儿",
+     "ex": ""
+    },
+    {
+     "en": "back",
+     "pos": "n, adv & adj",
+     "zh": "后面；返回",
+     "ex": ""
+    },
+    {
+     "en": "bad",
+     "pos": "adj",
+     "zh": "坏的",
+     "ex": ""
+    },
+    {
+     "en": "bag",
+     "pos": "n",
+     "zh": "包",
+     "ex": ""
+    },
+    {
+     "en": "ball",
+     "pos": "n",
+     "zh": "球",
+     "ex": ""
+    },
+    {
+     "en": "banana",
+     "pos": "n",
+     "zh": "香蕉",
+     "ex": ""
+    },
+    {
+     "en": "band",
+     "pos": "n",
+     "zh": "乐队",
+     "ex": ""
+    },
+    {
+     "en": "bank",
+     "pos": "n",
+     "zh": "银行",
+     "ex": ""
+    },
+    {
+     "en": "barbecue",
+     "pos": "n",
+     "zh": "烧烤",
+     "ex": ""
+    },
+    {
+     "en": "baseball",
+     "pos": "n",
+     "zh": "棒球",
+     "ex": ""
+    },
+    {
+     "en": "basketball",
+     "pos": "n",
+     "zh": "篮球",
+     "ex": ""
+    },
+    {
+     "en": "bath",
+     "pos": "n",
+     "zh": "洗澡",
+     "ex": ""
+    },
+    {
+     "en": "bathroom",
+     "pos": "n",
+     "zh": "浴室",
+     "ex": ""
+    },
+    {
+     "en": "be",
+     "pos": "v",
+     "zh": "是；存在",
+     "ex": ""
+    },
+    {
+     "en": "beach",
+     "pos": "n",
+     "zh": "海滩",
+     "ex": ""
+    },
+    {
+     "en": "bear",
+     "pos": "n",
+     "zh": "熊",
+     "ex": ""
+    },
+    {
+     "en": "beautiful",
+     "pos": "adj",
+     "zh": "美丽的",
+     "ex": ""
+    },
+    {
+     "en": "because",
+     "pos": "conj",
+     "zh": "因为",
+     "ex": ""
+    },
+    {
+     "en": "become",
+     "pos": "v",
+     "zh": "变得",
+     "ex": ""
+    },
+    {
+     "en": "bed",
+     "pos": "n",
+     "zh": "床",
+     "ex": ""
+    },
+    {
+     "en": "bedroom",
+     "pos": "n",
+     "zh": "卧室",
+     "ex": ""
+    },
+    {
+     "en": "before",
+     "pos": "adv & prep",
+     "zh": "在……之前",
+     "ex": ""
+    },
+    {
+     "en": "begin",
+     "pos": "v",
+     "zh": "开始",
+     "ex": ""
+    },
+    {
+     "en": "beginner",
+     "pos": "n",
+     "zh": "初学者",
+     "ex": ""
+    },
+    {
+     "en": "behind",
+     "pos": "adv & prep",
+     "zh": "在后面",
+     "ex": ""
+    },
+    {
+     "en": "believe",
+     "pos": "v",
+     "zh": "相信",
+     "ex": ""
+    },
+    {
+     "en": "belong",
+     "pos": "v",
+     "zh": "属于",
+     "ex": ""
+    },
+    {
+     "en": "below",
+     "pos": "prep",
+     "zh": "在……下方",
+     "ex": ""
+    },
+    {
+     "en": "belt",
+     "pos": "n",
+     "zh": "腰带",
+     "ex": ""
+    },
+    {
+     "en": "between",
+     "pos": "prep",
+     "zh": "在……之间",
+     "ex": ""
+    },
+    {
+     "en": "bicycle",
+     "pos": "n",
+     "zh": "自行车",
+     "ex": ""
+    },
+    {
+     "en": "big",
+     "pos": "adj",
+     "zh": "大的",
+     "ex": ""
+    },
+    {
+     "en": "bike",
+     "pos": "n",
+     "zh": "自行车",
+     "ex": ""
+    },
+    {
+     "en": "bill",
+     "pos": "n",
+     "zh": "账单",
+     "ex": ""
+    },
+    {
+     "en": "bird",
+     "pos": "n",
+     "zh": "鸟",
+     "ex": ""
+    },
+    {
+     "en": "birthday",
+     "pos": "n",
+     "zh": "生日",
+     "ex": ""
+    },
+    {
+     "en": "biscuit",
+     "pos": "n",
+     "zh": "饼干",
+     "ex": ""
+    },
+    {
+     "en": "bit",
+     "pos": "n",
+     "zh": "少量",
+     "ex": ""
+    },
+    {
+     "en": "black",
+     "pos": "adj",
+     "zh": "黑色的",
+     "ex": ""
+    },
+    {
+     "en": "blanket",
+     "pos": "n",
+     "zh": "毯子",
+     "ex": ""
+    },
+    {
+     "en": "blond(e)",
+     "pos": "adj",
+     "zh": "金发女郎(e)",
+     "ex": ""
+    },
+    {
+     "en": "blouse",
+     "pos": "n",
+     "zh": "女式衬衫",
+     "ex": ""
+    },
+    {
+     "en": "blue",
+     "pos": "adj",
+     "zh": "蓝色的",
+     "ex": ""
+    },
+    {
+     "en": "board",
+     "pos": "n",
+     "zh": "木板",
+     "ex": ""
+    },
+    {
+     "en": "boat",
+     "pos": "n",
+     "zh": "船",
+     "ex": ""
+    },
+    {
+     "en": "body",
+     "pos": "n",
+     "zh": "身体",
+     "ex": ""
+    },
+    {
+     "en": "boil",
+     "pos": "v",
+     "zh": "煮沸",
+     "ex": ""
+    },
+    {
+     "en": "book",
+     "pos": "n & v",
+     "zh": "书；预订",
+     "ex": ""
+    },
+    {
+     "en": "bookshelf",
+     "pos": "n",
+     "zh": "书架",
+     "ex": ""
+    },
+    {
+     "en": "bookshop",
+     "pos": "n",
+     "zh": "书店",
+     "ex": ""
+    },
+    {
+     "en": "boot",
+     "pos": "n",
+     "zh": "靴子",
+     "ex": ""
+    },
+    {
+     "en": "bored",
+     "pos": "adj",
+     "zh": "无聊的",
+     "ex": ""
+    },
+    {
+     "en": "boring",
+     "pos": "adj",
+     "zh": "无聊的",
+     "ex": ""
+    },
+    {
+     "en": "born",
+     "pos": "adj",
+     "zh": "出生",
+     "ex": ""
+    },
+    {
+     "en": "borrow",
+     "pos": "v",
+     "zh": "借",
+     "ex": ""
+    },
+    {
+     "en": "boss",
+     "pos": "n",
+     "zh": "老板",
+     "ex": ""
+    },
+    {
+     "en": "both",
+     "pos": "pron & det",
+     "zh": "两者都",
+     "ex": ""
+    },
+    {
+     "en": "bottle",
+     "pos": "n",
+     "zh": "瓶子",
+     "ex": ""
+    },
+    {
+     "en": "bottom",
+     "pos": "n",
+     "zh": "底部",
+     "ex": ""
+    },
+    {
+     "en": "bowl",
+     "pos": "n",
+     "zh": "碗",
+     "ex": ""
+    },
+    {
+     "en": "box",
+     "pos": "n",
+     "zh": "盒子",
+     "ex": ""
+    },
+    {
+     "en": "boy",
+     "pos": "n",
+     "zh": "男孩",
+     "ex": ""
+    },
+    {
+     "en": "brake",
+     "pos": "n & v",
+     "zh": "制动",
+     "ex": ""
+    },
+    {
+     "en": "bread",
+     "pos": "n",
+     "zh": "面包",
+     "ex": ""
+    },
+    {
+     "en": "break",
+     "pos": "n & v",
+     "zh": "休息",
+     "ex": ""
+    },
+    {
+     "en": "breakfast",
+     "pos": "n",
+     "zh": "早餐",
+     "ex": ""
+    },
+    {
+     "en": "bridge",
+     "pos": "n",
+     "zh": "桥",
+     "ex": ""
+    },
+    {
+     "en": "brilliant",
+     "pos": "adj",
+     "zh": "杰出的",
+     "ex": ""
+    },
+    {
+     "en": "bring",
+     "pos": "v",
+     "zh": "带来",
+     "ex": ""
+    },
+    {
+     "en": "brother",
+     "pos": "n",
+     "zh": "兄弟",
+     "ex": ""
+    },
+    {
+     "en": "brown",
+     "pos": "adj",
+     "zh": "棕色的",
+     "ex": ""
+    },
+    {
+     "en": "build",
+     "pos": "v",
+     "zh": "建造",
+     "ex": ""
+    },
+    {
+     "en": "building",
+     "pos": "n",
+     "zh": "建筑",
+     "ex": ""
+    },
+    {
+     "en": "burger",
+     "pos": "n",
+     "zh": "汉堡",
+     "ex": ""
+    },
+    {
+     "en": "burn",
+     "pos": "v",
+     "zh": "烧伤；烧毁",
+     "ex": ""
+    },
+    {
+     "en": "bus",
+     "pos": "n",
+     "zh": "公共汽车",
+     "ex": ""
+    },
+    {
+     "en": "business",
+     "pos": "n",
+     "zh": "商业",
+     "ex": ""
+    },
+    {
+     "en": "businessman",
+     "pos": "n",
+     "zh": "商人",
+     "ex": ""
+    },
+    {
+     "en": "bus station",
+     "pos": "n",
+     "zh": "公车站",
+     "ex": ""
+    },
+    {
+     "en": "bus stop",
+     "pos": "n",
+     "zh": "巴士站",
+     "ex": ""
+    },
+    {
+     "en": "busy",
+     "pos": "adj",
+     "zh": "忙碌的",
+     "ex": ""
+    },
+    {
+     "en": "but",
+     "pos": "conj",
+     "zh": "但是",
+     "ex": ""
+    },
+    {
+     "en": "butter",
+     "pos": "n",
+     "zh": "黄油",
+     "ex": ""
+    },
+    {
+     "en": "buy",
+     "pos": "v",
+     "zh": "买",
+     "ex": ""
+    },
+    {
+     "en": "by",
+     "pos": "prep",
+     "zh": "通过；由",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "title": "C",
+   "words": [
+    {
+     "en": "cafe/café",
+     "pos": "n",
+     "zh": "咖啡馆/咖啡馆",
+     "ex": ""
+    },
+    {
+     "en": "cake",
+     "pos": "n",
+     "zh": "蛋糕",
+     "ex": ""
+    },
+    {
+     "en": "call",
+     "pos": "v",
+     "zh": "称呼",
+     "ex": ""
+    },
+    {
+     "en": "camel",
+     "pos": "n",
+     "zh": "骆驼",
+     "ex": ""
+    },
+    {
+     "en": "camera",
+     "pos": "n",
+     "zh": "相机",
+     "ex": ""
+    },
+    {
+     "en": "camp",
+     "pos": "n & v",
+     "zh": "野营",
+     "ex": ""
+    },
+    {
+     "en": "campsite",
+     "pos": "n",
+     "zh": "营地",
+     "ex": ""
+    },
+    {
+     "en": "can",
+     "pos": "n & v",
+     "zh": "能够；罐头",
+     "ex": ""
+    },
+    {
+     "en": "canal",
+     "pos": "n",
+     "zh": "运河",
+     "ex": ""
+    },
+    {
+     "en": "car",
+     "pos": "n",
+     "zh": "汽车",
+     "ex": ""
+    },
+    {
+     "en": "card",
+     "pos": "n",
+     "zh": "卡片",
+     "ex": ""
+    },
+    {
+     "en": "career",
+     "pos": "n",
+     "zh": "职业",
+     "ex": ""
+    },
+    {
+     "en": "careful",
+     "pos": "adj",
+     "zh": "小心",
+     "ex": ""
+    },
+    {
+     "en": "carpet",
+     "pos": "n",
+     "zh": "地毯",
+     "ex": ""
+    },
+    {
+     "en": "carrot",
+     "pos": "n",
+     "zh": "胡萝卜",
+     "ex": ""
+    },
+    {
+     "en": "carry",
+     "pos": "v",
+     "zh": "携带",
+     "ex": ""
+    },
+    {
+     "en": "cartoon",
+     "pos": "n",
+     "zh": "卡通片",
+     "ex": ""
+    },
+    {
+     "en": "cash",
+     "pos": "n & v",
+     "zh": "现金",
+     "ex": ""
+    },
+    {
+     "en": "castle",
+     "pos": "n",
+     "zh": "城堡",
+     "ex": ""
+    },
+    {
+     "en": "cat",
+     "pos": "n",
+     "zh": "猫",
+     "ex": ""
+    },
+    {
+     "en": "catch",
+     "pos": "v",
+     "zh": "抓住",
+     "ex": ""
+    },
+    {
+     "en": "cathedral",
+     "pos": "n",
+     "zh": "大教堂",
+     "ex": ""
+    },
+    {
+     "en": "CD",
+     "pos": "n",
+     "zh": "光盘",
+     "ex": ""
+    },
+    {
+     "en": "CD player",
+     "pos": "n",
+     "zh": "CD播放机",
+     "ex": ""
+    },
+    {
+     "en": "cent",
+     "pos": "n",
+     "zh": "分",
+     "ex": ""
+    },
+    {
+     "en": "centre",
+     "pos": "n",
+     "zh": "中心",
+     "ex": ""
+    },
+    {
+     "en": "centimetre",
+     "pos": "n",
+     "zh": "厘米",
+     "ex": ""
+    },
+    {
+     "en": "century",
+     "pos": "n",
+     "zh": "世纪",
+     "ex": ""
+    },
+    {
+     "en": "certain",
+     "pos": "adj",
+     "zh": "肯定",
+     "ex": ""
+    },
+    {
+     "en": "certainly",
+     "pos": "not) (adv",
+     "zh": "当然",
+     "ex": ""
+    },
+    {
+     "en": "chair",
+     "pos": "n",
+     "zh": "椅子",
+     "ex": ""
+    },
+    {
+     "en": "change",
+     "pos": "v & n",
+     "zh": "改变",
+     "ex": ""
+    },
+    {
+     "en": "channel",
+     "pos": "n",
+     "zh": "渠道",
+     "ex": ""
+    },
+    {
+     "en": "chat",
+     "pos": "n",
+     "zh": "聊天",
+     "ex": ""
+    },
+    {
+     "en": "chatroom",
+     "pos": "n",
+     "zh": "聊天室",
+     "ex": ""
+    },
+    {
+     "en": "cheap",
+     "pos": "adj",
+     "zh": "便宜的",
+     "ex": ""
+    },
+    {
+     "en": "check",
+     "pos": "v",
+     "zh": "查看",
+     "ex": ""
+    },
+    {
+     "en": "cheers!",
+     "pos": "exclam",
+     "zh": "干杯！",
+     "ex": ""
+    },
+    {
+     "en": "cheese",
+     "pos": "n",
+     "zh": "奶酪",
+     "ex": ""
+    },
+    {
+     "en": "chemist",
+     "pos": "n",
+     "zh": "化学家",
+     "ex": ""
+    },
+    {
+     "en": "cheque",
+     "pos": "n",
+     "zh": "查看",
+     "ex": ""
+    },
+    {
+     "en": "chicken",
+     "pos": "n",
+     "zh": "鸡",
+     "ex": ""
+    },
+    {
+     "en": "child",
+     "pos": "n",
+     "zh": "孩子",
+     "ex": ""
+    },
+    {
+     "en": "chips",
+     "pos": "n pl",
+     "zh": "筹码",
+     "ex": ""
+    },
+    {
+     "en": "chocolate",
+     "pos": "n",
+     "zh": "巧克力",
+     "ex": ""
+    },
+    {
+     "en": "choose",
+     "pos": "v",
+     "zh": "选择",
+     "ex": ""
+    },
+    {
+     "en": "church",
+     "pos": "n",
+     "zh": "教会",
+     "ex": ""
+    },
+    {
+     "en": "cinema",
+     "pos": "n",
+     "zh": "电影",
+     "ex": ""
+    },
+    {
+     "en": "circus",
+     "pos": "n",
+     "zh": "马戏团",
+     "ex": ""
+    },
+    {
+     "en": "class",
+     "pos": "n",
+     "zh": "班级",
+     "ex": ""
+    },
+    {
+     "en": "class member",
+     "pos": "n",
+     "zh": "班级成员",
+     "ex": ""
+    },
+    {
+     "en": "classical",
+     "pos": "adj",
+     "zh": "古典",
+     "ex": ""
+    },
+    {
+     "en": "classmate",
+     "pos": "n",
+     "zh": "同学",
+     "ex": ""
+    },
+    {
+     "en": "classroom",
+     "pos": "n",
+     "zh": "课堂",
+     "ex": ""
+    },
+    {
+     "en": "clean",
+     "pos": "adj & v",
+     "zh": "干净的",
+     "ex": ""
+    },
+    {
+     "en": "clear",
+     "pos": "adj",
+     "zh": "清除",
+     "ex": ""
+    },
+    {
+     "en": "clever",
+     "pos": "adj",
+     "zh": "聪明的",
+     "ex": ""
+    },
+    {
+     "en": "click",
+     "pos": "v",
+     "zh": "点击",
+     "ex": ""
+    },
+    {
+     "en": "climb",
+     "pos": "v",
+     "zh": "爬",
+     "ex": ""
+    },
+    {
+     "en": "clock",
+     "pos": "n",
+     "zh": "钟",
+     "ex": ""
+    },
+    {
+     "en": "close",
+     "pos": "v",
+     "zh": "近；靠近",
+     "ex": ""
+    },
+    {
+     "en": "closed",
+     "pos": "adj",
+     "zh": "关闭",
+     "ex": ""
+    },
+    {
+     "en": "close to",
+     "pos": "prep phr",
+     "zh": "附近",
+     "ex": ""
+    },
+    {
+     "en": "clothes",
+     "pos": "n pl",
+     "zh": "衣服",
+     "ex": ""
+    },
+    {
+     "en": "cloud",
+     "pos": "n",
+     "zh": "云",
+     "ex": ""
+    },
+    {
+     "en": "cloudy",
+     "pos": "adj",
+     "zh": "多云",
+     "ex": ""
+    },
+    {
+     "en": "clown",
+     "pos": "n",
+     "zh": "小丑",
+     "ex": ""
+    },
+    {
+     "en": "club",
+     "pos": "n",
+     "zh": "俱乐部",
+     "ex": ""
+    },
+    {
+     "en": "coach",
+     "pos": "n",
+     "zh": "教练",
+     "ex": ""
+    },
+    {
+     "en": "coat",
+     "pos": "n",
+     "zh": "外套",
+     "ex": ""
+    },
+    {
+     "en": "coffee",
+     "pos": "n",
+     "zh": "咖啡",
+     "ex": ""
+    },
+    {
+     "en": "cold",
+     "pos": "adj & n",
+     "zh": "寒冷的",
+     "ex": ""
+    },
+    {
+     "en": "colleague",
+     "pos": "n",
+     "zh": "同事",
+     "ex": ""
+    },
+    {
+     "en": "collect",
+     "pos": "v",
+     "zh": "收集",
+     "ex": ""
+    },
+    {
+     "en": "college",
+     "pos": "n",
+     "zh": "大学",
+     "ex": ""
+    },
+    {
+     "en": "colour",
+     "pos": "n",
+     "zh": "颜色",
+     "ex": ""
+    },
+    {
+     "en": "comb",
+     "pos": "n",
+     "zh": "梳子",
+     "ex": ""
+    },
+    {
+     "en": "come",
+     "pos": "v",
+     "zh": "来",
+     "ex": ""
+    },
+    {
+     "en": "comfortable",
+     "pos": "adj",
+     "zh": "舒服的",
+     "ex": ""
+    },
+    {
+     "en": "company",
+     "pos": "n",
+     "zh": "公司",
+     "ex": ""
+    },
+    {
+     "en": "competition",
+     "pos": "n",
+     "zh": "竞赛",
+     "ex": ""
+    },
+    {
+     "en": "computer",
+     "pos": "n",
+     "zh": "电脑",
+     "ex": ""
+    },
+    {
+     "en": "concert",
+     "pos": "n",
+     "zh": "音乐会",
+     "ex": ""
+    },
+    {
+     "en": "conversation",
+     "pos": "n",
+     "zh": "对话",
+     "ex": ""
+    },
+    {
+     "en": "cook",
+     "pos": "n & v",
+     "zh": "厨师",
+     "ex": ""
+    },
+    {
+     "en": "cooker",
+     "pos": "n",
+     "zh": "炊具",
+     "ex": ""
+    },
+    {
+     "en": "cool",
+     "pos": "adj",
+     "zh": "凉爽的",
+     "ex": ""
+    },
+    {
+     "en": "corner",
+     "pos": "n",
+     "zh": "角落",
+     "ex": ""
+    },
+    {
+     "en": "correct",
+     "pos": "adj",
+     "zh": "正确的",
+     "ex": ""
+    },
+    {
+     "en": "cost",
+     "pos": "n & v",
+     "zh": "成本",
+     "ex": ""
+    },
+    {
+     "en": "costume",
+     "pos": "n",
+     "zh": "戏服",
+     "ex": ""
+    },
+    {
+     "en": "could",
+     "pos": "v",
+     "zh": "可以",
+     "ex": ""
+    },
+    {
+     "en": "country",
+     "pos": "n",
+     "zh": "国家",
+     "ex": ""
+    },
+    {
+     "en": "countryside",
+     "pos": "n",
+     "zh": "农村",
+     "ex": ""
+    },
+    {
+     "en": "course",
+     "pos": "n",
+     "zh": "课程",
+     "ex": ""
+    },
+    {
+     "en": "cousin",
+     "pos": "n",
+     "zh": "表哥",
+     "ex": ""
+    },
+    {
+     "en": "cow",
+     "pos": "n",
+     "zh": "奶牛",
+     "ex": ""
+    },
+    {
+     "en": "cream",
+     "pos": "n",
+     "zh": "奶油",
+     "ex": ""
+    },
+    {
+     "en": "credit card",
+     "pos": "n",
+     "zh": "信用卡",
+     "ex": ""
+    },
+    {
+     "en": "cross",
+     "pos": "v",
+     "zh": "穿过；交叉",
+     "ex": ""
+    },
+    {
+     "en": "crossing",
+     "pos": "n",
+     "zh": "穿越",
+     "ex": ""
+    },
+    {
+     "en": "crossroads",
+     "pos": "n",
+     "zh": "十字路口",
+     "ex": ""
+    },
+    {
+     "en": "crowd",
+     "pos": "n",
+     "zh": "人群",
+     "ex": ""
+    },
+    {
+     "en": "crowded",
+     "pos": "adj",
+     "zh": "拥挤的",
+     "ex": ""
+    },
+    {
+     "en": "cry",
+     "pos": "v",
+     "zh": "哭",
+     "ex": ""
+    },
+    {
+     "en": "cup",
+     "pos": "n",
+     "zh": "杯子",
+     "ex": ""
+    },
+    {
+     "en": "cupboard",
+     "pos": "n",
+     "zh": "橱柜",
+     "ex": ""
+    },
+    {
+     "en": "curtains",
+     "pos": "n",
+     "zh": "窗帘",
+     "ex": ""
+    },
+    {
+     "en": "customer",
+     "pos": "n",
+     "zh": "顾客",
+     "ex": ""
+    },
+    {
+     "en": "cut",
+     "pos": "v",
+     "zh": "切割；减少",
+     "ex": ""
+    },
+    {
+     "en": "cycle",
+     "pos": "v",
+     "zh": "循环",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "title": "D",
+   "words": [
+    {
+     "en": "dad(dy)",
+     "pos": "n",
+     "zh": "爸爸（dy）",
+     "ex": ""
+    },
+    {
+     "en": "daily",
+     "pos": "adj & adv",
+     "zh": "日常的",
+     "ex": ""
+    },
+    {
+     "en": "dance",
+     "pos": "n & v",
+     "zh": "舞蹈",
+     "ex": ""
+    },
+    {
+     "en": "dancing",
+     "pos": "n",
+     "zh": "跳舞",
+     "ex": ""
+    },
+    {
+     "en": "danger",
+     "pos": "n",
+     "zh": "危险",
+     "ex": ""
+    },
+    {
+     "en": "dangerous",
+     "pos": "adj",
+     "zh": "危险的",
+     "ex": ""
+    },
+    {
+     "en": "dark",
+     "pos": "adj",
+     "zh": "黑暗的",
+     "ex": ""
+    },
+    {
+     "en": "date",
+     "pos": "n",
+     "zh": "日期",
+     "ex": ""
+    },
+    {
+     "en": "daughter",
+     "pos": "n",
+     "zh": "女儿",
+     "ex": ""
+    },
+    {
+     "en": "day",
+     "pos": "n",
+     "zh": "一天",
+     "ex": ""
+    },
+    {
+     "en": "dead",
+     "pos": "adj",
+     "zh": "死的",
+     "ex": ""
+    },
+    {
+     "en": "dear",
+     "pos": "adj",
+     "zh": "亲爱的",
+     "ex": ""
+    },
+    {
+     "en": "decide",
+     "pos": "v",
+     "zh": "决定",
+     "ex": ""
+    },
+    {
+     "en": "degree",
+     "pos": "n",
+     "zh": "程度",
+     "ex": ""
+    },
+    {
+     "en": "delay",
+     "pos": "n & v",
+     "zh": "延迟",
+     "ex": ""
+    },
+    {
+     "en": "dentist",
+     "pos": "n",
+     "zh": "牙医",
+     "ex": ""
+    },
+    {
+     "en": "department",
+     "pos": "n",
+     "zh": "部门",
+     "ex": ""
+    },
+    {
+     "en": "describe",
+     "pos": "v",
+     "zh": "描述",
+     "ex": ""
+    },
+    {
+     "en": "desk",
+     "pos": "n",
+     "zh": "桌子",
+     "ex": ""
+    },
+    {
+     "en": "diary",
+     "pos": "n",
+     "zh": "日记",
+     "ex": ""
+    },
+    {
+     "en": "dictionary",
+     "pos": "n",
+     "zh": "字典",
+     "ex": ""
+    },
+    {
+     "en": "die",
+     "pos": "v",
+     "zh": "死",
+     "ex": ""
+    },
+    {
+     "en": "difference",
+     "pos": "n",
+     "zh": "不同之处",
+     "ex": ""
+    },
+    {
+     "en": "different",
+     "pos": "adj",
+     "zh": "不同的",
+     "ex": ""
+    },
+    {
+     "en": "difficult",
+     "pos": "adj",
+     "zh": "难的",
+     "ex": ""
+    },
+    {
+     "en": "digital",
+     "pos": "adj",
+     "zh": "数字的",
+     "ex": ""
+    },
+    {
+     "en": "dining room",
+     "pos": "n",
+     "zh": "饭厅",
+     "ex": ""
+    },
+    {
+     "en": "dinner",
+     "pos": "n",
+     "zh": "晚餐",
+     "ex": ""
+    },
+    {
+     "en": "dinosaur",
+     "pos": "n",
+     "zh": "恐龙",
+     "ex": ""
+    },
+    {
+     "en": "diploma",
+     "pos": "n",
+     "zh": "文凭",
+     "ex": ""
+    },
+    {
+     "en": "dirty",
+     "pos": "adj",
+     "zh": "肮脏的",
+     "ex": ""
+    },
+    {
+     "en": "disco",
+     "pos": "n",
+     "zh": "迪斯科",
+     "ex": ""
+    },
+    {
+     "en": "discount",
+     "pos": "n",
+     "zh": "折扣",
+     "ex": ""
+    },
+    {
+     "en": "dish",
+     "pos": "n",
+     "zh": "盘子",
+     "ex": ""
+    },
+    {
+     "en": "do",
+     "pos": "v",
+     "zh": "做",
+     "ex": ""
+    },
+    {
+     "en": "doctor",
+     "pos": "n",
+     "zh": "医生",
+     "ex": ""
+    },
+    {
+     "en": "dog",
+     "pos": "n",
+     "zh": "狗",
+     "ex": ""
+    },
+    {
+     "en": "dollar",
+     "pos": "n",
+     "zh": "美元",
+     "ex": ""
+    },
+    {
+     "en": "dolphin",
+     "pos": "n",
+     "zh": "海豚",
+     "ex": ""
+    },
+    {
+     "en": "door",
+     "pos": "n",
+     "zh": "门",
+     "ex": ""
+    },
+    {
+     "en": "dot",
+     "pos": "n",
+     "zh": "点",
+     "ex": ""
+    },
+    {
+     "en": "double",
+     "pos": "adj",
+     "zh": "双倍的",
+     "ex": ""
+    },
+    {
+     "en": "down",
+     "pos": "adv & prep",
+     "zh": "向下",
+     "ex": ""
+    },
+    {
+     "en": "download",
+     "pos": "n & v",
+     "zh": "下载",
+     "ex": ""
+    },
+    {
+     "en": "downstairs",
+     "pos": "adv",
+     "zh": "楼下",
+     "ex": ""
+    },
+    {
+     "en": "dragon",
+     "pos": "n",
+     "zh": "龙",
+     "ex": ""
+    },
+    {
+     "en": "draw",
+     "pos": "v",
+     "zh": "画",
+     "ex": ""
+    },
+    {
+     "en": "drawing",
+     "pos": "n",
+     "zh": "绘画",
+     "ex": ""
+    },
+    {
+     "en": "dream",
+     "pos": "n & v",
+     "zh": "梦",
+     "ex": ""
+    },
+    {
+     "en": "dress",
+     "pos": "n & v",
+     "zh": "裙子",
+     "ex": ""
+    },
+    {
+     "en": "drink",
+     "pos": "n & v",
+     "zh": "喝",
+     "ex": ""
+    },
+    {
+     "en": "drive",
+     "pos": "v",
+     "zh": "驾驶",
+     "ex": ""
+    },
+    {
+     "en": "driving licence",
+     "pos": "n",
+     "zh": "驾驶执照",
+     "ex": ""
+    },
+    {
+     "en": "drum",
+     "pos": "n",
+     "zh": "鼓",
+     "ex": ""
+    },
+    {
+     "en": "dry",
+     "pos": "adj & v",
+     "zh": "干燥",
+     "ex": ""
+    },
+    {
+     "en": "during",
+     "pos": "prep",
+     "zh": "在……期间",
+     "ex": ""
+    },
+    {
+     "en": "DVD",
+     "pos": "n",
+     "zh": "DVD光盘",
+     "ex": ""
+    },
+    {
+     "en": "DVD player",
+     "pos": "n",
+     "zh": "DVD播放机",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "e",
+   "title": "E",
+   "words": [
+    {
+     "en": "each",
+     "pos": "det & pron",
+     "zh": "每个",
+     "ex": ""
+    },
+    {
+     "en": "ear",
+     "pos": "n",
+     "zh": "耳朵",
+     "ex": ""
+    },
+    {
+     "en": "early",
+     "pos": "adj & adv",
+     "zh": "早期的",
+     "ex": ""
+    },
+    {
+     "en": "earn",
+     "pos": "v",
+     "zh": "赚",
+     "ex": ""
+    },
+    {
+     "en": "east",
+     "pos": "n, adj & adv",
+     "zh": "东方",
+     "ex": ""
+    },
+    {
+     "en": "easy",
+     "pos": "adj",
+     "zh": "简单的",
+     "ex": ""
+    },
+    {
+     "en": "eat",
+     "pos": "v",
+     "zh": "吃",
+     "ex": ""
+    },
+    {
+     "en": "egg",
+     "pos": "n",
+     "zh": "鸡蛋",
+     "ex": ""
+    },
+    {
+     "en": "electric",
+     "pos": "adj",
+     "zh": "电的",
+     "ex": ""
+    },
+    {
+     "en": "electricity",
+     "pos": "n",
+     "zh": "电",
+     "ex": ""
+    },
+    {
+     "en": "elephant",
+     "pos": "n",
+     "zh": "大象",
+     "ex": ""
+    },
+    {
+     "en": "else",
+     "pos": "adv",
+     "zh": "别的",
+     "ex": ""
+    },
+    {
+     "en": "email",
+     "pos": "n & v",
+     "zh": "电子邮件",
+     "ex": ""
+    },
+    {
+     "en": "empty",
+     "pos": "adj & v",
+     "zh": "空的",
+     "ex": ""
+    },
+    {
+     "en": "end",
+     "pos": "v & n",
+     "zh": "结尾",
+     "ex": ""
+    },
+    {
+     "en": "engine",
+     "pos": "n",
+     "zh": "引擎",
+     "ex": ""
+    },
+    {
+     "en": "engineer",
+     "pos": "n",
+     "zh": "工程师",
+     "ex": ""
+    },
+    {
+     "en": "enjoy",
+     "pos": "v",
+     "zh": "享受",
+     "ex": ""
+    },
+    {
+     "en": "enough",
+     "pos": "det & pron",
+     "zh": "足够",
+     "ex": ""
+    },
+    {
+     "en": "enter",
+     "pos": "v",
+     "zh": "进入",
+     "ex": ""
+    },
+    {
+     "en": "entrance",
+     "pos": "n",
+     "zh": "入口",
+     "ex": ""
+    },
+    {
+     "en": "envelope",
+     "pos": "n",
+     "zh": "信封",
+     "ex": ""
+    },
+    {
+     "en": "euro",
+     "pos": "n",
+     "zh": "欧元",
+     "ex": ""
+    },
+    {
+     "en": "even",
+     "pos": "adv",
+     "zh": "甚至",
+     "ex": ""
+    },
+    {
+     "en": "evening",
+     "pos": "n",
+     "zh": "晚上",
+     "ex": ""
+    },
+    {
+     "en": "ever",
+     "pos": "adv",
+     "zh": "曾经",
+     "ex": ""
+    },
+    {
+     "en": "every",
+     "pos": "det",
+     "zh": "每一个",
+     "ex": ""
+    },
+    {
+     "en": "everybody",
+     "pos": "pron",
+     "zh": "每个人",
+     "ex": ""
+    },
+    {
+     "en": "everyone",
+     "pos": "pron",
+     "zh": "每个人",
+     "ex": ""
+    },
+    {
+     "en": "everything",
+     "pos": "pron",
+     "zh": "一切",
+     "ex": ""
+    },
+    {
+     "en": "everywhere",
+     "pos": "adv",
+     "zh": "到处",
+     "ex": ""
+    },
+    {
+     "en": "examination/exam",
+     "pos": "n",
+     "zh": "考试/考试",
+     "ex": ""
+    },
+    {
+     "en": "example",
+     "pos": "n",
+     "zh": "例子",
+     "ex": ""
+    },
+    {
+     "en": "excellent",
+     "pos": "adj",
+     "zh": "出色的",
+     "ex": ""
+    },
+    {
+     "en": "except",
+     "pos": "prep",
+     "zh": "除……之外",
+     "ex": ""
+    },
+    {
+     "en": "exercise",
+     "pos": "n & v",
+     "zh": "锻炼",
+     "ex": ""
+    },
+    {
+     "en": "excited",
+     "pos": "adj",
+     "zh": "兴奋的",
+     "ex": ""
+    },
+    {
+     "en": "exciting",
+     "pos": "adj",
+     "zh": "令人兴奋的",
+     "ex": ""
+    },
+    {
+     "en": "excuse",
+     "pos": "v",
+     "zh": "原谅",
+     "ex": ""
+    },
+    {
+     "en": "exhibition",
+     "pos": "n",
+     "zh": "展览",
+     "ex": ""
+    },
+    {
+     "en": "exit",
+     "pos": "n",
+     "zh": "出口",
+     "ex": ""
+    },
+    {
+     "en": "expensive",
+     "pos": "adj",
+     "zh": "昂贵的",
+     "ex": ""
+    },
+    {
+     "en": "explain",
+     "pos": "v",
+     "zh": "解释",
+     "ex": ""
+    },
+    {
+     "en": "explore",
+     "pos": "v",
+     "zh": "探索",
+     "ex": ""
+    },
+    {
+     "en": "explorer",
+     "pos": "n",
+     "zh": "探险家",
+     "ex": ""
+    },
+    {
+     "en": "extra",
+     "pos": "det & adj",
+     "zh": "额外的",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "f",
+   "title": "F",
+   "words": [
+    {
+     "en": "face",
+     "pos": "n",
+     "zh": "脸",
+     "ex": ""
+    },
+    {
+     "en": "factory",
+     "pos": "n",
+     "zh": "工厂",
+     "ex": ""
+    },
+    {
+     "en": "fan",
+     "pos": "n",
+     "zh": "扇子",
+     "ex": ""
+    },
+    {
+     "en": "fail",
+     "pos": "v",
+     "zh": "失败",
+     "ex": ""
+    },
+    {
+     "en": "fair",
+     "pos": "adj",
+     "zh": "公平的",
+     "ex": ""
+    },
+    {
+     "en": "fall",
+     "pos": "v",
+     "zh": "落下",
+     "ex": ""
+    },
+    {
+     "en": "family",
+     "pos": "n",
+     "zh": "家庭",
+     "ex": ""
+    },
+    {
+     "en": "famous",
+     "pos": "adj",
+     "zh": "著名的",
+     "ex": ""
+    },
+    {
+     "en": "far",
+     "pos": "adv",
+     "zh": "远",
+     "ex": ""
+    },
+    {
+     "en": "farm",
+     "pos": "n",
+     "zh": "农场",
+     "ex": ""
+    },
+    {
+     "en": "fashion",
+     "pos": "n",
+     "zh": "时尚",
+     "ex": ""
+    },
+    {
+     "en": "fast",
+     "pos": "adj & adv",
+     "zh": "快速地",
+     "ex": ""
+    },
+    {
+     "en": "fast food",
+     "pos": "n",
+     "zh": "快餐",
+     "ex": ""
+    },
+    {
+     "en": "fat",
+     "pos": "adj",
+     "zh": "胖的",
+     "ex": ""
+    },
+    {
+     "en": "father",
+     "pos": "n",
+     "zh": "父亲",
+     "ex": ""
+    },
+    {
+     "en": "favourite",
+     "pos": "adj",
+     "zh": "最喜欢的",
+     "ex": ""
+    },
+    {
+     "en": "feel",
+     "pos": "v",
+     "zh": "感觉",
+     "ex": ""
+    },
+    {
+     "en": "festival",
+     "pos": "n",
+     "zh": "节日",
+     "ex": ""
+    },
+    {
+     "en": "few",
+     "pos": "det & adj",
+     "zh": "很少",
+     "ex": ""
+    },
+    {
+     "en": "field",
+     "pos": "n",
+     "zh": "场地",
+     "ex": ""
+    },
+    {
+     "en": "fill",
+     "pos": "v",
+     "zh": "充满",
+     "ex": ""
+    },
+    {
+     "en": "fill in",
+     "pos": "phr v",
+     "zh": "填写",
+     "ex": ""
+    },
+    {
+     "en": "film",
+     "pos": "n & v",
+     "zh": "电影",
+     "ex": ""
+    },
+    {
+     "en": "find",
+     "pos": "v",
+     "zh": "寻找",
+     "ex": ""
+    },
+    {
+     "en": "fine",
+     "pos": "adj",
+     "zh": "美好的",
+     "ex": ""
+    },
+    {
+     "en": "finish",
+     "pos": "v",
+     "zh": "结束",
+     "ex": ""
+    },
+    {
+     "en": "fire",
+     "pos": "n",
+     "zh": "火",
+     "ex": ""
+    },
+    {
+     "en": "first",
+     "pos": "adv & adj",
+     "zh": "第一；首先",
+     "ex": ""
+    },
+    {
+     "en": "fish",
+     "pos": "n & v",
+     "zh": "鱼",
+     "ex": ""
+    },
+    {
+     "en": "fit",
+     "pos": "adj",
+     "zh": "合身",
+     "ex": ""
+    },
+    {
+     "en": "flat",
+     "pos": "n",
+     "zh": "公寓；平坦的",
+     "ex": ""
+    },
+    {
+     "en": "flight",
+     "pos": "n",
+     "zh": "航班",
+     "ex": ""
+    },
+    {
+     "en": "floor",
+     "pos": "n",
+     "zh": "地面",
+     "ex": ""
+    },
+    {
+     "en": "flower",
+     "pos": "n",
+     "zh": "花",
+     "ex": ""
+    },
+    {
+     "en": "fly",
+     "pos": "n & v",
+     "zh": "飞",
+     "ex": ""
+    },
+    {
+     "en": "fog",
+     "pos": "n",
+     "zh": "多雾路段",
+     "ex": ""
+    },
+    {
+     "en": "foggy",
+     "pos": "adj",
+     "zh": "有雾的",
+     "ex": ""
+    },
+    {
+     "en": "follow",
+     "pos": "v",
+     "zh": "跟随",
+     "ex": ""
+    },
+    {
+     "en": "food",
+     "pos": "n",
+     "zh": "食物",
+     "ex": ""
+    },
+    {
+     "en": "foot",
+     "pos": "n",
+     "zh": "脚",
+     "ex": ""
+    },
+    {
+     "en": "football",
+     "pos": "n",
+     "zh": "足球",
+     "ex": ""
+    },
+    {
+     "en": "for",
+     "pos": "prep",
+     "zh": "为了；给",
+     "ex": ""
+    },
+    {
+     "en": "foreign",
+     "pos": "adj",
+     "zh": "外国的",
+     "ex": ""
+    },
+    {
+     "en": "forest",
+     "pos": "n",
+     "zh": "森林",
+     "ex": ""
+    },
+    {
+     "en": "forget",
+     "pos": "v",
+     "zh": "忘记",
+     "ex": ""
+    },
+    {
+     "en": "fork",
+     "pos": "n",
+     "zh": "叉子",
+     "ex": ""
+    },
+    {
+     "en": "form",
+     "pos": "n",
+     "zh": "形式",
+     "ex": ""
+    },
+    {
+     "en": "free",
+     "pos": "adj",
+     "zh": "自由的",
+     "ex": ""
+    },
+    {
+     "en": "fresh",
+     "pos": "adj",
+     "zh": "新鲜的",
+     "ex": ""
+    },
+    {
+     "en": "fridge",
+     "pos": "n",
+     "zh": "冰箱",
+     "ex": ""
+    },
+    {
+     "en": "fried",
+     "pos": "adj",
+     "zh": "油煎",
+     "ex": ""
+    },
+    {
+     "en": "friend",
+     "pos": "n",
+     "zh": "朋友",
+     "ex": ""
+    },
+    {
+     "en": "friendly",
+     "pos": "adj",
+     "zh": "友好的",
+     "ex": ""
+    },
+    {
+     "en": "from",
+     "pos": "prep",
+     "zh": "来自",
+     "ex": ""
+    },
+    {
+     "en": "front",
+     "pos": "n",
+     "zh": "正面",
+     "ex": ""
+    },
+    {
+     "en": "fruit",
+     "pos": "n",
+     "zh": "水果",
+     "ex": ""
+    },
+    {
+     "en": "fry",
+     "pos": "v",
+     "zh": "炒",
+     "ex": ""
+    },
+    {
+     "en": "full",
+     "pos": "of) (adj",
+     "zh": "满的",
+     "ex": ""
+    },
+    {
+     "en": "fun",
+     "pos": "n",
+     "zh": "乐趣",
+     "ex": ""
+    },
+    {
+     "en": "funny",
+     "pos": "adj",
+     "zh": "有趣的",
+     "ex": ""
+    },
+    {
+     "en": "furniture",
+     "pos": "n",
+     "zh": "家具",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "g",
+   "title": "G",
+   "words": [
+    {
+     "en": "game",
+     "pos": "n",
+     "zh": "游戏",
+     "ex": ""
+    },
+    {
+     "en": "garage",
+     "pos": "n",
+     "zh": "车库",
+     "ex": ""
+    },
+    {
+     "en": "garden",
+     "pos": "n",
+     "zh": "花园",
+     "ex": ""
+    },
+    {
+     "en": "gas",
+     "pos": "n",
+     "zh": "气体",
+     "ex": ""
+    },
+    {
+     "en": "gate",
+     "pos": "n",
+     "zh": "门",
+     "ex": ""
+    },
+    {
+     "en": "get",
+     "pos": "v",
+     "zh": "得到",
+     "ex": ""
+    },
+    {
+     "en": "get fit",
+     "pos": "v",
+     "zh": "健身",
+     "ex": ""
+    },
+    {
+     "en": "get off",
+     "pos": "phr v",
+     "zh": "下车",
+     "ex": ""
+    },
+    {
+     "en": "get on",
+     "pos": "phr v",
+     "zh": "进行",
+     "ex": ""
+    },
+    {
+     "en": "get up",
+     "pos": "phr v",
+     "zh": "起床",
+     "ex": ""
+    },
+    {
+     "en": "girl",
+     "pos": "n",
+     "zh": "女孩",
+     "ex": ""
+    },
+    {
+     "en": "give",
+     "pos": "v",
+     "zh": "给",
+     "ex": ""
+    },
+    {
+     "en": "glad",
+     "pos": "adj",
+     "zh": "高兴的",
+     "ex": ""
+    },
+    {
+     "en": "glass",
+     "pos": "n & adj",
+     "zh": "玻璃杯",
+     "ex": ""
+    },
+    {
+     "en": "glasses",
+     "pos": "n pl",
+     "zh": "眼镜",
+     "ex": ""
+    },
+    {
+     "en": "go",
+     "pos": "v",
+     "zh": "去",
+     "ex": ""
+    },
+    {
+     "en": "go out",
+     "pos": "phr v",
+     "zh": "出去",
+     "ex": ""
+    },
+    {
+     "en": "golf",
+     "pos": "n",
+     "zh": "高尔夫球",
+     "ex": ""
+    },
+    {
+     "en": "gold",
+     "pos": "n & adj",
+     "zh": "金子",
+     "ex": ""
+    },
+    {
+     "en": "good",
+     "pos": "adj",
+     "zh": "好的",
+     "ex": ""
+    },
+    {
+     "en": "goodbye",
+     "pos": "exclam",
+     "zh": "再见",
+     "ex": ""
+    },
+    {
+     "en": "gram(me)",
+     "pos": "n",
+     "zh": "克）",
+     "ex": ""
+    },
+    {
+     "en": "grandchild",
+     "pos": "n",
+     "zh": "孙子",
+     "ex": ""
+    },
+    {
+     "en": "grand(d)ad",
+     "pos": "n",
+     "zh": "盛大(d)广告",
+     "ex": ""
+    },
+    {
+     "en": "granddaughter",
+     "pos": "n",
+     "zh": "孙女",
+     "ex": ""
+    },
+    {
+     "en": "grandfather",
+     "pos": "n",
+     "zh": "祖父",
+     "ex": ""
+    },
+    {
+     "en": "grandma",
+     "pos": "n",
+     "zh": "奶奶",
+     "ex": ""
+    },
+    {
+     "en": "grandmother",
+     "pos": "n",
+     "zh": "祖母",
+     "ex": ""
+    },
+    {
+     "en": "grandpa",
+     "pos": "n",
+     "zh": "爷爷",
+     "ex": ""
+    },
+    {
+     "en": "grandparent",
+     "pos": "n",
+     "zh": "祖父母",
+     "ex": ""
+    },
+    {
+     "en": "grandson",
+     "pos": "n",
+     "zh": "孙子",
+     "ex": ""
+    },
+    {
+     "en": "grape",
+     "pos": "n",
+     "zh": "葡萄",
+     "ex": ""
+    },
+    {
+     "en": "grass",
+     "pos": "n",
+     "zh": "草",
+     "ex": ""
+    },
+    {
+     "en": "great",
+     "pos": "adj",
+     "zh": "伟大的",
+     "ex": ""
+    },
+    {
+     "en": "green",
+     "pos": "adj",
+     "zh": "绿色的",
+     "ex": ""
+    },
+    {
+     "en": "grey",
+     "pos": "adj",
+     "zh": "灰色的",
+     "ex": ""
+    },
+    {
+     "en": "grill",
+     "pos": "v",
+     "zh": "炙烤",
+     "ex": ""
+    },
+    {
+     "en": "grilled",
+     "pos": "adj",
+     "zh": "烤",
+     "ex": ""
+    },
+    {
+     "en": "group",
+     "pos": "n",
+     "zh": "团体",
+     "ex": ""
+    },
+    {
+     "en": "grow",
+     "pos": "v",
+     "zh": "生长",
+     "ex": ""
+    },
+    {
+     "en": "grow up",
+     "pos": "phr v",
+     "zh": "长大",
+     "ex": ""
+    },
+    {
+     "en": "guest",
+     "pos": "n",
+     "zh": "客人",
+     "ex": ""
+    },
+    {
+     "en": "guide",
+     "pos": "n",
+     "zh": "指导",
+     "ex": ""
+    },
+    {
+     "en": "guidebook",
+     "pos": "n",
+     "zh": "旅游指南",
+     "ex": ""
+    },
+    {
+     "en": "guitar",
+     "pos": "n",
+     "zh": "吉他",
+     "ex": ""
+    },
+    {
+     "en": "guy",
+     "pos": "n",
+     "zh": "家伙",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "h",
+   "title": "H",
+   "words": [
+    {
+     "en": "hair",
+     "pos": "n",
+     "zh": "头发",
+     "ex": ""
+    },
+    {
+     "en": "hairdresser",
+     "pos": "n",
+     "zh": "理发师",
+     "ex": ""
+    },
+    {
+     "en": "hairdryer",
+     "pos": "n",
+     "zh": "电吹风",
+     "ex": ""
+    },
+    {
+     "en": "half",
+     "pos": "n & pron",
+     "zh": "一半",
+     "ex": ""
+    },
+    {
+     "en": "hall",
+     "pos": "n",
+     "zh": "大厅",
+     "ex": ""
+    },
+    {
+     "en": "hallo/hello!",
+     "pos": "exclam",
+     "zh": "你好/你好！",
+     "ex": ""
+    },
+    {
+     "en": "hand",
+     "pos": "n",
+     "zh": "手",
+     "ex": ""
+    },
+    {
+     "en": "happen",
+     "pos": "v",
+     "zh": "发生",
+     "ex": ""
+    },
+    {
+     "en": "happy",
+     "pos": "adj",
+     "zh": "快乐的",
+     "ex": ""
+    },
+    {
+     "en": "hard",
+     "pos": "adj & adv",
+     "zh": "难的",
+     "ex": ""
+    },
+    {
+     "en": "hat",
+     "pos": "n",
+     "zh": "帽子",
+     "ex": ""
+    },
+    {
+     "en": "hate",
+     "pos": "v",
+     "zh": "恨",
+     "ex": ""
+    },
+    {
+     "en": "have",
+     "pos": "v",
+     "zh": "有",
+     "ex": ""
+    },
+    {
+     "en": "have got",
+     "pos": "v",
+     "zh": "有",
+     "ex": ""
+    },
+    {
+     "en": "have to",
+     "pos": "v",
+     "zh": "必须",
+     "ex": ""
+    },
+    {
+     "en": "he",
+     "pos": "pron",
+     "zh": "他",
+     "ex": ""
+    },
+    {
+     "en": "head",
+     "pos": "n",
+     "zh": "头",
+     "ex": ""
+    },
+    {
+     "en": "health",
+     "pos": "n",
+     "zh": "健康",
+     "ex": ""
+    },
+    {
+     "en": "healthy",
+     "pos": "adj",
+     "zh": "健康",
+     "ex": ""
+    },
+    {
+     "en": "hear",
+     "pos": "v",
+     "zh": "听到",
+     "ex": ""
+    },
+    {
+     "en": "heart",
+     "pos": "n",
+     "zh": "心",
+     "ex": ""
+    },
+    {
+     "en": "heating",
+     "pos": "n",
+     "zh": "加热",
+     "ex": ""
+    },
+    {
+     "en": "heavy",
+     "pos": "adj",
+     "zh": "重的",
+     "ex": ""
+    },
+    {
+     "en": "helicopter",
+     "pos": "n",
+     "zh": "直升机",
+     "ex": ""
+    },
+    {
+     "en": "help",
+     "pos": "v",
+     "zh": "帮助",
+     "ex": ""
+    },
+    {
+     "en": "her",
+     "pos": "det & pron",
+     "zh": "她",
+     "ex": ""
+    },
+    {
+     "en": "herself",
+     "pos": "pron",
+     "zh": "她自己",
+     "ex": ""
+    },
+    {
+     "en": "here",
+     "pos": "adv",
+     "zh": "这里",
+     "ex": ""
+    },
+    {
+     "en": "hers",
+     "pos": "pron",
+     "zh": "她的",
+     "ex": ""
+    },
+    {
+     "en": "high",
+     "pos": "adj",
+     "zh": "高的",
+     "ex": ""
+    },
+    {
+     "en": "hill",
+     "pos": "n",
+     "zh": "爬坡道",
+     "ex": ""
+    },
+    {
+     "en": "him",
+     "pos": "pron",
+     "zh": "他",
+     "ex": ""
+    },
+    {
+     "en": "himself",
+     "pos": "pron",
+     "zh": "他自己",
+     "ex": ""
+    },
+    {
+     "en": "hip hop",
+     "pos": "n",
+     "zh": "嘻哈",
+     "ex": ""
+    },
+    {
+     "en": "his",
+     "pos": "det & pron",
+     "zh": "他的",
+     "ex": ""
+    },
+    {
+     "en": "hit",
+     "pos": "v",
+     "zh": "打",
+     "ex": ""
+    },
+    {
+     "en": "hobby",
+     "pos": "n",
+     "zh": "爱好",
+     "ex": ""
+    },
+    {
+     "en": "hockey",
+     "pos": "n",
+     "zh": "曲棍球",
+     "ex": ""
+    },
+    {
+     "en": "holiday(s)",
+     "pos": "n",
+     "zh": "假期",
+     "ex": ""
+    },
+    {
+     "en": "home",
+     "pos": "n & adv",
+     "zh": "家；回家",
+     "ex": ""
+    },
+    {
+     "en": "homework",
+     "pos": "n",
+     "zh": "家庭作业",
+     "ex": ""
+    },
+    {
+     "en": "hope",
+     "pos": "v",
+     "zh": "希望",
+     "ex": ""
+    },
+    {
+     "en": "horse",
+     "pos": "n",
+     "zh": "马",
+     "ex": ""
+    },
+    {
+     "en": "hospital",
+     "pos": "n",
+     "zh": "医院",
+     "ex": ""
+    },
+    {
+     "en": "hot",
+     "pos": "adj",
+     "zh": "热的",
+     "ex": ""
+    },
+    {
+     "en": "hotel",
+     "pos": "n",
+     "zh": "酒店",
+     "ex": ""
+    },
+    {
+     "en": "hour",
+     "pos": "n",
+     "zh": "小时",
+     "ex": ""
+    },
+    {
+     "en": "house",
+     "pos": "n",
+     "zh": "房子",
+     "ex": ""
+    },
+    {
+     "en": "how",
+     "pos": "adv",
+     "zh": "怎样",
+     "ex": ""
+    },
+    {
+     "en": "hungry",
+     "pos": "adj",
+     "zh": "饥饿的",
+     "ex": ""
+    },
+    {
+     "en": "hurry",
+     "pos": "v",
+     "zh": "匆忙",
+     "ex": ""
+    },
+    {
+     "en": "hurt",
+     "pos": "v",
+     "zh": "伤害",
+     "ex": ""
+    },
+    {
+     "en": "husband",
+     "pos": "n",
+     "zh": "丈夫",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "i",
+   "title": "I",
+   "words": [
+    {
+     "en": "internet.",
+     "pos": "v",
+     "zh": "互联网。",
+     "ex": ""
+    },
+    {
+     "en": "ice",
+     "pos": "n",
+     "zh": "冰",
+     "ex": ""
+    },
+    {
+     "en": "ice cream",
+     "pos": "n",
+     "zh": "冰淇淋",
+     "ex": ""
+    },
+    {
+     "en": "ice skating",
+     "pos": "n",
+     "zh": "溜冰",
+     "ex": ""
+    },
+    {
+     "en": "idea",
+     "pos": "n",
+     "zh": "主意",
+     "ex": ""
+    },
+    {
+     "en": "if",
+     "pos": "conj",
+     "zh": "如果",
+     "ex": ""
+    },
+    {
+     "en": "ill",
+     "pos": "adj",
+     "zh": "患病的",
+     "ex": ""
+    },
+    {
+     "en": "immediately",
+     "pos": "adv",
+     "zh": "立即地",
+     "ex": ""
+    },
+    {
+     "en": "important",
+     "pos": "adj",
+     "zh": "重要的",
+     "ex": ""
+    },
+    {
+     "en": "impossible",
+     "pos": "adj",
+     "zh": "不可能的",
+     "ex": ""
+    },
+    {
+     "en": "improve",
+     "pos": "v",
+     "zh": "提升",
+     "ex": ""
+    },
+    {
+     "en": "in",
+     "pos": "adv & prep",
+     "zh": "在；进入",
+     "ex": ""
+    },
+    {
+     "en": "include",
+     "pos": "v",
+     "zh": "包括",
+     "ex": ""
+    },
+    {
+     "en": "indoor",
+     "pos": "adj",
+     "zh": "室内的",
+     "ex": ""
+    },
+    {
+     "en": "indoors",
+     "pos": "adv",
+     "zh": "室内",
+     "ex": ""
+    },
+    {
+     "en": "information",
+     "pos": "n",
+     "zh": "信息",
+     "ex": ""
+    },
+    {
+     "en": "in front of",
+     "pos": "prep phr",
+     "zh": "在...前面",
+     "ex": ""
+    },
+    {
+     "en": "insect",
+     "pos": "n",
+     "zh": "昆虫",
+     "ex": ""
+    },
+    {
+     "en": "inside",
+     "pos": "adv & prep",
+     "zh": "在里面",
+     "ex": ""
+    },
+    {
+     "en": "instead",
+     "pos": "adv",
+     "zh": "反而",
+     "ex": ""
+    },
+    {
+     "en": "instead of",
+     "pos": "prep phr",
+     "zh": "而不是",
+     "ex": ""
+    },
+    {
+     "en": "instructions",
+     "pos": "n pl",
+     "zh": "指示",
+     "ex": ""
+    },
+    {
+     "en": "instrument",
+     "pos": "n",
+     "zh": "乐器",
+     "ex": ""
+    },
+    {
+     "en": "insurance",
+     "pos": "n",
+     "zh": "保险",
+     "ex": ""
+    },
+    {
+     "en": "interested",
+     "pos": "adj",
+     "zh": "感兴趣的",
+     "ex": ""
+    },
+    {
+     "en": "interesting",
+     "pos": "adj",
+     "zh": "有趣的",
+     "ex": ""
+    },
+    {
+     "en": "international",
+     "pos": "adj",
+     "zh": "国际的",
+     "ex": ""
+    },
+    {
+     "en": "internet",
+     "pos": "n",
+     "zh": "互联网",
+     "ex": ""
+    },
+    {
+     "en": "into",
+     "pos": "prep",
+     "zh": "进入",
+     "ex": ""
+    },
+    {
+     "en": "invite",
+     "pos": "v",
+     "zh": "邀请",
+     "ex": ""
+    },
+    {
+     "en": "island",
+     "pos": "n",
+     "zh": "岛",
+     "ex": ""
+    },
+    {
+     "en": "it",
+     "pos": "pron",
+     "zh": "它",
+     "ex": ""
+    },
+    {
+     "en": "its",
+     "pos": "det",
+     "zh": "它的",
+     "ex": ""
+    },
+    {
+     "en": "itself",
+     "pos": "pron",
+     "zh": "它自己",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "j",
+   "title": "J",
+   "words": [
+    {
+     "en": "jacket",
+     "pos": "n",
+     "zh": "夹克",
+     "ex": ""
+    },
+    {
+     "en": "jam",
+     "pos": "n",
+     "zh": "果酱",
+     "ex": ""
+    },
+    {
+     "en": "jeans",
+     "pos": "n pl",
+     "zh": "牛仔裤",
+     "ex": ""
+    },
+    {
+     "en": "job",
+     "pos": "n",
+     "zh": "工作",
+     "ex": ""
+    },
+    {
+     "en": "join",
+     "pos": "v",
+     "zh": "加入",
+     "ex": ""
+    },
+    {
+     "en": "journalist",
+     "pos": "n",
+     "zh": "记者",
+     "ex": ""
+    },
+    {
+     "en": "journey",
+     "pos": "n",
+     "zh": "旅行",
+     "ex": ""
+    },
+    {
+     "en": "juice",
+     "pos": "n",
+     "zh": "汁",
+     "ex": ""
+    },
+    {
+     "en": "jump",
+     "pos": "v",
+     "zh": "跳",
+     "ex": ""
+    },
+    {
+     "en": "just",
+     "pos": "adv",
+     "zh": "只是；刚刚",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "k",
+   "title": "K",
+   "words": [
+    {
+     "en": "keep",
+     "pos": "v",
+     "zh": "保持",
+     "ex": ""
+    },
+    {
+     "en": "key",
+     "pos": "n",
+     "zh": "钥匙",
+     "ex": ""
+    },
+    {
+     "en": "keyboard",
+     "pos": "n",
+     "zh": "键盘",
+     "ex": ""
+    },
+    {
+     "en": "kilo(gram[me]) / kg",
+     "pos": "n",
+     "zh": "千克（克[me]）/千克",
+     "ex": ""
+    },
+    {
+     "en": "kilometre / km",
+     "pos": "n",
+     "zh": "公里/公里",
+     "ex": ""
+    },
+    {
+     "en": "kind",
+     "pos": "adj & n",
+     "zh": "种类",
+     "ex": ""
+    },
+    {
+     "en": "king",
+     "pos": "n",
+     "zh": "国王",
+     "ex": ""
+    },
+    {
+     "en": "kitchen",
+     "pos": "n",
+     "zh": "厨房",
+     "ex": ""
+    },
+    {
+     "en": "kite",
+     "pos": "n",
+     "zh": "风筝",
+     "ex": ""
+    },
+    {
+     "en": "knife",
+     "pos": "n",
+     "zh": "刀",
+     "ex": ""
+    },
+    {
+     "en": "know",
+     "pos": "v",
+     "zh": "知道",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "title": "L",
+   "words": [
+    {
+     "en": "lake",
+     "pos": "n",
+     "zh": "湖",
+     "ex": ""
+    },
+    {
+     "en": "lamp",
+     "pos": "n",
+     "zh": "灯",
+     "ex": ""
+    },
+    {
+     "en": "language",
+     "pos": "n",
+     "zh": "语言",
+     "ex": ""
+    },
+    {
+     "en": "laptop",
+     "pos": "computer) (n",
+     "zh": "笔记本电脑",
+     "ex": ""
+    },
+    {
+     "en": "large",
+     "pos": "adj",
+     "zh": "大的",
+     "ex": ""
+    },
+    {
+     "en": "last",
+     "pos": "adj & adv",
+     "zh": "最后的",
+     "ex": ""
+    },
+    {
+     "en": "late",
+     "pos": "adj & adv",
+     "zh": "晚的",
+     "ex": ""
+    },
+    {
+     "en": "later",
+     "pos": "adv",
+     "zh": "之后",
+     "ex": ""
+    },
+    {
+     "en": "laugh",
+     "pos": "v",
+     "zh": "笑",
+     "ex": ""
+    },
+    {
+     "en": "learn",
+     "pos": "v",
+     "zh": "学习",
+     "ex": ""
+    },
+    {
+     "en": "leather",
+     "pos": "n & adj",
+     "zh": "皮革",
+     "ex": ""
+    },
+    {
+     "en": "leave",
+     "pos": "v",
+     "zh": "离开",
+     "ex": ""
+    },
+    {
+     "en": "left",
+     "pos": "n, adj & adv",
+     "zh": "左边；离开",
+     "ex": ""
+    },
+    {
+     "en": "leg",
+     "pos": "n",
+     "zh": "腿",
+     "ex": ""
+    },
+    {
+     "en": "lemon",
+     "pos": "n",
+     "zh": "柠檬",
+     "ex": ""
+    },
+    {
+     "en": "lemonade",
+     "pos": "n",
+     "zh": "柠檬水",
+     "ex": ""
+    },
+    {
+     "en": "less",
+     "pos": "adj, det, pron & adv",
+     "zh": "较少的",
+     "ex": ""
+    },
+    {
+     "en": "lesson",
+     "pos": "n",
+     "zh": "课",
+     "ex": ""
+    },
+    {
+     "en": "let",
+     "pos": "v",
+     "zh": "让",
+     "ex": ""
+    },
+    {
+     "en": "letter",
+     "pos": "n",
+     "zh": "信；字母",
+     "ex": ""
+    },
+    {
+     "en": "level",
+     "pos": "n",
+     "zh": "等级",
+     "ex": ""
+    },
+    {
+     "en": "library",
+     "pos": "n",
+     "zh": "图书馆",
+     "ex": ""
+    },
+    {
+     "en": "licence",
+     "pos": "n",
+     "zh": "执照",
+     "ex": ""
+    },
+    {
+     "en": "lie down",
+     "pos": "phr v",
+     "zh": "躺",
+     "ex": ""
+    },
+    {
+     "en": "life",
+     "pos": "n",
+     "zh": "生活",
+     "ex": ""
+    },
+    {
+     "en": "lift",
+     "pos": "n",
+     "zh": "举起",
+     "ex": ""
+    },
+    {
+     "en": "light",
+     "pos": "n & adj",
+     "zh": "光",
+     "ex": ""
+    },
+    {
+     "en": "line",
+     "pos": "n",
+     "zh": "线",
+     "ex": ""
+    },
+    {
+     "en": "lion",
+     "pos": "n",
+     "zh": "狮子",
+     "ex": ""
+    },
+    {
+     "en": "listen",
+     "pos": "v",
+     "zh": "听",
+     "ex": ""
+    },
+    {
+     "en": "litre",
+     "pos": "n",
+     "zh": "升",
+     "ex": ""
+    },
+    {
+     "en": "little",
+     "pos": "adj, det & pron",
+     "zh": "小的",
+     "ex": ""
+    },
+    {
+     "en": "live",
+     "pos": "v",
+     "zh": "居住",
+     "ex": ""
+    },
+    {
+     "en": "living room",
+     "pos": "n",
+     "zh": "客厅",
+     "ex": ""
+    },
+    {
+     "en": "long",
+     "pos": "adj",
+     "zh": "长的",
+     "ex": ""
+    },
+    {
+     "en": "look",
+     "pos": "v",
+     "zh": "看",
+     "ex": ""
+    },
+    {
+     "en": "look after",
+     "pos": "phr v",
+     "zh": "照顾",
+     "ex": ""
+    },
+    {
+     "en": "look at",
+     "pos": "phr v",
+     "zh": "看看",
+     "ex": ""
+    },
+    {
+     "en": "look for",
+     "pos": "phr v",
+     "zh": "寻找",
+     "ex": ""
+    },
+    {
+     "en": "look out",
+     "pos": "phr v",
+     "zh": "当心",
+     "ex": ""
+    },
+    {
+     "en": "lorry",
+     "pos": "n",
+     "zh": "货车",
+     "ex": ""
+    },
+    {
+     "en": "lose",
+     "pos": "v",
+     "zh": "失去",
+     "ex": ""
+    },
+    {
+     "en": "lot",
+     "pos": "n",
+     "zh": "很多",
+     "ex": ""
+    },
+    {
+     "en": "lots",
+     "pos": "n",
+     "zh": "地段",
+     "ex": ""
+    },
+    {
+     "en": "loud",
+     "pos": "adj",
+     "zh": "大声",
+     "ex": ""
+    },
+    {
+     "en": "love",
+     "pos": "n & v",
+     "zh": "爱",
+     "ex": ""
+    },
+    {
+     "en": "lovely",
+     "pos": "adj",
+     "zh": "迷人的",
+     "ex": ""
+    },
+    {
+     "en": "low",
+     "pos": "adj",
+     "zh": "低的",
+     "ex": ""
+    },
+    {
+     "en": "luck",
+     "pos": "n",
+     "zh": "运气",
+     "ex": ""
+    },
+    {
+     "en": "lucky",
+     "pos": "adj",
+     "zh": "幸运的",
+     "ex": ""
+    },
+    {
+     "en": "luggage",
+     "pos": "n",
+     "zh": "行李",
+     "ex": ""
+    },
+    {
+     "en": "lunch",
+     "pos": "n",
+     "zh": "午餐",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "m",
+   "title": "M",
+   "words": [
+    {
+     "en": "man",
+     "pos": "n",
+     "zh": "男人",
+     "ex": ""
+    },
+    {
+     "en": "machine",
+     "pos": "n",
+     "zh": "机器",
+     "ex": ""
+    },
+    {
+     "en": "magazine",
+     "pos": "n",
+     "zh": "杂志",
+     "ex": ""
+    },
+    {
+     "en": "make",
+     "pos": "v",
+     "zh": "制作",
+     "ex": ""
+    },
+    {
+     "en": "make up",
+     "pos": "n",
+     "zh": "化妆品",
+     "ex": ""
+    },
+    {
+     "en": "manager",
+     "pos": "n",
+     "zh": "经理",
+     "ex": ""
+    },
+    {
+     "en": "many",
+     "pos": "det, adj & prom",
+     "zh": "许多",
+     "ex": ""
+    },
+    {
+     "en": "map",
+     "pos": "n",
+     "zh": "地图",
+     "ex": ""
+    },
+    {
+     "en": "market",
+     "pos": "n",
+     "zh": "市场",
+     "ex": ""
+    },
+    {
+     "en": "married",
+     "pos": "adj",
+     "zh": "已婚",
+     "ex": ""
+    },
+    {
+     "en": "match",
+     "pos": "n",
+     "zh": "匹配",
+     "ex": ""
+    },
+    {
+     "en": "matter",
+     "pos": "v",
+     "zh": "事情",
+     "ex": ""
+    },
+    {
+     "en": "maybe",
+     "pos": "adv",
+     "zh": "可能",
+     "ex": ""
+    },
+    {
+     "en": "me",
+     "pos": "pron",
+     "zh": "我",
+     "ex": ""
+    },
+    {
+     "en": "meal",
+     "pos": "n",
+     "zh": "一顿饭",
+     "ex": ""
+    },
+    {
+     "en": "mean",
+     "pos": "v",
+     "zh": "意思是",
+     "ex": ""
+    },
+    {
+     "en": "meat",
+     "pos": "n",
+     "zh": "肉",
+     "ex": ""
+    },
+    {
+     "en": "mechanic",
+     "pos": "n",
+     "zh": "机械",
+     "ex": ""
+    },
+    {
+     "en": "medicine",
+     "pos": "n",
+     "zh": "药品",
+     "ex": ""
+    },
+    {
+     "en": "meet",
+     "pos": "v",
+     "zh": "见面",
+     "ex": ""
+    },
+    {
+     "en": "meeting",
+     "pos": "n",
+     "zh": "会议",
+     "ex": ""
+    },
+    {
+     "en": "member",
+     "pos": "n",
+     "zh": "成员",
+     "ex": ""
+    },
+    {
+     "en": "menu",
+     "pos": "n",
+     "zh": "菜单",
+     "ex": ""
+    },
+    {
+     "en": "message",
+     "pos": "n",
+     "zh": "信息",
+     "ex": ""
+    },
+    {
+     "en": "metre",
+     "pos": "n",
+     "zh": "仪表",
+     "ex": ""
+    },
+    {
+     "en": "middle",
+     "pos": "n",
+     "zh": "中间",
+     "ex": ""
+    },
+    {
+     "en": "midnight",
+     "pos": "n",
+     "zh": "午夜",
+     "ex": ""
+    },
+    {
+     "en": "mile",
+     "pos": "n",
+     "zh": "英里",
+     "ex": ""
+    },
+    {
+     "en": "milk",
+     "pos": "n",
+     "zh": "牛奶",
+     "ex": ""
+    },
+    {
+     "en": "million",
+     "pos": "n",
+     "zh": "百万",
+     "ex": ""
+    },
+    {
+     "en": "mind",
+     "pos": "v",
+     "zh": "头脑",
+     "ex": ""
+    },
+    {
+     "en": "mine",
+     "pos": "pron",
+     "zh": "我的",
+     "ex": ""
+    },
+    {
+     "en": "mineral water",
+     "pos": "n",
+     "zh": "矿泉水",
+     "ex": ""
+    },
+    {
+     "en": "minute",
+     "pos": "n",
+     "zh": "分钟",
+     "ex": ""
+    },
+    {
+     "en": "mirror",
+     "pos": "n",
+     "zh": "镜子",
+     "ex": ""
+    },
+    {
+     "en": "Miss",
+     "pos": "n",
+     "zh": "错过",
+     "ex": ""
+    },
+    {
+     "en": "miss",
+     "pos": "v",
+     "zh": "错过",
+     "ex": ""
+    },
+    {
+     "en": "mistake",
+     "pos": "n",
+     "zh": "错误",
+     "ex": ""
+    },
+    {
+     "en": "mobile",
+     "pos": "phone) (n",
+     "zh": "移动的",
+     "ex": ""
+    },
+    {
+     "en": "modern",
+     "pos": "adj",
+     "zh": "现代的",
+     "ex": ""
+    },
+    {
+     "en": "moment",
+     "pos": "n",
+     "zh": "片刻",
+     "ex": ""
+    },
+    {
+     "en": "money",
+     "pos": "n",
+     "zh": "钱",
+     "ex": ""
+    },
+    {
+     "en": "monkey",
+     "pos": "n",
+     "zh": "猴",
+     "ex": ""
+    },
+    {
+     "en": "month",
+     "pos": "n",
+     "zh": "月",
+     "ex": ""
+    },
+    {
+     "en": "monthly",
+     "pos": "adj & adv",
+     "zh": "每月",
+     "ex": ""
+    },
+    {
+     "en": "moon",
+     "pos": "n",
+     "zh": "月亮",
+     "ex": ""
+    },
+    {
+     "en": "more",
+     "pos": "adj, det, pron & adv",
+     "zh": "更多的",
+     "ex": ""
+    },
+    {
+     "en": "morning",
+     "pos": "n",
+     "zh": "早晨",
+     "ex": ""
+    },
+    {
+     "en": "most",
+     "pos": "adj, det, pron & adv",
+     "zh": "最多",
+     "ex": ""
+    },
+    {
+     "en": "mother",
+     "pos": "n",
+     "zh": "母亲",
+     "ex": ""
+    },
+    {
+     "en": "motorbike",
+     "pos": "n",
+     "zh": "摩托车",
+     "ex": ""
+    },
+    {
+     "en": "motorway",
+     "pos": "n",
+     "zh": "高速公路",
+     "ex": ""
+    },
+    {
+     "en": "mountain",
+     "pos": "n",
+     "zh": "山",
+     "ex": ""
+    },
+    {
+     "en": "mouse",
+     "pos": "n",
+     "zh": "老鼠",
+     "ex": ""
+    },
+    {
+     "en": "mouth",
+     "pos": "n",
+     "zh": "嘴",
+     "ex": ""
+    },
+    {
+     "en": "move",
+     "pos": "v",
+     "zh": "移动",
+     "ex": ""
+    },
+    {
+     "en": "MP3 player",
+     "pos": "n",
+     "zh": "MP3播放器",
+     "ex": ""
+    },
+    {
+     "en": "Mr",
+     "pos": "n",
+     "zh": "先生",
+     "ex": ""
+    },
+    {
+     "en": "Ms",
+     "pos": "n",
+     "zh": "多发性硬化症",
+     "ex": ""
+    },
+    {
+     "en": "much",
+     "pos": "adj, det, pron & adv",
+     "zh": "很多",
+     "ex": ""
+    },
+    {
+     "en": "mum(my)",
+     "pos": "n",
+     "zh": "木乃伊）",
+     "ex": ""
+    },
+    {
+     "en": "museum",
+     "pos": "n",
+     "zh": "博物馆",
+     "ex": ""
+    },
+    {
+     "en": "music",
+     "pos": "n",
+     "zh": "音乐",
+     "ex": ""
+    },
+    {
+     "en": "musician",
+     "pos": "n",
+     "zh": "音乐家",
+     "ex": ""
+    },
+    {
+     "en": "must",
+     "pos": "v",
+     "zh": "必须",
+     "ex": ""
+    },
+    {
+     "en": "my",
+     "pos": "det",
+     "zh": "我的",
+     "ex": ""
+    },
+    {
+     "en": "myself",
+     "pos": "pron",
+     "zh": "我自己",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "n",
+   "title": "N",
+   "words": [
+    {
+     "en": "name",
+     "pos": "n",
+     "zh": "名字",
+     "ex": ""
+    },
+    {
+     "en": "national",
+     "pos": "adj",
+     "zh": "国家的",
+     "ex": ""
+    },
+    {
+     "en": "nationality",
+     "pos": "n",
+     "zh": "国籍",
+     "ex": ""
+    },
+    {
+     "en": "nature",
+     "pos": "n",
+     "zh": "自然",
+     "ex": ""
+    },
+    {
+     "en": "near",
+     "pos": "adv & prep",
+     "zh": "近",
+     "ex": ""
+    },
+    {
+     "en": "nearly",
+     "pos": "adv",
+     "zh": "几乎",
+     "ex": ""
+    },
+    {
+     "en": "neck",
+     "pos": "n",
+     "zh": "脖子",
+     "ex": ""
+    },
+    {
+     "en": "need",
+     "pos": "v",
+     "zh": "需要",
+     "ex": ""
+    },
+    {
+     "en": "neighbour",
+     "pos": "n",
+     "zh": "邻居",
+     "ex": ""
+    },
+    {
+     "en": "never",
+     "pos": "adv",
+     "zh": "从不",
+     "ex": ""
+    },
+    {
+     "en": "new",
+     "pos": "adj",
+     "zh": "新的",
+     "ex": ""
+    },
+    {
+     "en": "news",
+     "pos": "n",
+     "zh": "消息",
+     "ex": ""
+    },
+    {
+     "en": "newsagent",
+     "pos": "n",
+     "zh": "报刊亭",
+     "ex": ""
+    },
+    {
+     "en": "newspaper",
+     "pos": "n",
+     "zh": "报纸",
+     "ex": ""
+    },
+    {
+     "en": "next",
+     "pos": "adj & adv",
+     "zh": "下一个",
+     "ex": ""
+    },
+    {
+     "en": "next to",
+     "pos": "prep",
+     "zh": "紧邻",
+     "ex": ""
+    },
+    {
+     "en": "nice",
+     "pos": "adj",
+     "zh": "好的",
+     "ex": ""
+    },
+    {
+     "en": "night",
+     "pos": "n",
+     "zh": "夜晚",
+     "ex": ""
+    },
+    {
+     "en": "no",
+     "pos": "det & exclam",
+     "zh": "不",
+     "ex": ""
+    },
+    {
+     "en": "nobody",
+     "pos": "pron",
+     "zh": "没人",
+     "ex": ""
+    },
+    {
+     "en": "no one",
+     "pos": "pron",
+     "zh": "没人",
+     "ex": ""
+    },
+    {
+     "en": "noisy",
+     "pos": "adj",
+     "zh": "嘈杂",
+     "ex": ""
+    },
+    {
+     "en": "noon",
+     "pos": "n",
+     "zh": "中午",
+     "ex": ""
+    },
+    {
+     "en": "none",
+     "pos": "pron",
+     "zh": "没有任何",
+     "ex": ""
+    },
+    {
+     "en": "normal",
+     "pos": "adj",
+     "zh": "普通的",
+     "ex": ""
+    },
+    {
+     "en": "north",
+     "pos": "n, adj & adv",
+     "zh": "北",
+     "ex": ""
+    },
+    {
+     "en": "nose",
+     "pos": "n",
+     "zh": "鼻子",
+     "ex": ""
+    },
+    {
+     "en": "not",
+     "pos": "adv",
+     "zh": "不",
+     "ex": ""
+    },
+    {
+     "en": "note",
+     "pos": "n & v",
+     "zh": "笔记",
+     "ex": ""
+    },
+    {
+     "en": "nothing",
+     "pos": "pron",
+     "zh": "没有东西",
+     "ex": ""
+    },
+    {
+     "en": "now",
+     "pos": "adv",
+     "zh": "现在",
+     "ex": ""
+    },
+    {
+     "en": "nowhere",
+     "pos": "adv",
+     "zh": "无处",
+     "ex": ""
+    },
+    {
+     "en": "number",
+     "pos": "n",
+     "zh": "数字",
+     "ex": ""
+    },
+    {
+     "en": "nurse",
+     "pos": "n",
+     "zh": "护士",
+     "ex": ""
+    },
+    {
+     "en": "n",
+     "pos": "n",
+     "zh": "名词",
+     "ex": ""
+    },
+    {
+     "en": "nt",
+     "pos": "n",
+     "zh": "恩特",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "o",
+   "title": "O",
+   "words": [
+    {
+     "en": "occupation",
+     "pos": "n",
+     "zh": "职业",
+     "ex": ""
+    },
+    {
+     "en": "o'clock",
+     "pos": "adv",
+     "zh": "点钟",
+     "ex": ""
+    },
+    {
+     "en": "of",
+     "pos": "prep",
+     "zh": "……的",
+     "ex": ""
+    },
+    {
+     "en": "of course",
+     "pos": "not) (adv",
+     "zh": "当然",
+     "ex": ""
+    },
+    {
+     "en": "off",
+     "pos": "adv",
+     "zh": "离开",
+     "ex": ""
+    },
+    {
+     "en": "office",
+     "pos": "n",
+     "zh": "办公室",
+     "ex": ""
+    },
+    {
+     "en": "often",
+     "pos": "adv",
+     "zh": "经常",
+     "ex": ""
+    },
+    {
+     "en": "oil",
+     "pos": "n",
+     "zh": "油",
+     "ex": ""
+    },
+    {
+     "en": "OK/okay",
+     "pos": "exclam",
+     "zh": "好的；可以",
+     "ex": ""
+    },
+    {
+     "en": "old",
+     "pos": "adj",
+     "zh": "老的",
+     "ex": ""
+    },
+    {
+     "en": "omelette",
+     "pos": "n",
+     "zh": "煎蛋卷",
+     "ex": ""
+    },
+    {
+     "en": "on",
+     "pos": "prep & adv",
+     "zh": "在……上；关于",
+     "ex": ""
+    },
+    {
+     "en": "once",
+     "pos": "adv",
+     "zh": "一次；曾经",
+     "ex": ""
+    },
+    {
+     "en": "one",
+     "pos": "pron, det & num",
+     "zh": "一",
+     "ex": ""
+    },
+    {
+     "en": "onion",
+     "pos": "n",
+     "zh": "洋葱",
+     "ex": ""
+    },
+    {
+     "en": "online",
+     "pos": "adj & adv",
+     "zh": "在线的",
+     "ex": ""
+    },
+    {
+     "en": "only",
+     "pos": "adv & adj",
+     "zh": "只有",
+     "ex": ""
+    },
+    {
+     "en": "open",
+     "pos": "adj & v",
+     "zh": "打开",
+     "ex": ""
+    },
+    {
+     "en": "opera",
+     "pos": "n",
+     "zh": "歌剧",
+     "ex": ""
+    },
+    {
+     "en": "opposite",
+     "pos": "prep",
+     "zh": "在……对面",
+     "ex": ""
+    },
+    {
+     "en": "or",
+     "pos": "conj",
+     "zh": "或者",
+     "ex": ""
+    },
+    {
+     "en": "orange",
+     "pos": "adj & n",
+     "zh": "橙子",
+     "ex": ""
+    },
+    {
+     "en": "order",
+     "pos": "n",
+     "zh": "命令",
+     "ex": ""
+    },
+    {
+     "en": "other",
+     "pos": "det",
+     "zh": "其他",
+     "ex": ""
+    },
+    {
+     "en": "our",
+     "pos": "det",
+     "zh": "我们的",
+     "ex": ""
+    },
+    {
+     "en": "ours",
+     "pos": "pron",
+     "zh": "我们的",
+     "ex": ""
+    },
+    {
+     "en": "ourselves",
+     "pos": "pron",
+     "zh": "我们自己",
+     "ex": ""
+    },
+    {
+     "en": "out",
+     "pos": "adv",
+     "zh": "出去",
+     "ex": ""
+    },
+    {
+     "en": "outdoor",
+     "pos": "adj",
+     "zh": "户外的",
+     "ex": ""
+    },
+    {
+     "en": "outdoors",
+     "pos": "adv",
+     "zh": "户外",
+     "ex": ""
+    },
+    {
+     "en": "outside",
+     "pos": "prep & adv",
+     "zh": "在外面",
+     "ex": ""
+    },
+    {
+     "en": "over",
+     "pos": "prep & adv",
+     "zh": "超过",
+     "ex": ""
+    },
+    {
+     "en": "own",
+     "pos": "adj",
+     "zh": "自己的",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "p",
+   "title": "P",
+   "words": [
+    {
+     "en": "pack",
+     "pos": "v",
+     "zh": "打包；包裹",
+     "ex": ""
+    },
+    {
+     "en": "page",
+     "pos": "n",
+     "zh": "页",
+     "ex": ""
+    },
+    {
+     "en": "pain",
+     "pos": "n",
+     "zh": "疼痛",
+     "ex": ""
+    },
+    {
+     "en": "paint",
+     "pos": "v & n",
+     "zh": "画",
+     "ex": ""
+    },
+    {
+     "en": "pair",
+     "pos": "n",
+     "zh": "一对",
+     "ex": ""
+    },
+    {
+     "en": "paper",
+     "pos": "n & adj",
+     "zh": "纸",
+     "ex": ""
+    },
+    {
+     "en": "pardon",
+     "pos": "exclam",
+     "zh": "请再说一遍",
+     "ex": ""
+    },
+    {
+     "en": "parent",
+     "pos": "n",
+     "zh": "家长",
+     "ex": ""
+    },
+    {
+     "en": "park",
+     "pos": "n & v",
+     "zh": "公园",
+     "ex": ""
+    },
+    {
+     "en": "parrot",
+     "pos": "n",
+     "zh": "鹦鹉",
+     "ex": ""
+    },
+    {
+     "en": "part",
+     "pos": "n",
+     "zh": "部分",
+     "ex": ""
+    },
+    {
+     "en": "party",
+     "pos": "n",
+     "zh": "派对",
+     "ex": ""
+    },
+    {
+     "en": "pass",
+     "pos": "v",
+     "zh": "经过",
+     "ex": ""
+    },
+    {
+     "en": "passenger",
+     "pos": "n",
+     "zh": "乘客",
+     "ex": ""
+    },
+    {
+     "en": "passport",
+     "pos": "n",
+     "zh": "护照",
+     "ex": ""
+    },
+    {
+     "en": "past",
+     "pos": "prep",
+     "zh": "过去的；经过",
+     "ex": ""
+    },
+    {
+     "en": "pasta",
+     "pos": "n",
+     "zh": "面食",
+     "ex": ""
+    },
+    {
+     "en": "path",
+     "pos": "n",
+     "zh": "小路",
+     "ex": ""
+    },
+    {
+     "en": "pay",
+     "pos": "v",
+     "zh": "支付",
+     "ex": ""
+    },
+    {
+     "en": "pen",
+     "pos": "n",
+     "zh": "笔",
+     "ex": ""
+    },
+    {
+     "en": "pence",
+     "pos": "n pl",
+     "zh": "便士",
+     "ex": ""
+    },
+    {
+     "en": "pencil",
+     "pos": "n",
+     "zh": "铅笔",
+     "ex": ""
+    },
+    {
+     "en": "pencil case",
+     "pos": "n",
+     "zh": "铅笔盒",
+     "ex": ""
+    },
+    {
+     "en": "pen-friend",
+     "pos": "n",
+     "zh": "笔友",
+     "ex": ""
+    },
+    {
+     "en": "penny",
+     "pos": "n",
+     "zh": "一分钱",
+     "ex": ""
+    },
+    {
+     "en": "people",
+     "pos": "n pl",
+     "zh": "人们",
+     "ex": ""
+    },
+    {
+     "en": "pepper",
+     "pos": "n",
+     "zh": "胡椒",
+     "ex": ""
+    },
+    {
+     "en": "per",
+     "pos": "prep",
+     "zh": "每",
+     "ex": ""
+    },
+    {
+     "en": "perhaps",
+     "pos": "adv",
+     "zh": "或许",
+     "ex": ""
+    },
+    {
+     "en": "person",
+     "pos": "n",
+     "zh": "人",
+     "ex": ""
+    },
+    {
+     "en": "pet",
+     "pos": "n",
+     "zh": "宠物",
+     "ex": ""
+    },
+    {
+     "en": "petrol",
+     "pos": "n",
+     "zh": "汽油",
+     "ex": ""
+    },
+    {
+     "en": "pharmacy",
+     "pos": "n",
+     "zh": "药店",
+     "ex": ""
+    },
+    {
+     "en": "phone",
+     "pos": "v & n",
+     "zh": "电话",
+     "ex": ""
+    },
+    {
+     "en": "photo(graph)",
+     "pos": "n",
+     "zh": "照片）",
+     "ex": ""
+    },
+    {
+     "en": "photography",
+     "pos": "n",
+     "zh": "摄影",
+     "ex": ""
+    },
+    {
+     "en": "piano",
+     "pos": "n",
+     "zh": "钢琴",
+     "ex": ""
+    },
+    {
+     "en": "picnic",
+     "pos": "n",
+     "zh": "野餐",
+     "ex": ""
+    },
+    {
+     "en": "picture",
+     "pos": "n",
+     "zh": "图片",
+     "ex": ""
+    },
+    {
+     "en": "piece",
+     "pos": "n",
+     "zh": "件；块",
+     "ex": ""
+    },
+    {
+     "en": "pillow",
+     "pos": "n",
+     "zh": "枕头",
+     "ex": ""
+    },
+    {
+     "en": "pilot",
+     "pos": "n",
+     "zh": "飞行员",
+     "ex": ""
+    },
+    {
+     "en": "pink",
+     "pos": "adj",
+     "zh": "粉色的",
+     "ex": ""
+    },
+    {
+     "en": "pity",
+     "pos": "n",
+     "zh": "遗憾",
+     "ex": ""
+    },
+    {
+     "en": "pizza",
+     "pos": "n",
+     "zh": "比萨",
+     "ex": ""
+    },
+    {
+     "en": "place",
+     "pos": "n",
+     "zh": "地方",
+     "ex": ""
+    },
+    {
+     "en": "plan",
+     "pos": "n & v",
+     "zh": "计划",
+     "ex": ""
+    },
+    {
+     "en": "plane",
+     "pos": "n",
+     "zh": "飞机",
+     "ex": ""
+    },
+    {
+     "en": "plant",
+     "pos": "n",
+     "zh": "植物",
+     "ex": ""
+    },
+    {
+     "en": "plastic",
+     "pos": "n & adj",
+     "zh": "塑料",
+     "ex": ""
+    },
+    {
+     "en": "plate",
+     "pos": "n",
+     "zh": "盘子",
+     "ex": ""
+    },
+    {
+     "en": "platform",
+     "pos": "n",
+     "zh": "平台",
+     "ex": ""
+    },
+    {
+     "en": "play",
+     "pos": "v & n",
+     "zh": "玩",
+     "ex": ""
+    },
+    {
+     "en": "playground",
+     "pos": "n",
+     "zh": "操场",
+     "ex": ""
+    },
+    {
+     "en": "pleasant",
+     "pos": "adj",
+     "zh": "令人愉快的",
+     "ex": ""
+    },
+    {
+     "en": "please",
+     "pos": "v & exclam",
+     "zh": "请",
+     "ex": ""
+    },
+    {
+     "en": "p.m.",
+     "pos": "adv",
+     "zh": "下午",
+     "ex": ""
+    },
+    {
+     "en": "pocket",
+     "pos": "n",
+     "zh": "口袋",
+     "ex": ""
+    },
+    {
+     "en": "point",
+     "pos": "v",
+     "zh": "观点",
+     "ex": ""
+    },
+    {
+     "en": "police",
+     "pos": "n",
+     "zh": "警察",
+     "ex": ""
+    },
+    {
+     "en": "police car",
+     "pos": "n",
+     "zh": "警车",
+     "ex": ""
+    },
+    {
+     "en": "police officer",
+     "pos": "n",
+     "zh": "警官",
+     "ex": ""
+    },
+    {
+     "en": "police station",
+     "pos": "n",
+     "zh": "警察局",
+     "ex": ""
+    },
+    {
+     "en": "pool",
+     "pos": "n",
+     "zh": "水池",
+     "ex": ""
+    },
+    {
+     "en": "poor",
+     "pos": "adj",
+     "zh": "贫穷的",
+     "ex": ""
+    },
+    {
+     "en": "pop",
+     "pos": "n & adj",
+     "zh": "流行音乐",
+     "ex": ""
+    },
+    {
+     "en": "popular",
+     "pos": "adj",
+     "zh": "受欢迎的",
+     "ex": ""
+    },
+    {
+     "en": "possible",
+     "pos": "adj",
+     "zh": "可能的",
+     "ex": ""
+    },
+    {
+     "en": "post",
+     "pos": "v & n",
+     "zh": "邮政",
+     "ex": ""
+    },
+    {
+     "en": "postcard",
+     "pos": "n",
+     "zh": "明信片",
+     "ex": ""
+    },
+    {
+     "en": "post office",
+     "pos": "n",
+     "zh": "邮局",
+     "ex": ""
+    },
+    {
+     "en": "poster",
+     "pos": "n",
+     "zh": "海报",
+     "ex": ""
+    },
+    {
+     "en": "potato",
+     "pos": "n",
+     "zh": "土豆",
+     "ex": ""
+    },
+    {
+     "en": "pound",
+     "pos": "£) (n",
+     "zh": "磅",
+     "ex": ""
+    },
+    {
+     "en": "practice",
+     "pos": "n",
+     "zh": "实践",
+     "ex": ""
+    },
+    {
+     "en": "practise",
+     "pos": "v",
+     "zh": "实践",
+     "ex": ""
+    },
+    {
+     "en": "prefer",
+     "pos": "v",
+     "zh": "更喜欢",
+     "ex": ""
+    },
+    {
+     "en": "present",
+     "pos": "n",
+     "zh": "礼物；现在的",
+     "ex": ""
+    },
+    {
+     "en": "pretty",
+     "pos": "adj",
+     "zh": "漂亮的",
+     "ex": ""
+    },
+    {
+     "en": "price",
+     "pos": "n",
+     "zh": "价格",
+     "ex": ""
+    },
+    {
+     "en": "prize",
+     "pos": "n",
+     "zh": "奖",
+     "ex": ""
+    },
+    {
+     "en": "problem",
+     "pos": "n",
+     "zh": "问题",
+     "ex": ""
+    },
+    {
+     "en": "programme",
+     "pos": "n",
+     "zh": "程序",
+     "ex": ""
+    },
+    {
+     "en": "project",
+     "pos": "n",
+     "zh": "项目",
+     "ex": ""
+    },
+    {
+     "en": "pull",
+     "pos": "v",
+     "zh": "拉",
+     "ex": ""
+    },
+    {
+     "en": "pupil",
+     "pos": "n",
+     "zh": "瞳孔",
+     "ex": ""
+    },
+    {
+     "en": "purple",
+     "pos": "adj",
+     "zh": "紫色的",
+     "ex": ""
+    },
+    {
+     "en": "purse",
+     "pos": "n",
+     "zh": "钱包",
+     "ex": ""
+    },
+    {
+     "en": "push",
+     "pos": "v",
+     "zh": "推",
+     "ex": ""
+    },
+    {
+     "en": "put",
+     "pos": "v",
+     "zh": "放",
+     "ex": ""
+    },
+    {
+     "en": "put on",
+     "pos": "phr v",
+     "zh": "穿",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "title": "Q",
+   "words": [
+    {
+     "en": "quarter",
+     "pos": "n",
+     "zh": "四分之一",
+     "ex": ""
+    },
+    {
+     "en": "queen",
+     "pos": "n",
+     "zh": "女王",
+     "ex": ""
+    },
+    {
+     "en": "question",
+     "pos": "n",
+     "zh": "问题",
+     "ex": ""
+    },
+    {
+     "en": "quick",
+     "pos": "adj",
+     "zh": "快的",
+     "ex": ""
+    },
+    {
+     "en": "quiet",
+     "pos": "adj",
+     "zh": "安静的",
+     "ex": ""
+    },
+    {
+     "en": "quite",
+     "pos": "adv",
+     "zh": "相当",
+     "ex": ""
+    },
+    {
+     "en": "quiz",
+     "pos": "n",
+     "zh": "测验",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "title": "R",
+   "words": [
+    {
+     "en": "race",
+     "pos": "n & v",
+     "zh": "种族",
+     "ex": ""
+    },
+    {
+     "en": "racket",
+     "pos": "n",
+     "zh": "球拍",
+     "ex": ""
+    },
+    {
+     "en": "radio",
+     "pos": "n",
+     "zh": "收音机",
+     "ex": ""
+    },
+    {
+     "en": "railway",
+     "pos": "n",
+     "zh": "铁路",
+     "ex": ""
+    },
+    {
+     "en": "rain",
+     "pos": "n & v",
+     "zh": "雨",
+     "ex": ""
+    },
+    {
+     "en": "raincoat",
+     "pos": "n",
+     "zh": "雨衣",
+     "ex": ""
+    },
+    {
+     "en": "rap",
+     "pos": "n",
+     "zh": "说唱",
+     "ex": ""
+    },
+    {
+     "en": "rather",
+     "pos": "adv",
+     "zh": "相当；宁愿",
+     "ex": ""
+    },
+    {
+     "en": "read",
+     "pos": "v",
+     "zh": "读",
+     "ex": ""
+    },
+    {
+     "en": "ready",
+     "pos": "adj",
+     "zh": "准备好",
+     "ex": ""
+    },
+    {
+     "en": "real",
+     "pos": "adj",
+     "zh": "真实的",
+     "ex": ""
+    },
+    {
+     "en": "really",
+     "pos": "adv",
+     "zh": "真的",
+     "ex": ""
+    },
+    {
+     "en": "receptionist",
+     "pos": "n",
+     "zh": "接待员",
+     "ex": ""
+    },
+    {
+     "en": "red",
+     "pos": "adj",
+     "zh": "红色的",
+     "ex": ""
+    },
+    {
+     "en": "reggae",
+     "pos": "n",
+     "zh": "雷鬼",
+     "ex": ""
+    },
+    {
+     "en": "remember",
+     "pos": "v",
+     "zh": "记住",
+     "ex": ""
+    },
+    {
+     "en": "rent",
+     "pos": "v",
+     "zh": "租",
+     "ex": ""
+    },
+    {
+     "en": "repair",
+     "pos": "v",
+     "zh": "维修",
+     "ex": ""
+    },
+    {
+     "en": "rest",
+     "pos": "n & v",
+     "zh": "休息",
+     "ex": ""
+    },
+    {
+     "en": "restaurant",
+     "pos": "n",
+     "zh": "餐厅",
+     "ex": ""
+    },
+    {
+     "en": "return",
+     "pos": "n & v",
+     "zh": "返回",
+     "ex": ""
+    },
+    {
+     "en": "rice",
+     "pos": "n",
+     "zh": "米",
+     "ex": ""
+    },
+    {
+     "en": "rich",
+     "pos": "adj",
+     "zh": "富有的",
+     "ex": ""
+    },
+    {
+     "en": "ride",
+     "pos": "n & v",
+     "zh": "骑",
+     "ex": ""
+    },
+    {
+     "en": "right",
+     "pos": "n, adj & adv",
+     "zh": "右边；正确的",
+     "ex": ""
+    },
+    {
+     "en": "river",
+     "pos": "n",
+     "zh": "河",
+     "ex": ""
+    },
+    {
+     "en": "road",
+     "pos": "n",
+     "zh": "路",
+     "ex": ""
+    },
+    {
+     "en": "roast",
+     "pos": "v & adj",
+     "zh": "烤",
+     "ex": ""
+    },
+    {
+     "en": "rock",
+     "pos": "n",
+     "zh": "岩石",
+     "ex": ""
+    },
+    {
+     "en": "roof",
+     "pos": "n",
+     "zh": "屋顶",
+     "ex": ""
+    },
+    {
+     "en": "room",
+     "pos": "n",
+     "zh": "房间",
+     "ex": ""
+    },
+    {
+     "en": "round",
+     "pos": "adj",
+     "zh": "圆形的",
+     "ex": ""
+    },
+    {
+     "en": "roundabout",
+     "pos": "n",
+     "zh": "迂回",
+     "ex": ""
+    },
+    {
+     "en": "run",
+     "pos": "v",
+     "zh": "跑步",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "title": "S",
+   "words": [
+    {
+     "en": "sad",
+     "pos": "adj",
+     "zh": "伤心",
+     "ex": ""
+    },
+    {
+     "en": "safe",
+     "pos": "adj",
+     "zh": "安全的",
+     "ex": ""
+    },
+    {
+     "en": "sail",
+     "pos": "v",
+     "zh": "帆",
+     "ex": ""
+    },
+    {
+     "en": "sailing",
+     "pos": "n",
+     "zh": "航行",
+     "ex": ""
+    },
+    {
+     "en": "salad",
+     "pos": "n",
+     "zh": "沙拉",
+     "ex": ""
+    },
+    {
+     "en": "sale",
+     "pos": "n",
+     "zh": "销售",
+     "ex": ""
+    },
+    {
+     "en": "salt",
+     "pos": "n",
+     "zh": "盐",
+     "ex": ""
+    },
+    {
+     "en": "same",
+     "pos": "adj & pron",
+     "zh": "相同的",
+     "ex": ""
+    },
+    {
+     "en": "sandwich",
+     "pos": "n",
+     "zh": "三明治",
+     "ex": ""
+    },
+    {
+     "en": "save",
+     "pos": "v",
+     "zh": "节省",
+     "ex": ""
+    },
+    {
+     "en": "say",
+     "pos": "v",
+     "zh": "说",
+     "ex": ""
+    },
+    {
+     "en": "school",
+     "pos": "n",
+     "zh": "学校",
+     "ex": ""
+    },
+    {
+     "en": "screen",
+     "pos": "n",
+     "zh": "屏幕",
+     "ex": ""
+    },
+    {
+     "en": "scooter",
+     "pos": "n",
+     "zh": "小型摩托车",
+     "ex": ""
+    },
+    {
+     "en": "sea",
+     "pos": "n",
+     "zh": "海",
+     "ex": ""
+    },
+    {
+     "en": "seat",
+     "pos": "n",
+     "zh": "座位",
+     "ex": ""
+    },
+    {
+     "en": "second",
+     "pos": "n & adj",
+     "zh": "第二",
+     "ex": ""
+    },
+    {
+     "en": "secretary",
+     "pos": "n",
+     "zh": "秘书",
+     "ex": ""
+    },
+    {
+     "en": "see",
+     "pos": "v",
+     "zh": "看",
+     "ex": ""
+    },
+    {
+     "en": "sell",
+     "pos": "v",
+     "zh": "卖",
+     "ex": ""
+    },
+    {
+     "en": "send",
+     "pos": "v",
+     "zh": "发送",
+     "ex": ""
+    },
+    {
+     "en": "sentence",
+     "pos": "n",
+     "zh": "句子",
+     "ex": ""
+    },
+    {
+     "en": "several",
+     "pos": "det & adj",
+     "zh": "一些",
+     "ex": ""
+    },
+    {
+     "en": "shall",
+     "pos": "v",
+     "zh": "将",
+     "ex": ""
+    },
+    {
+     "en": "shampoo",
+     "pos": "v & n",
+     "zh": "洗发水",
+     "ex": ""
+    },
+    {
+     "en": "she",
+     "pos": "pron",
+     "zh": "她",
+     "ex": ""
+    },
+    {
+     "en": "sheet",
+     "pos": "n",
+     "zh": "床单",
+     "ex": ""
+    },
+    {
+     "en": "shelf",
+     "pos": "n",
+     "zh": "架子",
+     "ex": ""
+    },
+    {
+     "en": "ship",
+     "pos": "n",
+     "zh": "船",
+     "ex": ""
+    },
+    {
+     "en": "shirt",
+     "pos": "n",
+     "zh": "衬衫",
+     "ex": ""
+    },
+    {
+     "en": "shoe",
+     "pos": "n",
+     "zh": "鞋",
+     "ex": ""
+    },
+    {
+     "en": "shop",
+     "pos": "n & v",
+     "zh": "商店",
+     "ex": ""
+    },
+    {
+     "en": "short",
+     "pos": "adj",
+     "zh": "短的",
+     "ex": ""
+    },
+    {
+     "en": "shorts",
+     "pos": "n pl",
+     "zh": "短裤",
+     "ex": ""
+    },
+    {
+     "en": "should",
+     "pos": "v",
+     "zh": "应该",
+     "ex": ""
+    },
+    {
+     "en": "shout",
+     "pos": "v",
+     "zh": "喊",
+     "ex": ""
+    },
+    {
+     "en": "show",
+     "pos": "v & n",
+     "zh": "展示",
+     "ex": ""
+    },
+    {
+     "en": "shower",
+     "pos": "n",
+     "zh": "淋浴",
+     "ex": ""
+    },
+    {
+     "en": "shut",
+     "pos": "v",
+     "zh": "关闭",
+     "ex": ""
+    },
+    {
+     "en": "sick",
+     "pos": "adj",
+     "zh": "生病的",
+     "ex": ""
+    },
+    {
+     "en": "side",
+     "pos": "n",
+     "zh": "边",
+     "ex": ""
+    },
+    {
+     "en": "silver",
+     "pos": "n & adj",
+     "zh": "银",
+     "ex": ""
+    },
+    {
+     "en": "since",
+     "pos": "prep",
+     "zh": "自从；既然",
+     "ex": ""
+    },
+    {
+     "en": "sincerely",
+     "pos": "adv",
+     "zh": "真挚地",
+     "ex": ""
+    },
+    {
+     "en": "sing",
+     "pos": "v",
+     "zh": "唱歌",
+     "ex": ""
+    },
+    {
+     "en": "single",
+     "pos": "adj",
+     "zh": "单身的",
+     "ex": ""
+    },
+    {
+     "en": "sister",
+     "pos": "n",
+     "zh": "姐姐",
+     "ex": ""
+    },
+    {
+     "en": "sit",
+     "pos": "v",
+     "zh": "坐",
+     "ex": ""
+    },
+    {
+     "en": "sit down",
+     "pos": "phr v",
+     "zh": "坐下",
+     "ex": ""
+    },
+    {
+     "en": "sitting room",
+     "pos": "n",
+     "zh": "客厅",
+     "ex": ""
+    },
+    {
+     "en": "size",
+     "pos": "n",
+     "zh": "尺寸",
+     "ex": ""
+    },
+    {
+     "en": "skate",
+     "pos": "v",
+     "zh": "滑冰",
+     "ex": ""
+    },
+    {
+     "en": "skateboard",
+     "pos": "n",
+     "zh": "滑板",
+     "ex": ""
+    },
+    {
+     "en": "ski",
+     "pos": "v",
+     "zh": "滑雪",
+     "ex": ""
+    },
+    {
+     "en": "skirt",
+     "pos": "n",
+     "zh": "裙子",
+     "ex": ""
+    },
+    {
+     "en": "sky",
+     "pos": "n",
+     "zh": "天空",
+     "ex": ""
+    },
+    {
+     "en": "sleep",
+     "pos": "v",
+     "zh": "睡觉",
+     "ex": ""
+    },
+    {
+     "en": "slice",
+     "pos": "n",
+     "zh": "切片",
+     "ex": ""
+    },
+    {
+     "en": "slow",
+     "pos": "adj",
+     "zh": "慢的",
+     "ex": ""
+    },
+    {
+     "en": "small",
+     "pos": "adj",
+     "zh": "小的",
+     "ex": ""
+    },
+    {
+     "en": "smoke",
+     "pos": "v",
+     "zh": "抽烟",
+     "ex": ""
+    },
+    {
+     "en": "snack",
+     "pos": "n",
+     "zh": "小吃",
+     "ex": ""
+    },
+    {
+     "en": "snow",
+     "pos": "n & v",
+     "zh": "雪",
+     "ex": ""
+    },
+    {
+     "en": "snowboard",
+     "pos": "n",
+     "zh": "滑雪板",
+     "ex": ""
+    },
+    {
+     "en": "snowboarding",
+     "pos": "n",
+     "zh": "单板滑雪",
+     "ex": ""
+    },
+    {
+     "en": "so",
+     "pos": "conj & adv",
+     "zh": "如此；所以",
+     "ex": ""
+    },
+    {
+     "en": "So, I think it’s right.",
+     "pos": "conj",
+     "zh": "所以，我认为这是对的。",
+     "ex": ""
+    },
+    {
+     "en": "soap",
+     "pos": "n",
+     "zh": "肥皂",
+     "ex": ""
+    },
+    {
+     "en": "sock",
+     "pos": "n",
+     "zh": "短袜",
+     "ex": ""
+    },
+    {
+     "en": "sofa",
+     "pos": "n",
+     "zh": "沙发",
+     "ex": ""
+    },
+    {
+     "en": "soft",
+     "pos": "adj",
+     "zh": "柔软的",
+     "ex": ""
+    },
+    {
+     "en": "some",
+     "pos": "det & pron",
+     "zh": "一些",
+     "ex": ""
+    },
+    {
+     "en": "somebody",
+     "pos": "pron",
+     "zh": "某人",
+     "ex": ""
+    },
+    {
+     "en": "someone",
+     "pos": "pron",
+     "zh": "某人",
+     "ex": ""
+    },
+    {
+     "en": "something",
+     "pos": "pron",
+     "zh": "某事",
+     "ex": ""
+    },
+    {
+     "en": "sometimes",
+     "pos": "adv",
+     "zh": "有时",
+     "ex": ""
+    },
+    {
+     "en": "somewhere",
+     "pos": "adv",
+     "zh": "某处",
+     "ex": ""
+    },
+    {
+     "en": "son",
+     "pos": "n",
+     "zh": "儿子",
+     "ex": ""
+    },
+    {
+     "en": "song",
+     "pos": "n",
+     "zh": "歌曲",
+     "ex": ""
+    },
+    {
+     "en": "soon",
+     "pos": "adv",
+     "zh": "很快",
+     "ex": ""
+    },
+    {
+     "en": "sorry",
+     "pos": "adj",
+     "zh": "抱歉",
+     "ex": ""
+    },
+    {
+     "en": "sound",
+     "pos": "v",
+     "zh": "声音",
+     "ex": ""
+    },
+    {
+     "en": "soup",
+     "pos": "n",
+     "zh": "汤",
+     "ex": ""
+    },
+    {
+     "en": "south",
+     "pos": "n, adj & adv",
+     "zh": "南",
+     "ex": ""
+    },
+    {
+     "en": "space",
+     "pos": "n",
+     "zh": "空间",
+     "ex": ""
+    },
+    {
+     "en": "speak",
+     "pos": "v",
+     "zh": "说话",
+     "ex": ""
+    },
+    {
+     "en": "special",
+     "pos": "adj",
+     "zh": "特别的",
+     "ex": ""
+    },
+    {
+     "en": "spell",
+     "pos": "v",
+     "zh": "拼写",
+     "ex": ""
+    },
+    {
+     "en": "spend",
+     "pos": "v",
+     "zh": "花费",
+     "ex": ""
+    },
+    {
+     "en": "spoon",
+     "pos": "n",
+     "zh": "勺子",
+     "ex": ""
+    },
+    {
+     "en": "sport",
+     "pos": "n",
+     "zh": "运动",
+     "ex": ""
+    },
+    {
+     "en": "sports centre",
+     "pos": "n",
+     "zh": "体育中心",
+     "ex": ""
+    },
+    {
+     "en": "spring",
+     "pos": "n",
+     "zh": "春天",
+     "ex": ""
+    },
+    {
+     "en": "square",
+     "pos": "n & adj",
+     "zh": "正方形",
+     "ex": ""
+    },
+    {
+     "en": "stadium",
+     "pos": "n",
+     "zh": "体育场",
+     "ex": ""
+    },
+    {
+     "en": "staff",
+     "pos": "n",
+     "zh": "职员",
+     "ex": ""
+    },
+    {
+     "en": "stage",
+     "pos": "n",
+     "zh": "阶段",
+     "ex": ""
+    },
+    {
+     "en": "stairs",
+     "pos": "n pl",
+     "zh": "楼梯",
+     "ex": ""
+    },
+    {
+     "en": "stamp",
+     "pos": "n",
+     "zh": "邮票",
+     "ex": ""
+    },
+    {
+     "en": "stand",
+     "pos": "v",
+     "zh": "站立",
+     "ex": ""
+    },
+    {
+     "en": "star",
+     "pos": "n & v",
+     "zh": "星星",
+     "ex": ""
+    },
+    {
+     "en": "start",
+     "pos": "v",
+     "zh": "开始",
+     "ex": ""
+    },
+    {
+     "en": "station",
+     "pos": "n",
+     "zh": "车站",
+     "ex": ""
+    },
+    {
+     "en": "stay",
+     "pos": "v",
+     "zh": "停留",
+     "ex": ""
+    },
+    {
+     "en": "steak",
+     "pos": "n",
+     "zh": "牛排",
+     "ex": ""
+    },
+    {
+     "en": "steal",
+     "pos": "v",
+     "zh": "偷",
+     "ex": ""
+    },
+    {
+     "en": "still",
+     "pos": "adv",
+     "zh": "仍然",
+     "ex": ""
+    },
+    {
+     "en": "stomach",
+     "pos": "n",
+     "zh": "胃",
+     "ex": ""
+    },
+    {
+     "en": "stop",
+     "pos": "n & v",
+     "zh": "停止",
+     "ex": ""
+    },
+    {
+     "en": "store",
+     "pos": "n",
+     "zh": "店铺",
+     "ex": ""
+    },
+    {
+     "en": "storm",
+     "pos": "n",
+     "zh": "风暴",
+     "ex": ""
+    },
+    {
+     "en": "story",
+     "pos": "n",
+     "zh": "故事",
+     "ex": ""
+    },
+    {
+     "en": "straight",
+     "pos": "adj",
+     "zh": "笔直地",
+     "ex": ""
+    },
+    {
+     "en": "straight on",
+     "pos": "adv",
+     "zh": "直接",
+     "ex": ""
+    },
+    {
+     "en": "strange",
+     "pos": "adj",
+     "zh": "奇怪的",
+     "ex": ""
+    },
+    {
+     "en": "street",
+     "pos": "n",
+     "zh": "街道",
+     "ex": ""
+    },
+    {
+     "en": "strong",
+     "pos": "adj",
+     "zh": "强的",
+     "ex": ""
+    },
+    {
+     "en": "student",
+     "pos": "n",
+     "zh": "学生",
+     "ex": ""
+    },
+    {
+     "en": "studies",
+     "pos": "n pl",
+     "zh": "研究",
+     "ex": ""
+    },
+    {
+     "en": "study",
+     "pos": "v",
+     "zh": "学习",
+     "ex": ""
+    },
+    {
+     "en": "subject",
+     "pos": "n",
+     "zh": "科目；主题",
+     "ex": ""
+    },
+    {
+     "en": "success",
+     "pos": "n",
+     "zh": "成功",
+     "ex": ""
+    },
+    {
+     "en": "such",
+     "pos": "det & adj",
+     "zh": "这样的",
+     "ex": ""
+    },
+    {
+     "en": "suddenly",
+     "pos": "adv",
+     "zh": "突然",
+     "ex": ""
+    },
+    {
+     "en": "sugar",
+     "pos": "n",
+     "zh": "糖",
+     "ex": ""
+    },
+    {
+     "en": "suit",
+     "pos": "n",
+     "zh": "套装",
+     "ex": ""
+    },
+    {
+     "en": "suitcase",
+     "pos": "n",
+     "zh": "手提箱",
+     "ex": ""
+    },
+    {
+     "en": "summer",
+     "pos": "n",
+     "zh": "夏天",
+     "ex": ""
+    },
+    {
+     "en": "sun",
+     "pos": "n",
+     "zh": "太阳",
+     "ex": ""
+    },
+    {
+     "en": "sunny",
+     "pos": "adj",
+     "zh": "阳光明媚",
+     "ex": ""
+    },
+    {
+     "en": "supermarket",
+     "pos": "n",
+     "zh": "超级市场",
+     "ex": ""
+    },
+    {
+     "en": "supper",
+     "pos": "n",
+     "zh": "晚餐",
+     "ex": ""
+    },
+    {
+     "en": "suppose",
+     "pos": "v",
+     "zh": "认为",
+     "ex": ""
+    },
+    {
+     "en": "sure",
+     "pos": "adj",
+     "zh": "当然",
+     "ex": ""
+    },
+    {
+     "en": "surfboard",
+     "pos": "n",
+     "zh": "冲浪板",
+     "ex": ""
+    },
+    {
+     "en": "surfing",
+     "pos": "n",
+     "zh": "冲浪",
+     "ex": ""
+    },
+    {
+     "en": "surname",
+     "pos": "n",
+     "zh": "姓",
+     "ex": ""
+    },
+    {
+     "en": "surprise",
+     "pos": "n",
+     "zh": "惊喜",
+     "ex": ""
+    },
+    {
+     "en": "surprised",
+     "pos": "adj",
+     "zh": "惊讶",
+     "ex": ""
+    },
+    {
+     "en": "sweater",
+     "pos": "n",
+     "zh": "毛衣",
+     "ex": ""
+    },
+    {
+     "en": "sweet",
+     "pos": "n & adj",
+     "zh": "甜的",
+     "ex": ""
+    },
+    {
+     "en": "swim",
+     "pos": "v",
+     "zh": "游泳",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "title": "T",
+   "words": [
+    {
+     "en": "table",
+     "pos": "n",
+     "zh": "桌子",
+     "ex": ""
+    },
+    {
+     "en": "table-tennis",
+     "pos": "n",
+     "zh": "乒乓球",
+     "ex": ""
+    },
+    {
+     "en": "take",
+     "pos": "v",
+     "zh": "拿",
+     "ex": ""
+    },
+    {
+     "en": "take off",
+     "pos": "phr v",
+     "zh": "起飞",
+     "ex": ""
+    },
+    {
+     "en": "talk",
+     "pos": "n & v",
+     "zh": "讲话",
+     "ex": ""
+    },
+    {
+     "en": "tall",
+     "pos": "adj",
+     "zh": "高的",
+     "ex": ""
+    },
+    {
+     "en": "taxi",
+     "pos": "n",
+     "zh": "出租车",
+     "ex": ""
+    },
+    {
+     "en": "tea",
+     "pos": "n",
+     "zh": "茶",
+     "ex": ""
+    },
+    {
+     "en": "teach",
+     "pos": "v",
+     "zh": "教",
+     "ex": ""
+    },
+    {
+     "en": "team",
+     "pos": "n",
+     "zh": "团队",
+     "ex": ""
+    },
+    {
+     "en": "teenager",
+     "pos": "n",
+     "zh": "青少年",
+     "ex": ""
+    },
+    {
+     "en": "telephone",
+     "pos": "n & v",
+     "zh": "电话",
+     "ex": ""
+    },
+    {
+     "en": "television",
+     "pos": "n",
+     "zh": "电视",
+     "ex": ""
+    },
+    {
+     "en": "tell",
+     "pos": "v",
+     "zh": "告诉",
+     "ex": ""
+    },
+    {
+     "en": "temperature",
+     "pos": "n",
+     "zh": "温度",
+     "ex": ""
+    },
+    {
+     "en": "tennis",
+     "pos": "n",
+     "zh": "网球",
+     "ex": ""
+    },
+    {
+     "en": "tent",
+     "pos": "n",
+     "zh": "帐篷",
+     "ex": ""
+    },
+    {
+     "en": "term",
+     "pos": "n",
+     "zh": "学期",
+     "ex": ""
+    },
+    {
+     "en": "terrible",
+     "pos": "adj",
+     "zh": "糟糕的",
+     "ex": ""
+    },
+    {
+     "en": "test",
+     "pos": "n",
+     "zh": "测试",
+     "ex": ""
+    },
+    {
+     "en": "text",
+     "pos": "n & v",
+     "zh": "文本",
+     "ex": ""
+    },
+    {
+     "en": "text book",
+     "pos": "n",
+     "zh": "教科书",
+     "ex": ""
+    },
+    {
+     "en": "text message",
+     "pos": "n",
+     "zh": "短信",
+     "ex": ""
+    },
+    {
+     "en": "than",
+     "pos": "prep & conj",
+     "zh": "比",
+     "ex": ""
+    },
+    {
+     "en": "thank",
+     "pos": "v",
+     "zh": "感谢",
+     "ex": ""
+    },
+    {
+     "en": "the",
+     "pos": "det",
+     "zh": "定冠词（这／那）",
+     "ex": ""
+    },
+    {
+     "en": "theatre",
+     "pos": "n",
+     "zh": "剧院",
+     "ex": ""
+    },
+    {
+     "en": "their",
+     "pos": "det",
+     "zh": "他们的",
+     "ex": ""
+    },
+    {
+     "en": "theirs",
+     "pos": "pron",
+     "zh": "他们的",
+     "ex": ""
+    },
+    {
+     "en": "them",
+     "pos": "pron",
+     "zh": "他们；它们",
+     "ex": ""
+    },
+    {
+     "en": "themselves",
+     "pos": "pron",
+     "zh": "他们自己",
+     "ex": ""
+    },
+    {
+     "en": "then",
+     "pos": "adv",
+     "zh": "然后",
+     "ex": ""
+    },
+    {
+     "en": "there",
+     "pos": "adv",
+     "zh": "那里",
+     "ex": ""
+    },
+    {
+     "en": "these",
+     "pos": "det & pron",
+     "zh": "这些",
+     "ex": ""
+    },
+    {
+     "en": "they",
+     "pos": "pron",
+     "zh": "他们；它们",
+     "ex": ""
+    },
+    {
+     "en": "thin",
+     "pos": "adj",
+     "zh": "薄的",
+     "ex": ""
+    },
+    {
+     "en": "thing",
+     "pos": "n",
+     "zh": "事物",
+     "ex": ""
+    },
+    {
+     "en": "think",
+     "pos": "v",
+     "zh": "思考",
+     "ex": ""
+    },
+    {
+     "en": "thirsty",
+     "pos": "adj",
+     "zh": "渴",
+     "ex": ""
+    },
+    {
+     "en": "this",
+     "pos": "det & pron",
+     "zh": "这",
+     "ex": ""
+    },
+    {
+     "en": "those",
+     "pos": "det & pron",
+     "zh": "那些",
+     "ex": ""
+    },
+    {
+     "en": "through",
+     "pos": "prep",
+     "zh": "穿过；通过",
+     "ex": ""
+    },
+    {
+     "en": "throw",
+     "pos": "v",
+     "zh": "扔",
+     "ex": ""
+    },
+    {
+     "en": "thunderstorm",
+     "pos": "n",
+     "zh": "雷雨",
+     "ex": ""
+    },
+    {
+     "en": "ticket",
+     "pos": "n",
+     "zh": "票",
+     "ex": ""
+    },
+    {
+     "en": "tidy",
+     "pos": "adj & v",
+     "zh": "整齐的",
+     "ex": ""
+    },
+    {
+     "en": "tidy up",
+     "pos": "v",
+     "zh": "整理",
+     "ex": ""
+    },
+    {
+     "en": "tiger",
+     "pos": "n",
+     "zh": "老虎",
+     "ex": ""
+    },
+    {
+     "en": "tights",
+     "pos": "n pl",
+     "zh": "紧身衣",
+     "ex": ""
+    },
+    {
+     "en": "till",
+     "pos": "prep",
+     "zh": "直到",
+     "ex": ""
+    },
+    {
+     "en": "time",
+     "pos": "n",
+     "zh": "时间",
+     "ex": ""
+    },
+    {
+     "en": "tired",
+     "pos": "adj",
+     "zh": "疲劳的",
+     "ex": ""
+    },
+    {
+     "en": "to",
+     "pos": "prep",
+     "zh": "到；去",
+     "ex": ""
+    },
+    {
+     "en": "today",
+     "pos": "n & adv",
+     "zh": "今天",
+     "ex": ""
+    },
+    {
+     "en": "together",
+     "pos": "adv",
+     "zh": "一起",
+     "ex": ""
+    },
+    {
+     "en": "toilet",
+     "pos": "n",
+     "zh": "洗手间",
+     "ex": ""
+    },
+    {
+     "en": "tomato",
+     "pos": "n",
+     "zh": "番茄",
+     "ex": ""
+    },
+    {
+     "en": "tomorrow",
+     "pos": "n & adv",
+     "zh": "明天",
+     "ex": ""
+    },
+    {
+     "en": "tonight",
+     "pos": "n & adv",
+     "zh": "今晚",
+     "ex": ""
+    },
+    {
+     "en": "too",
+     "pos": "adv",
+     "zh": "太；也",
+     "ex": ""
+    },
+    {
+     "en": "tooth",
+     "pos": "n",
+     "zh": "齿",
+     "ex": ""
+    },
+    {
+     "en": "toothbrush",
+     "pos": "n",
+     "zh": "牙刷",
+     "ex": ""
+    },
+    {
+     "en": "top",
+     "pos": "n",
+     "zh": "顶部",
+     "ex": ""
+    },
+    {
+     "en": "total",
+     "pos": "adj & n",
+     "zh": "全部的",
+     "ex": ""
+    },
+    {
+     "en": "tour",
+     "pos": "n & v",
+     "zh": "旅游",
+     "ex": ""
+    },
+    {
+     "en": "tour guide",
+     "pos": "n",
+     "zh": "导游",
+     "ex": ""
+    },
+    {
+     "en": "tourist",
+     "pos": "n",
+     "zh": "游客",
+     "ex": ""
+    },
+    {
+     "en": "tourist information centre",
+     "pos": "n",
+     "zh": "旅游信息中心",
+     "ex": ""
+    },
+    {
+     "en": "towel",
+     "pos": "n",
+     "zh": "毛巾",
+     "ex": ""
+    },
+    {
+     "en": "town",
+     "pos": "n",
+     "zh": "城镇",
+     "ex": ""
+    },
+    {
+     "en": "toy",
+     "pos": "n",
+     "zh": "玩具",
+     "ex": ""
+    },
+    {
+     "en": "traffic",
+     "pos": "n",
+     "zh": "交通",
+     "ex": ""
+    },
+    {
+     "en": "ts",
+     "pos": "n pl",
+     "zh": "T恤（复数）",
+     "ex": ""
+    },
+    {
+     "en": "train",
+     "pos": "n",
+     "zh": "火车",
+     "ex": ""
+    },
+    {
+     "en": "trainers",
+     "pos": "n pl",
+     "zh": "培训师",
+     "ex": ""
+    },
+    {
+     "en": "tram",
+     "pos": "n",
+     "zh": "电车",
+     "ex": ""
+    },
+    {
+     "en": "travel",
+     "pos": "v",
+     "zh": "旅行",
+     "ex": ""
+    },
+    {
+     "en": "travel agent",
+     "pos": "n",
+     "zh": "旅行社",
+     "ex": ""
+    },
+    {
+     "en": "tree",
+     "pos": "n",
+     "zh": "树",
+     "ex": ""
+    },
+    {
+     "en": "trip",
+     "pos": "n",
+     "zh": "旅行",
+     "ex": ""
+    },
+    {
+     "en": "trouble",
+     "pos": "n",
+     "zh": "麻烦",
+     "ex": ""
+    },
+    {
+     "en": "trousers",
+     "pos": "n pl",
+     "zh": "裤子",
+     "ex": ""
+    },
+    {
+     "en": "try",
+     "pos": "v",
+     "zh": "尝试",
+     "ex": ""
+    },
+    {
+     "en": "try on",
+     "pos": "phr v",
+     "zh": "试穿",
+     "ex": ""
+    },
+    {
+     "en": "T-shirt",
+     "pos": "n",
+     "zh": "T恤",
+     "ex": ""
+    },
+    {
+     "en": "turn",
+     "pos": "v",
+     "zh": "转动",
+     "ex": ""
+    },
+    {
+     "en": "turn off",
+     "pos": "phr v",
+     "zh": "关闭",
+     "ex": ""
+    },
+    {
+     "en": "turn on",
+     "pos": "phr v",
+     "zh": "打开",
+     "ex": ""
+    },
+    {
+     "en": "twice",
+     "pos": "adv",
+     "zh": "两次",
+     "ex": ""
+    },
+    {
+     "en": "type",
+     "pos": "n",
+     "zh": "类型",
+     "ex": ""
+    },
+    {
+     "en": "tyre",
+     "pos": "n",
+     "zh": "胎",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "u",
+   "title": "U",
+   "words": [
+    {
+     "en": "umbrella",
+     "pos": "n",
+     "zh": "伞",
+     "ex": ""
+    },
+    {
+     "en": "uncle",
+     "pos": "n",
+     "zh": "叔叔",
+     "ex": ""
+    },
+    {
+     "en": "under",
+     "pos": "prep",
+     "zh": "在……下方",
+     "ex": ""
+    },
+    {
+     "en": "underground",
+     "pos": "n & adj",
+     "zh": "地下",
+     "ex": ""
+    },
+    {
+     "en": "understand",
+     "pos": "v",
+     "zh": "理解",
+     "ex": ""
+    },
+    {
+     "en": "uniform",
+     "pos": "n",
+     "zh": "制服",
+     "ex": ""
+    },
+    {
+     "en": "university",
+     "pos": "n",
+     "zh": "大学",
+     "ex": ""
+    },
+    {
+     "en": "until",
+     "pos": "prep",
+     "zh": "直到",
+     "ex": ""
+    },
+    {
+     "en": "up",
+     "pos": "prep & adv",
+     "zh": "向上",
+     "ex": ""
+    },
+    {
+     "en": "upstairs",
+     "pos": "adv",
+     "zh": "楼上",
+     "ex": ""
+    },
+    {
+     "en": "us",
+     "pos": "pron",
+     "zh": "我们",
+     "ex": ""
+    },
+    {
+     "en": "use",
+     "pos": "v",
+     "zh": "使用",
+     "ex": ""
+    },
+    {
+     "en": "useful",
+     "pos": "adj",
+     "zh": "有用",
+     "ex": ""
+    },
+    {
+     "en": "usual",
+     "pos": "adj",
+     "zh": "通常",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "title": "V",
+   "words": [
+    {
+     "en": "v / versus",
+     "pos": "prep",
+     "zh": "对；与……对抗",
+     "ex": ""
+    },
+    {
+     "en": "variety",
+     "pos": "n",
+     "zh": "种类",
+     "ex": ""
+    },
+    {
+     "en": "vegetable",
+     "pos": "n",
+     "zh": "蔬菜",
+     "ex": ""
+    },
+    {
+     "en": "very",
+     "pos": "adv",
+     "zh": "非常",
+     "ex": ""
+    },
+    {
+     "en": "video",
+     "pos": "n",
+     "zh": "视频",
+     "ex": ""
+    },
+    {
+     "en": "video recorder",
+     "pos": "n",
+     "zh": "录像机",
+     "ex": ""
+    },
+    {
+     "en": "village",
+     "pos": "n",
+     "zh": "村庄",
+     "ex": ""
+    },
+    {
+     "en": "violin",
+     "pos": "n",
+     "zh": "小提琴",
+     "ex": ""
+    },
+    {
+     "en": "visit",
+     "pos": "v",
+     "zh": "访问",
+     "ex": ""
+    },
+    {
+     "en": "visitor",
+     "pos": "n",
+     "zh": "游客",
+     "ex": ""
+    },
+    {
+     "en": "volleyball",
+     "pos": "n",
+     "zh": "排球",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "w",
+   "title": "W",
+   "words": [
+    {
+     "en": "wait",
+     "pos": "v",
+     "zh": "等待",
+     "ex": ""
+    },
+    {
+     "en": "waiter",
+     "pos": "n",
+     "zh": "服务员",
+     "ex": ""
+    },
+    {
+     "en": "waitress",
+     "pos": "n",
+     "zh": "女服务员",
+     "ex": ""
+    },
+    {
+     "en": "wake up",
+     "pos": "phr v",
+     "zh": "醒来",
+     "ex": ""
+    },
+    {
+     "en": "walk",
+     "pos": "v",
+     "zh": "走",
+     "ex": ""
+    },
+    {
+     "en": "wall",
+     "pos": "n",
+     "zh": "墙",
+     "ex": ""
+    },
+    {
+     "en": "wallet",
+     "pos": "n",
+     "zh": "钱包",
+     "ex": ""
+    },
+    {
+     "en": "want",
+     "pos": "v",
+     "zh": "想",
+     "ex": ""
+    },
+    {
+     "en": "warm",
+     "pos": "adj",
+     "zh": "温暖的",
+     "ex": ""
+    },
+    {
+     "en": "wash",
+     "pos": "v",
+     "zh": "洗",
+     "ex": ""
+    },
+    {
+     "en": "wash up",
+     "pos": "phr v",
+     "zh": "洗干净",
+     "ex": ""
+    },
+    {
+     "en": "watch",
+     "pos": "n & v",
+     "zh": "手表",
+     "ex": ""
+    },
+    {
+     "en": "water",
+     "pos": "n",
+     "zh": "水",
+     "ex": ""
+    },
+    {
+     "en": "way",
+     "pos": "n",
+     "zh": "方式",
+     "ex": ""
+    },
+    {
+     "en": "we",
+     "pos": "pron",
+     "zh": "我们",
+     "ex": ""
+    },
+    {
+     "en": "wear",
+     "pos": "v",
+     "zh": "穿",
+     "ex": ""
+    },
+    {
+     "en": "weather",
+     "pos": "n",
+     "zh": "天气",
+     "ex": ""
+    },
+    {
+     "en": "website",
+     "pos": "n",
+     "zh": "网站",
+     "ex": ""
+    },
+    {
+     "en": "wedding",
+     "pos": "n",
+     "zh": "婚礼",
+     "ex": ""
+    },
+    {
+     "en": "week",
+     "pos": "n",
+     "zh": "星期",
+     "ex": ""
+    },
+    {
+     "en": "weekday",
+     "pos": "n",
+     "zh": "工作日",
+     "ex": ""
+    },
+    {
+     "en": "weekend",
+     "pos": "n",
+     "zh": "周末",
+     "ex": ""
+    },
+    {
+     "en": "weekly",
+     "pos": "adj & adv",
+     "zh": "每周",
+     "ex": ""
+    },
+    {
+     "en": "welcome",
+     "pos": "v",
+     "zh": "欢迎",
+     "ex": ""
+    },
+    {
+     "en": "well",
+     "pos": "adv & adj",
+     "zh": "好；嗯",
+     "ex": ""
+    },
+    {
+     "en": "west",
+     "pos": "n, adj & adv",
+     "zh": "西方",
+     "ex": ""
+    },
+    {
+     "en": "wet",
+     "pos": "adj",
+     "zh": "湿的",
+     "ex": ""
+    },
+    {
+     "en": "whale",
+     "pos": "n",
+     "zh": "鲸",
+     "ex": ""
+    },
+    {
+     "en": "what",
+     "pos": "det & pron",
+     "zh": "什么",
+     "ex": ""
+    },
+    {
+     "en": "wheel",
+     "pos": "n",
+     "zh": "车轮",
+     "ex": ""
+    },
+    {
+     "en": "when",
+     "pos": "adv",
+     "zh": "什么时候",
+     "ex": ""
+    },
+    {
+     "en": "where",
+     "pos": "adv",
+     "zh": "哪里",
+     "ex": ""
+    },
+    {
+     "en": "which",
+     "pos": "det & pron",
+     "zh": "哪个",
+     "ex": ""
+    },
+    {
+     "en": "while",
+     "pos": "conj",
+     "zh": "当……时",
+     "ex": ""
+    },
+    {
+     "en": "white",
+     "pos": "adj",
+     "zh": "白色的",
+     "ex": ""
+    },
+    {
+     "en": "who",
+     "pos": "pron",
+     "zh": "谁",
+     "ex": ""
+    },
+    {
+     "en": "whole",
+     "pos": "adj & n",
+     "zh": "所有的",
+     "ex": ""
+    },
+    {
+     "en": "whose",
+     "pos": "pron",
+     "zh": "谁的",
+     "ex": ""
+    },
+    {
+     "en": "why",
+     "pos": "adv",
+     "zh": "为什么",
+     "ex": ""
+    },
+    {
+     "en": "wife",
+     "pos": "n",
+     "zh": "妻子",
+     "ex": ""
+    },
+    {
+     "en": "wild",
+     "pos": "adj",
+     "zh": "荒野",
+     "ex": ""
+    },
+    {
+     "en": "will",
+     "pos": "v",
+     "zh": "将要",
+     "ex": ""
+    },
+    {
+     "en": "win",
+     "pos": "v",
+     "zh": "赢",
+     "ex": ""
+    },
+    {
+     "en": "wind",
+     "pos": "n",
+     "zh": "风",
+     "ex": ""
+    },
+    {
+     "en": "window",
+     "pos": "n",
+     "zh": "窗户",
+     "ex": ""
+    },
+    {
+     "en": "windsurfing",
+     "pos": "n",
+     "zh": "风帆冲浪",
+     "ex": ""
+    },
+    {
+     "en": "windy",
+     "pos": "adj",
+     "zh": "有风的",
+     "ex": ""
+    },
+    {
+     "en": "winter",
+     "pos": "n",
+     "zh": "冬天",
+     "ex": ""
+    },
+    {
+     "en": "wishes",
+     "pos": "n pl",
+     "zh": "愿望",
+     "ex": ""
+    },
+    {
+     "en": "with",
+     "pos": "prep",
+     "zh": "和；带有",
+     "ex": ""
+    },
+    {
+     "en": "without",
+     "pos": "prep",
+     "zh": "没有",
+     "ex": ""
+    },
+    {
+     "en": "woman",
+     "pos": "n",
+     "zh": "女士",
+     "ex": ""
+    },
+    {
+     "en": "wonderful",
+     "pos": "adj",
+     "zh": "精彩的",
+     "ex": ""
+    },
+    {
+     "en": "wood",
+     "pos": "n",
+     "zh": "木头",
+     "ex": ""
+    },
+    {
+     "en": "wool",
+     "pos": "n",
+     "zh": "羊毛",
+     "ex": ""
+    },
+    {
+     "en": "word",
+     "pos": "n",
+     "zh": "单词",
+     "ex": ""
+    },
+    {
+     "en": "work",
+     "pos": "n & v",
+     "zh": "工作",
+     "ex": ""
+    },
+    {
+     "en": "world",
+     "pos": "n",
+     "zh": "世界",
+     "ex": ""
+    },
+    {
+     "en": "worry",
+     "pos": "v",
+     "zh": "担心",
+     "ex": ""
+    },
+    {
+     "en": "would",
+     "pos": "v",
+     "zh": "会",
+     "ex": ""
+    },
+    {
+     "en": "write",
+     "pos": "v",
+     "zh": "写",
+     "ex": ""
+    },
+    {
+     "en": "write down",
+     "pos": "phr v",
+     "zh": "写下",
+     "ex": ""
+    },
+    {
+     "en": "wrong",
+     "pos": "adj",
+     "zh": "错误的",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "y",
+   "title": "Y",
+   "words": [
+    {
+     "en": "year",
+     "pos": "n",
+     "zh": "年",
+     "ex": ""
+    },
+    {
+     "en": "yellow",
+     "pos": "adj",
+     "zh": "黄色的",
+     "ex": ""
+    },
+    {
+     "en": "yes",
+     "pos": "exclam",
+     "zh": "是的",
+     "ex": ""
+    },
+    {
+     "en": "yesterday",
+     "pos": "n & adv",
+     "zh": "昨天",
+     "ex": ""
+    },
+    {
+     "en": "yet",
+     "pos": "adv",
+     "zh": "然而",
+     "ex": ""
+    },
+    {
+     "en": "you",
+     "pos": "pron",
+     "zh": "你；你们",
+     "ex": ""
+    },
+    {
+     "en": "young",
+     "pos": "adj",
+     "zh": "年轻的",
+     "ex": ""
+    },
+    {
+     "en": "your",
+     "pos": "det",
+     "zh": "你的；你们的",
+     "ex": ""
+    },
+    {
+     "en": "yours",
+     "pos": "pron",
+     "zh": "你的；你们的",
+     "ex": ""
+    },
+    {
+     "en": "yourself",
+     "pos": "pron",
+     "zh": "你自己",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "z",
+   "title": "Z",
+   "words": [
+    {
+     "en": "zero",
+     "pos": "n",
+     "zh": "零",
+     "ex": ""
+    },
+    {
+     "en": "zoo",
+     "pos": "n",
+     "zh": "动物园",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

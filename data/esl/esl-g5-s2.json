@@ -1,0 +1,205 @@
+{
+ "id": "esl-g5-s2",
+ "title": "Grade 5 · Semester 2",
+ "subtitle": "ESL 知识清单 · 4 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · Our school life",
+   "note": "讨论校园生活",
+   "patterns": [
+    "He was born in China.",
+    "Have you ever heard …?"
+   ],
+   "grammar": "用一般过去时描述过去的经历",
+   "words": [
+    {
+     "en": "an elementary school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a junior high school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a senior high school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an erhu",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bass",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a flute",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · Welcome to Beijing",
+   "note": "北京的历史和文化",
+   "patterns": [
+    "Is it the first time that you have visited …?",
+    "I didn't think that I could …",
+    "He is not only …, but also …"
+   ],
+   "grammar": "宾语从句",
+   "words": [
+    {
+     "en": "Jiayuguan",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Shanhaiguan",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a brick",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "tamped earth",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a shepherd boy",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the flock",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · Chinese culture is great!",
+   "note": "中国传统文化",
+   "patterns": [
+    "It is not good (adj.) enough to …"
+   ],
+   "grammar": "现在分词作后置定语；现在完成时的被动语态",
+   "words": [
+    {
+     "en": "Beijing Opera",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a lion dance",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "qipao",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "t'ai chi",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "acupuncture",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "guzheng",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a traditional Chinese painting",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pair of chopsticks",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · Welcome to Yangzhou",
+   "note": "介绍扬州的习俗",
+   "patterns": [
+    "It is in the west of Jiangsu Province.",
+    "It is to the west of Yangzhou."
+   ],
+   "grammar": "定语从句",
+   "words": [
+    {
+     "en": "a stewardess",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a passenger",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hotel",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a Chinese character",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a headmaster",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

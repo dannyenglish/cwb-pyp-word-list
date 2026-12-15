@@ -1,0 +1,284 @@
+{
+ "id": "esl-g4-s1",
+ "title": "Grade 4 · Semester 1",
+ "subtitle": "ESL 知识清单 · 6 units",
+ "groups": [
+  {
+   "id": "unit-1",
+   "title": "Unit 1 · Learn English by yourself!",
+   "note": "学习方法交流",
+   "patterns": [
+    "I learn … by myself.",
+    "You can … yourself.",
+    "Have you …?"
+   ],
+   "grammar": "现在完成时",
+   "words": [
+    {
+     "en": "a word card",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an English-Chinese dictionary",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a pocket handbook",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a cartoon picture",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a book cover",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an illustration book",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "list",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "come across",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "look up",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "surf the web",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-2",
+   "title": "Unit 2 · Have you ever been to Beijing?",
+   "note": "谈论旅行经历；阅读相关文章",
+   "patterns": [
+    "It is the first time I have come to …",
+    "Have you ever been to …?",
+    "He has gone to …"
+   ],
+   "grammar": "现在完成时",
+   "words": [
+    {
+     "en": "the Temple of Heaven",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Beihai Park",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Bird's Nest",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the Water Cube",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the CCTV Tower",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "the National Grand Theater",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-3",
+   "title": "Unit 3 · How long has he learned English?",
+   "note": "用现在完成时谈论学习 / 旅行经历",
+   "patterns": [
+    "He has … for …",
+    "I've … since …"
+   ],
+   "grammar": "现在完成时",
+   "words": [
+    {
+     "en": "an English training school",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "an English training center",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a restaurant",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hotel",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-4",
+   "title": "Unit 4 · I haven't finished my book.",
+   "note": "谈论未完成的工作",
+   "patterns": [
+    "I haven't … yet."
+   ],
+   "grammar": "现在完成时",
+   "words": [
+    {
+     "en": "a raincoat",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a handbag",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a gold medal",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a silver medal",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a bronze medal",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-5",
+   "title": "Unit 5 · Tim's birthday is coming",
+   "note": "谈论生日计划",
+   "patterns": [],
+   "grammar": "用将来时谈论生日安排",
+   "words": [
+    {
+     "en": "a smartphone",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a nightcap",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a fair",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Jinggang Mountain",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "unit-6",
+   "title": "Unit 6 · She has watched the movie",
+   "note": "电影与书籍",
+   "patterns": [],
+   "grammar": "一般将来时和现在完成时",
+   "words": [
+    {
+     "en": "the Monkey King",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a net",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "a hole",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "roll",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grab",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "nibble",
+     "pos": "",
+     "zh": "",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

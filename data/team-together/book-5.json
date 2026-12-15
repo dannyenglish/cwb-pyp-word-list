@@ -1,0 +1,1457 @@
+{
+  "id": "book-5",
+  "title": "Book 5 · Grade 5",
+  "subtitle": "Team Together · Level 5",
+  "groups": [
+    {
+      "id": "starter",
+      "title": "Starter · The WOW! Team (Starter)",
+      "note": "Vocabulary: Physical appearance / Personality adjectives",
+      "words": [
+        {
+          "en": "medium height",
+          "pos": "",
+          "zh": "中等高度",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "pretty",
+          "pos": "",
+          "zh": "漂亮的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "handsome",
+          "pos": "",
+          "zh": "英俊的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "fun",
+          "pos": "",
+          "zh": "乐趣",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "brave",
+          "pos": "",
+          "zh": "勇敢的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "noisy",
+          "pos": "",
+          "zh": "吵闹的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "friendly",
+          "pos": "",
+          "zh": "友好的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "bossy",
+          "pos": "",
+          "zh": "专横的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "kind",
+          "pos": "",
+          "zh": "善良的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "chatty",
+          "pos": "",
+          "zh": "健谈的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "energetic",
+          "pos": "",
+          "zh": "精力充沛",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "clever",
+          "pos": "",
+          "zh": "聪明的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "creative",
+          "pos": "",
+          "zh": "有创造力的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        },
+        {
+          "en": "tall",
+          "pos": "",
+          "zh": "高的",
+          "ex": "Pupil's Book p.7 - Lesson 2"
+        }
+      ]
+    },
+    {
+      "id": "unit-1",
+      "title": "Unit 1 · Free-time fun",
+      "note": "Vocabulary: Hobbies · Sports",
+      "words": [
+        {
+          "en": "do photography",
+          "pos": "",
+          "zh": "做摄影",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "do puzzles",
+          "pos": "",
+          "zh": "做拼图",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "do the gardening",
+          "pos": "",
+          "zh": "做园艺",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "sing in a choir",
+          "pos": "",
+          "zh": "在唱诗班唱歌",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "put on shows",
+          "pos": "",
+          "zh": "上演节目",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "go to concerts",
+          "pos": "",
+          "zh": "去听音乐会",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "play musical instruments",
+          "pos": "",
+          "zh": "演奏乐器",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "make models",
+          "pos": "",
+          "zh": "制作模型",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "make videos",
+          "pos": "",
+          "zh": "制作视频",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "collect cards",
+          "pos": "",
+          "zh": "收集卡片",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "watch cartoons",
+          "pos": "",
+          "zh": "看动画片",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "write a diary",
+          "pos": "",
+          "zh": "写日记",
+          "ex": "Pupil's Book p.13 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "go skiing",
+          "pos": "",
+          "zh": "去滑雪",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "go snowboarding",
+          "pos": "",
+          "zh": "去滑雪",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "go ice skating",
+          "pos": "",
+          "zh": "去滑冰",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "go cycling",
+          "pos": "",
+          "zh": "骑自行车",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "go scooting",
+          "pos": "",
+          "zh": "去滑板车",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "play volleyball",
+          "pos": "",
+          "zh": "打排球",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "play table tennis",
+          "pos": "",
+          "zh": "打乒乓球",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "play hockey",
+          "pos": "",
+          "zh": "打曲棍球",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "play badminton",
+          "pos": "",
+          "zh": "打羽毛球",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "do yoga",
+          "pos": "",
+          "zh": "做瑜伽",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "do gymnastics",
+          "pos": "",
+          "zh": "做体操",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "do athletics",
+          "pos": "",
+          "zh": "做田径运动",
+          "ex": "Pupil's Book p.9 - Lesson 1 (Vocabulary 1)"
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "title": "Unit 2 · Technology",
+      "note": "Vocabulary: Devices · Using technology",
+      "words": [
+        {
+          "en": "password",
+          "pos": "",
+          "zh": "密码",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "app",
+          "pos": "",
+          "zh": "应用程序",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "laptop",
+          "pos": "",
+          "zh": "笔记本电脑",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "earphones",
+          "pos": "",
+          "zh": "耳机",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "digital camera",
+          "pos": "",
+          "zh": "数码相机",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "speaker",
+          "pos": "",
+          "zh": "扬声器",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "smartphone",
+          "pos": "",
+          "zh": "智能手机",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "website",
+          "pos": "",
+          "zh": "网站",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "e-reader",
+          "pos": "",
+          "zh": "电子阅读器",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "screen",
+          "pos": "",
+          "zh": "屏幕",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "printer",
+          "pos": "",
+          "zh": "打印机",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "devices",
+          "pos": "",
+          "zh": "设备",
+          "ex": "Pupil's Book p.21 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "go online",
+          "pos": "",
+          "zh": "上网",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "turn on the computer",
+          "pos": "",
+          "zh": "打开电脑",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "type a password",
+          "pos": "",
+          "zh": "输入密码",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "upload a photo",
+          "pos": "",
+          "zh": "上传照片",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "download an app",
+          "pos": "",
+          "zh": "下载应用",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "search the internet",
+          "pos": "",
+          "zh": "上网搜索",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "watch a video",
+          "pos": "",
+          "zh": "观看视频",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "press a button",
+          "pos": "",
+          "zh": "按一个按钮",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "turn off the TV",
+          "pos": "",
+          "zh": "关电视",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "click on an icon",
+          "pos": "",
+          "zh": "点击图标",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "send a message",
+          "pos": "",
+          "zh": "发消息",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "take a selfie",
+          "pos": "",
+          "zh": "自拍",
+          "ex": "Pupil's Book p.25 - Lesson 5 (Vocabulary 2)"
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "title": "Unit 3 · Places",
+      "note": "Vocabulary: Parts of buildings · Places and buildings",
+      "words": [
+        {
+          "en": "ceiling",
+          "pos": "",
+          "zh": "天花板",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "floor",
+          "pos": "",
+          "zh": "地板",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "wall",
+          "pos": "",
+          "zh": "墙",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "roof",
+          "pos": "",
+          "zh": "屋顶",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "corner",
+          "pos": "",
+          "zh": "角落",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "corridor",
+          "pos": "",
+          "zh": "走廊",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "stairs",
+          "pos": "",
+          "zh": "楼梯",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "steps",
+          "pos": "",
+          "zh": "步骤",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "lift",
+          "pos": "",
+          "zh": "举起",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "escalator",
+          "pos": "",
+          "zh": "自动扶梯",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "entrance",
+          "pos": "",
+          "zh": "入口",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "exit",
+          "pos": "",
+          "zh": "出口",
+          "ex": "Pupil's Book p.37 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "castle",
+          "pos": "",
+          "zh": "城堡",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "harbour",
+          "pos": "",
+          "zh": "港口",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "stadium",
+          "pos": "",
+          "zh": "体育场",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "tower",
+          "pos": "",
+          "zh": "塔",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "skyscraper",
+          "pos": "",
+          "zh": "摩天大楼",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "factory",
+          "pos": "",
+          "zh": "工厂",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "hospital",
+          "pos": "",
+          "zh": "医院",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "palace",
+          "pos": "",
+          "zh": "宫殿",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "swimming pool",
+          "pos": "",
+          "zh": "游泳池",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "sports centre",
+          "pos": "",
+          "zh": "体育中心",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "office building",
+          "pos": "",
+          "zh": "办公楼",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "apartment building",
+          "pos": "",
+          "zh": "公寓楼",
+          "ex": "Pupil's Book p.33 - Lesson 1 (Vocabulary 1)"
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "title": "Unit 4 · Happy homes",
+      "note": "Vocabulary: Chores · Food and drink / cooking words",
+      "words": [
+        {
+          "en": "tidy up",
+          "pos": "",
+          "zh": "整理",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "clear the table",
+          "pos": "",
+          "zh": "清理桌子",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "vacuum the carpet",
+          "pos": "",
+          "zh": "用吸尘器吸地毯",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "dust the furniture",
+          "pos": "",
+          "zh": "擦家具",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "sweep the floor",
+          "pos": "",
+          "zh": "扫地",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "do the washing-up",
+          "pos": "",
+          "zh": "洗碗",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "empty the bin",
+          "pos": "",
+          "zh": "倒垃圾",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "put away the clothes",
+          "pos": "",
+          "zh": "把衣服收起来",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "load the dishwasher",
+          "pos": "",
+          "zh": "把洗碗机装满",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "cook the dinner",
+          "pos": "",
+          "zh": "做饭",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "water the plants",
+          "pos": "",
+          "zh": "给植物浇水",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "take the dog for a walk",
+          "pos": "",
+          "zh": "带狗去散步",
+          "ex": "Pupil's Book p.49 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "knife",
+          "pos": "",
+          "zh": "刀",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "fork",
+          "pos": "",
+          "zh": "叉子",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "spoon",
+          "pos": "",
+          "zh": "勺子",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "chopsticks",
+          "pos": "",
+          "zh": "筷子",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "salt",
+          "pos": "",
+          "zh": "盐",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "pepper",
+          "pos": "",
+          "zh": "胡椒",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "cut",
+          "pos": "",
+          "zh": "切",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "bake",
+          "pos": "",
+          "zh": "烘焙",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "add",
+          "pos": "",
+          "zh": "添加",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "mix",
+          "pos": "",
+          "zh": "混合",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "chop",
+          "pos": "",
+          "zh": "剁",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "boil",
+          "pos": "",
+          "zh": "熬",
+          "ex": "Pupil's Book p.53 - Lesson 5 (Vocabulary 2)"
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "title": "Unit 5 · Favourite fashions",
+      "note": "Vocabulary: Clothes and accessories · Describing clothes",
+      "words": [
+        {
+          "en": "sweatshirt",
+          "pos": "",
+          "zh": "运动衫",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "tights",
+          "pos": "",
+          "zh": "紧身衣",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "earrings",
+          "pos": "",
+          "zh": "耳环",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "woolly hat",
+          "pos": "",
+          "zh": "羊毛帽",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "gloves",
+          "pos": "",
+          "zh": "手套",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "belt",
+          "pos": "",
+          "zh": "腰带",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "bracelet",
+          "pos": "",
+          "zh": "手链",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "top",
+          "pos": "",
+          "zh": "顶部",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "leggings",
+          "pos": "",
+          "zh": "紧身裤",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "watch",
+          "pos": "",
+          "zh": "观看",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "crown",
+          "pos": "",
+          "zh": "王冠",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "tie",
+          "pos": "",
+          "zh": "领带",
+          "ex": "Pupil's Book p.65 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "plain",
+          "pos": "",
+          "zh": "清楚的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "patterned",
+          "pos": "",
+          "zh": "有图案的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "spotted",
+          "pos": "",
+          "zh": "斑",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "striped",
+          "pos": "",
+          "zh": "有条纹的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "comfortable",
+          "pos": "",
+          "zh": "舒适的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "uncomfortable",
+          "pos": "",
+          "zh": "不舒服的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "baggy",
+          "pos": "",
+          "zh": "宽松的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "tight",
+          "pos": "",
+          "zh": "紧的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "smart",
+          "pos": "",
+          "zh": "聪明的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "casual",
+          "pos": "",
+          "zh": "休闲的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "fashionable",
+          "pos": "",
+          "zh": "时髦",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "unfashionable",
+          "pos": "",
+          "zh": "不时髦的",
+          "ex": "Pupil's Book p.61 - Lesson 1 (Vocabulary 1)"
+        }
+      ]
+    },
+    {
+      "id": "unit-6",
+      "title": "Unit 6 · Adventures",
+      "note": "Vocabulary: Injuries and accidents · Outdoor equipment",
+      "words": [
+        {
+          "en": "break your arm",
+          "pos": "",
+          "zh": "胳膊骨折",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "cut your finger",
+          "pos": "",
+          "zh": "割断你的手指",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "burn your hand",
+          "pos": "",
+          "zh": "烫伤手",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "hurt your ankle",
+          "pos": "",
+          "zh": "扭伤脚踝",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "keep warm",
+          "pos": "",
+          "zh": "保暖",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "keep cool",
+          "pos": "",
+          "zh": "保持冷静",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "have a pain",
+          "pos": "",
+          "zh": "感到疼痛",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "take medicine",
+          "pos": "",
+          "zh": "吃药",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "fall over",
+          "pos": "",
+          "zh": "摔倒",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "have an accident",
+          "pos": "",
+          "zh": "发生意外",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "call an ambulance",
+          "pos": "",
+          "zh": "叫救护车",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "lie down",
+          "pos": "",
+          "zh": "躺",
+          "ex": "Pupil's Book p.77 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "bandage",
+          "pos": "",
+          "zh": "绷带",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "penknife",
+          "pos": "",
+          "zh": "小折刀",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "compass",
+          "pos": "",
+          "zh": "罗盘",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "first-aid kit",
+          "pos": "",
+          "zh": "急救箱",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "camping stove",
+          "pos": "",
+          "zh": "野营炉",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "shelter",
+          "pos": "",
+          "zh": "庇护所",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "rope",
+          "pos": "",
+          "zh": "绳索",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "matches",
+          "pos": "",
+          "zh": "比赛",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "sleeping mat",
+          "pos": "",
+          "zh": "笫",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "plaster",
+          "pos": "",
+          "zh": "创可贴",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "rucksack",
+          "pos": "",
+          "zh": "背包",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "blanket",
+          "pos": "",
+          "zh": "毯子",
+          "ex": "Pupil's Book p.73 - Lesson 1 (Vocabulary 1)"
+        }
+      ]
+    },
+    {
+      "id": "unit-7",
+      "title": "Unit 7 · Entertainment",
+      "note": "Vocabulary: Jobs in entertainment · Places of entertainment",
+      "words": [
+        {
+          "en": "presenter",
+          "pos": "",
+          "zh": "主持人",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "performers",
+          "pos": "",
+          "zh": "表演者",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "comedian",
+          "pos": "",
+          "zh": "喜剧演员",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "clown",
+          "pos": "",
+          "zh": "小丑",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "acrobat",
+          "pos": "",
+          "zh": "杂技演员",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "ballet dancer",
+          "pos": "",
+          "zh": "芭蕾舞演员",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "ice skater",
+          "pos": "",
+          "zh": "花样滑冰运动员",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "composer",
+          "pos": "",
+          "zh": "作曲家",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "writer",
+          "pos": "",
+          "zh": "作家",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "costume designer",
+          "pos": "",
+          "zh": "服装设计师",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "make-up artist",
+          "pos": "",
+          "zh": "化妆师",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "camera operator",
+          "pos": "",
+          "zh": "摄影师",
+          "ex": "Pupil's Book p.89 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "concert hall",
+          "pos": "",
+          "zh": "音乐厅",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "science museum",
+          "pos": "",
+          "zh": "科学博物馆",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "3D cinema",
+          "pos": "",
+          "zh": "3D电影院",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "art gallery",
+          "pos": "",
+          "zh": "美术馆",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "planetarium",
+          "pos": "",
+          "zh": "天文馆",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "circus",
+          "pos": "",
+          "zh": "马戏团",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "aquarium",
+          "pos": "",
+          "zh": "水族馆",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "bowling alley",
+          "pos": "",
+          "zh": "保龄球馆",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "ice rink",
+          "pos": "",
+          "zh": "溜冰场",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "theme park",
+          "pos": "",
+          "zh": "主题公园",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "adventure playground",
+          "pos": "",
+          "zh": "儿童游乐场",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "safari park",
+          "pos": "",
+          "zh": "野生动物园",
+          "ex": "Pupil's Book p.93 - Lesson 5 (Vocabulary 2)"
+        }
+      ]
+    },
+    {
+      "id": "unit-8",
+      "title": "Unit 8 · Awesome animals",
+      "note": "Vocabulary: Animal body parts · Verbs",
+      "words": [
+        {
+          "en": "beak",
+          "pos": "",
+          "zh": "喙",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "tongue",
+          "pos": "",
+          "zh": "舌头",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "pouch",
+          "pos": "",
+          "zh": "小袋",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "whiskers",
+          "pos": "",
+          "zh": "胡须",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "antennae",
+          "pos": "",
+          "zh": "触角",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "spines",
+          "pos": "",
+          "zh": "刺",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "scales",
+          "pos": "",
+          "zh": "鳞片",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "fin",
+          "pos": "",
+          "zh": "鳍",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "paws",
+          "pos": "",
+          "zh": "爪子",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "claws",
+          "pos": "",
+          "zh": "爪",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "flippers",
+          "pos": "",
+          "zh": "鳍状肢",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "webbed feet",
+          "pos": "",
+          "zh": "蹼足",
+          "ex": "Pupil's Book p.101 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "bite",
+          "pos": "",
+          "zh": "咬",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "sting",
+          "pos": "",
+          "zh": "蜇",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "roar",
+          "pos": "",
+          "zh": "吼叫",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "fight",
+          "pos": "",
+          "zh": "打斗",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "dive",
+          "pos": "",
+          "zh": "潜水",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "dig",
+          "pos": "",
+          "zh": "挖",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "hide",
+          "pos": "",
+          "zh": "躲藏",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "lay eggs",
+          "pos": "",
+          "zh": "下蛋",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "curl up",
+          "pos": "",
+          "zh": "蜷缩",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "fly away",
+          "pos": "",
+          "zh": "飞走",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "run away",
+          "pos": "",
+          "zh": "逃跑",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "die",
+          "pos": "",
+          "zh": "死",
+          "ex": "Pupil's Book p.105 - Lesson 5 (Vocabulary 2)"
+        }
+      ]
+    },
+    {
+      "id": "unit-9",
+      "title": "Unit 9 · Travel",
+      "note": "Vocabulary: Holiday equipment · Transport verbs",
+      "words": [
+        {
+          "en": "passport",
+          "pos": "",
+          "zh": "护照",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "guidebook",
+          "pos": "",
+          "zh": "旅游指南",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "charger",
+          "pos": "",
+          "zh": "充电器",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "suitcase",
+          "pos": "",
+          "zh": "手提箱",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "raincoat",
+          "pos": "",
+          "zh": "雨衣",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "medicines",
+          "pos": "",
+          "zh": "药",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "umbrella",
+          "pos": "",
+          "zh": "雨伞",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "flip-flops",
+          "pos": "",
+          "zh": "人字拖",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "pillow",
+          "pos": "",
+          "zh": "枕头",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "washbag",
+          "pos": "",
+          "zh": "洗漱包",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "toothbrush",
+          "pos": "",
+          "zh": "牙刷",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "soap",
+          "pos": "",
+          "zh": "肥皂",
+          "ex": "Pupil's Book p.113 - Lesson 1 (Vocabulary 1)"
+        },
+        {
+          "en": "pack your suitcase",
+          "pos": "",
+          "zh": "收拾好你的手提箱",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "go on a journey",
+          "pos": "",
+          "zh": "去旅行",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "travel by train",
+          "pos": "",
+          "zh": "乘火车旅行",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "catch a bus",
+          "pos": "",
+          "zh": "赶公交车",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "get on",
+          "pos": "",
+          "zh": "上车",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "get off",
+          "pos": "",
+          "zh": "下车",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "take off",
+          "pos": "",
+          "zh": "起飞",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "land",
+          "pos": "",
+          "zh": "土地",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "arrive",
+          "pos": "",
+          "zh": "到达",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "leave",
+          "pos": "",
+          "zh": "离开",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "explore",
+          "pos": "",
+          "zh": "探索",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        },
+        {
+          "en": "take your seat",
+          "pos": "",
+          "zh": "就座",
+          "ex": "Pupil's Book p.117 - Lesson 5 (Vocabulary 2)"
+        }
+      ]
+    }
+  ]
+}

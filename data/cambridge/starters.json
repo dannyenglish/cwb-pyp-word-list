@@ -1,0 +1,1525 @@
+{
+ "id": "starters",
+ "title": "Starters",
+ "subtitle": "Pre A1 · Cambridge English Qualifications",
+ "groups": [
+  {
+   "id": "animals",
+   "title": "Animals",
+   "words": [
+    {
+     "en": "cat",
+     "pos": "n.",
+     "zh": "猫",
+     "ex": ""
+    },
+    {
+     "en": "dog",
+     "pos": "n.",
+     "zh": "狗",
+     "ex": ""
+    },
+    {
+     "en": "bird",
+     "pos": "n.",
+     "zh": "鸟",
+     "ex": ""
+    },
+    {
+     "en": "fish",
+     "pos": "n.",
+     "zh": "鱼",
+     "ex": ""
+    },
+    {
+     "en": "horse",
+     "pos": "n.",
+     "zh": "马",
+     "ex": ""
+    },
+    {
+     "en": "cow",
+     "pos": "n.",
+     "zh": "奶牛",
+     "ex": ""
+    },
+    {
+     "en": "sheep",
+     "pos": "n.",
+     "zh": "绵羊",
+     "ex": ""
+    },
+    {
+     "en": "goat",
+     "pos": "n.",
+     "zh": "山羊",
+     "ex": ""
+    },
+    {
+     "en": "duck",
+     "pos": "n.",
+     "zh": "鸭子",
+     "ex": ""
+    },
+    {
+     "en": "chicken",
+     "pos": "n.",
+     "zh": "鸡",
+     "ex": ""
+    },
+    {
+     "en": "frog",
+     "pos": "n.",
+     "zh": "青蛙",
+     "ex": ""
+    },
+    {
+     "en": "mouse",
+     "pos": "n.",
+     "zh": "老鼠",
+     "ex": ""
+    },
+    {
+     "en": "elephant",
+     "pos": "n.",
+     "zh": "大象",
+     "ex": ""
+    },
+    {
+     "en": "giraffe",
+     "pos": "n.",
+     "zh": "长颈鹿",
+     "ex": ""
+    },
+    {
+     "en": "monkey",
+     "pos": "n.",
+     "zh": "猴子",
+     "ex": ""
+    },
+    {
+     "en": "tiger",
+     "pos": "n.",
+     "zh": "老虎",
+     "ex": ""
+    },
+    {
+     "en": "lion",
+     "pos": "n.",
+     "zh": "狮子",
+     "ex": ""
+    },
+    {
+     "en": "bear",
+     "pos": "n.",
+     "zh": "熊",
+     "ex": ""
+    },
+    {
+     "en": "rabbit",
+     "pos": "n.",
+     "zh": "兔子",
+     "ex": ""
+    },
+    {
+     "en": "spider",
+     "pos": "n.",
+     "zh": "蜘蛛",
+     "ex": ""
+    },
+    {
+     "en": "crocodile",
+     "pos": "n.",
+     "zh": "鳄鱼",
+     "ex": ""
+    },
+    {
+     "en": "snake",
+     "pos": "n.",
+     "zh": "蛇",
+     "ex": ""
+    },
+    {
+     "en": "hippo",
+     "pos": "n.",
+     "zh": "河马",
+     "ex": ""
+    },
+    {
+     "en": "lizard",
+     "pos": "n.",
+     "zh": "蜥蜴",
+     "ex": ""
+    },
+    {
+     "en": "panda",
+     "pos": "n.",
+     "zh": "熊猫",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Body & face",
+   "words": [
+    {
+     "en": "arm",
+     "pos": "n.",
+     "zh": "手臂",
+     "ex": ""
+    },
+    {
+     "en": "ear",
+     "pos": "n.",
+     "zh": "耳朵",
+     "ex": ""
+    },
+    {
+     "en": "eye",
+     "pos": "n.",
+     "zh": "眼睛",
+     "ex": ""
+    },
+    {
+     "en": "face",
+     "pos": "n.",
+     "zh": "脸",
+     "ex": ""
+    },
+    {
+     "en": "foot",
+     "pos": "n.",
+     "zh": "脚",
+     "ex": ""
+    },
+    {
+     "en": "hair",
+     "pos": "n.",
+     "zh": "头发",
+     "ex": ""
+    },
+    {
+     "en": "hand",
+     "pos": "n.",
+     "zh": "手",
+     "ex": ""
+    },
+    {
+     "en": "head",
+     "pos": "n.",
+     "zh": "头",
+     "ex": ""
+    },
+    {
+     "en": "leg",
+     "pos": "n.",
+     "zh": "腿",
+     "ex": ""
+    },
+    {
+     "en": "mouth",
+     "pos": "n.",
+     "zh": "嘴",
+     "ex": ""
+    },
+    {
+     "en": "nose",
+     "pos": "n.",
+     "zh": "鼻子",
+     "ex": ""
+    },
+    {
+     "en": "body",
+     "pos": "n.",
+     "zh": "身体",
+     "ex": ""
+    },
+    {
+     "en": "finger",
+     "pos": "n.",
+     "zh": "手指",
+     "ex": ""
+    },
+    {
+     "en": "tooth",
+     "pos": "n.",
+     "zh": "牙齿",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "title": "Clothes",
+   "words": [
+    {
+     "en": "dress",
+     "pos": "n.",
+     "zh": "连衣裙",
+     "ex": ""
+    },
+    {
+     "en": "hat",
+     "pos": "n.",
+     "zh": "帽子",
+     "ex": ""
+    },
+    {
+     "en": "jacket",
+     "pos": "n.",
+     "zh": "夹克",
+     "ex": ""
+    },
+    {
+     "en": "shirt",
+     "pos": "n.",
+     "zh": "衬衫",
+     "ex": ""
+    },
+    {
+     "en": "shoe",
+     "pos": "n.",
+     "zh": "鞋",
+     "ex": ""
+    },
+    {
+     "en": "skirt",
+     "pos": "n.",
+     "zh": "裙子",
+     "ex": ""
+    },
+    {
+     "en": "sock",
+     "pos": "n.",
+     "zh": "袜子",
+     "ex": ""
+    },
+    {
+     "en": "trousers",
+     "pos": "n.",
+     "zh": "长裤",
+     "ex": ""
+    },
+    {
+     "en": "T-shirt",
+     "pos": "n.",
+     "zh": "T 恤",
+     "ex": ""
+    },
+    {
+     "en": "shorts",
+     "pos": "n.",
+     "zh": "短裤",
+     "ex": ""
+    },
+    {
+     "en": "glasses",
+     "pos": "n.",
+     "zh": "眼镜",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "colours",
+   "title": "Colours",
+   "words": [
+    {
+     "en": "black",
+     "pos": "adj.",
+     "zh": "黑色的",
+     "ex": ""
+    },
+    {
+     "en": "blue",
+     "pos": "adj.",
+     "zh": "蓝色的",
+     "ex": ""
+    },
+    {
+     "en": "brown",
+     "pos": "adj.",
+     "zh": "棕色的",
+     "ex": ""
+    },
+    {
+     "en": "green",
+     "pos": "adj.",
+     "zh": "绿色的",
+     "ex": ""
+    },
+    {
+     "en": "grey",
+     "pos": "adj.",
+     "zh": "灰色的",
+     "ex": ""
+    },
+    {
+     "en": "orange",
+     "pos": "adj.",
+     "zh": "橙色的",
+     "ex": ""
+    },
+    {
+     "en": "pink",
+     "pos": "adj.",
+     "zh": "粉色的",
+     "ex": ""
+    },
+    {
+     "en": "purple",
+     "pos": "adj.",
+     "zh": "紫色的",
+     "ex": ""
+    },
+    {
+     "en": "red",
+     "pos": "adj.",
+     "zh": "红色的",
+     "ex": ""
+    },
+    {
+     "en": "white",
+     "pos": "adj.",
+     "zh": "白色的",
+     "ex": ""
+    },
+    {
+     "en": "yellow",
+     "pos": "adj.",
+     "zh": "黄色的",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "Family & friends",
+   "words": [
+    {
+     "en": "baby",
+     "pos": "n.",
+     "zh": "婴儿",
+     "ex": ""
+    },
+    {
+     "en": "brother",
+     "pos": "n.",
+     "zh": "兄弟",
+     "ex": ""
+    },
+    {
+     "en": "sister",
+     "pos": "n.",
+     "zh": "姐妹",
+     "ex": ""
+    },
+    {
+     "en": "dad",
+     "pos": "n.",
+     "zh": "爸爸",
+     "ex": ""
+    },
+    {
+     "en": "mum",
+     "pos": "n.",
+     "zh": "妈妈",
+     "ex": ""
+    },
+    {
+     "en": "grandfather",
+     "pos": "n.",
+     "zh": "祖父",
+     "ex": ""
+    },
+    {
+     "en": "grandmother",
+     "pos": "n.",
+     "zh": "祖母",
+     "ex": ""
+    },
+    {
+     "en": "family",
+     "pos": "n.",
+     "zh": "家庭",
+     "ex": ""
+    },
+    {
+     "en": "friend",
+     "pos": "n.",
+     "zh": "朋友",
+     "ex": ""
+    },
+    {
+     "en": "cousin",
+     "pos": "n.",
+     "zh": "堂/表兄弟姐妹",
+     "ex": ""
+    },
+    {
+     "en": "aunt",
+     "pos": "n.",
+     "zh": "姑/姨",
+     "ex": ""
+    },
+    {
+     "en": "uncle",
+     "pos": "n.",
+     "zh": "叔/舅",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food & drink",
+   "words": [
+    {
+     "en": "apple",
+     "pos": "n.",
+     "zh": "苹果",
+     "ex": ""
+    },
+    {
+     "en": "banana",
+     "pos": "n.",
+     "zh": "香蕉",
+     "ex": ""
+    },
+    {
+     "en": "bread",
+     "pos": "n.",
+     "zh": "面包",
+     "ex": ""
+    },
+    {
+     "en": "cake",
+     "pos": "n.",
+     "zh": "蛋糕",
+     "ex": ""
+    },
+    {
+     "en": "carrot",
+     "pos": "n.",
+     "zh": "胡萝卜",
+     "ex": ""
+    },
+    {
+     "en": "cheese",
+     "pos": "n.",
+     "zh": "奶酪",
+     "ex": ""
+    },
+    {
+     "en": "chips",
+     "pos": "n.",
+     "zh": "薯条",
+     "ex": ""
+    },
+    {
+     "en": "egg",
+     "pos": "n.",
+     "zh": "鸡蛋",
+     "ex": ""
+    },
+    {
+     "en": "ice cream",
+     "pos": "n.",
+     "zh": "冰淇淋",
+     "ex": ""
+    },
+    {
+     "en": "juice",
+     "pos": "n.",
+     "zh": "果汁",
+     "ex": ""
+    },
+    {
+     "en": "milk",
+     "pos": "n.",
+     "zh": "牛奶",
+     "ex": ""
+    },
+    {
+     "en": "orange",
+     "pos": "n.",
+     "zh": "橙子",
+     "ex": ""
+    },
+    {
+     "en": "potato",
+     "pos": "n.",
+     "zh": "土豆",
+     "ex": ""
+    },
+    {
+     "en": "rice",
+     "pos": "n.",
+     "zh": "米饭",
+     "ex": ""
+    },
+    {
+     "en": "tomato",
+     "pos": "n.",
+     "zh": "西红柿",
+     "ex": ""
+    },
+    {
+     "en": "water",
+     "pos": "n.",
+     "zh": "水",
+     "ex": ""
+    },
+    {
+     "en": "burger",
+     "pos": "n.",
+     "zh": "汉堡",
+     "ex": ""
+    },
+    {
+     "en": "sandwich",
+     "pos": "n.",
+     "zh": "三明治",
+     "ex": ""
+    },
+    {
+     "en": "sausage",
+     "pos": "n.",
+     "zh": "香肠",
+     "ex": ""
+    },
+    {
+     "en": "lemon",
+     "pos": "n.",
+     "zh": "柠檬",
+     "ex": ""
+    },
+    {
+     "en": "mango",
+     "pos": "n.",
+     "zh": "芒果",
+     "ex": ""
+    },
+    {
+     "en": "onion",
+     "pos": "n.",
+     "zh": "洋葱",
+     "ex": ""
+    },
+    {
+     "en": "pasta",
+     "pos": "n.",
+     "zh": "意大利面",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "title": "The home",
+   "words": [
+    {
+     "en": "bath",
+     "pos": "n.",
+     "zh": "浴缸",
+     "ex": ""
+    },
+    {
+     "en": "bed",
+     "pos": "n.",
+     "zh": "床",
+     "ex": ""
+    },
+    {
+     "en": "bedroom",
+     "pos": "n.",
+     "zh": "卧室",
+     "ex": ""
+    },
+    {
+     "en": "chair",
+     "pos": "n.",
+     "zh": "椅子",
+     "ex": ""
+    },
+    {
+     "en": "door",
+     "pos": "n.",
+     "zh": "门",
+     "ex": ""
+    },
+    {
+     "en": "house",
+     "pos": "n.",
+     "zh": "房子",
+     "ex": ""
+    },
+    {
+     "en": "kitchen",
+     "pos": "n.",
+     "zh": "厨房",
+     "ex": ""
+    },
+    {
+     "en": "lamp",
+     "pos": "n.",
+     "zh": "台灯",
+     "ex": ""
+    },
+    {
+     "en": "living room",
+     "pos": "n.",
+     "zh": "客厅",
+     "ex": ""
+    },
+    {
+     "en": "mirror",
+     "pos": "n.",
+     "zh": "镜子",
+     "ex": ""
+    },
+    {
+     "en": "sofa",
+     "pos": "n.",
+     "zh": "沙发",
+     "ex": ""
+    },
+    {
+     "en": "table",
+     "pos": "n.",
+     "zh": "桌子",
+     "ex": ""
+    },
+    {
+     "en": "window",
+     "pos": "n.",
+     "zh": "窗户",
+     "ex": ""
+    },
+    {
+     "en": "cupboard",
+     "pos": "n.",
+     "zh": "橱柜",
+     "ex": ""
+    },
+    {
+     "en": "box",
+     "pos": "n.",
+     "zh": "盒子",
+     "ex": ""
+    },
+    {
+     "en": "mat",
+     "pos": "n.",
+     "zh": "垫子",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "title": "Places & directions",
+   "words": [
+    {
+     "en": "park",
+     "pos": "n.",
+     "zh": "公园",
+     "ex": ""
+    },
+    {
+     "en": "shop",
+     "pos": "n.",
+     "zh": "商店",
+     "ex": ""
+    },
+    {
+     "en": "street",
+     "pos": "n.",
+     "zh": "街道",
+     "ex": ""
+    },
+    {
+     "en": "beach",
+     "pos": "n.",
+     "zh": "海滩",
+     "ex": ""
+    },
+    {
+     "en": "zoo",
+     "pos": "n.",
+     "zh": "动物园",
+     "ex": ""
+    },
+    {
+     "en": "school",
+     "pos": "n.",
+     "zh": "学校",
+     "ex": ""
+    },
+    {
+     "en": "garden",
+     "pos": "n.",
+     "zh": "花园",
+     "ex": ""
+    },
+    {
+     "en": "hospital",
+     "pos": "n.",
+     "zh": "医院",
+     "ex": ""
+    },
+    {
+     "en": "café",
+     "pos": "n.",
+     "zh": "咖啡馆",
+     "ex": ""
+    },
+    {
+     "en": "library",
+     "pos": "n.",
+     "zh": "图书馆",
+     "ex": ""
+    },
+    {
+     "en": "supermarket",
+     "pos": "n.",
+     "zh": "超市",
+     "ex": ""
+    },
+    {
+     "en": "cinema",
+     "pos": "n.",
+     "zh": "电影院",
+     "ex": ""
+    },
+    {
+     "en": "museum",
+     "pos": "n.",
+     "zh": "博物馆",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "title": "School",
+   "words": [
+    {
+     "en": "book",
+     "pos": "n.",
+     "zh": "书",
+     "ex": ""
+    },
+    {
+     "en": "classroom",
+     "pos": "n.",
+     "zh": "教室",
+     "ex": ""
+    },
+    {
+     "en": "crayon",
+     "pos": "n.",
+     "zh": "蜡笔",
+     "ex": ""
+    },
+    {
+     "en": "desk",
+     "pos": "n.",
+     "zh": "课桌",
+     "ex": ""
+    },
+    {
+     "en": "eraser",
+     "pos": "n.",
+     "zh": "橡皮",
+     "ex": ""
+    },
+    {
+     "en": "pen",
+     "pos": "n.",
+     "zh": "钢笔",
+     "ex": ""
+    },
+    {
+     "en": "pencil",
+     "pos": "n.",
+     "zh": "铅笔",
+     "ex": ""
+    },
+    {
+     "en": "pupil",
+     "pos": "n.",
+     "zh": "小学生",
+     "ex": ""
+    },
+    {
+     "en": "teacher",
+     "pos": "n.",
+     "zh": "老师",
+     "ex": ""
+    },
+    {
+     "en": "bag",
+     "pos": "n.",
+     "zh": "书包",
+     "ex": ""
+    },
+    {
+     "en": "ruler",
+     "pos": "n.",
+     "zh": "尺子",
+     "ex": ""
+    },
+    {
+     "en": "pencil case",
+     "pos": "n.",
+     "zh": "铅笔盒",
+     "ex": ""
+    },
+    {
+     "en": "board",
+     "pos": "n.",
+     "zh": "黑板",
+     "ex": ""
+    },
+    {
+     "en": "computer",
+     "pos": "n.",
+     "zh": "电脑",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "leisure",
+   "title": "Sports & leisure",
+   "words": [
+    {
+     "en": "ball",
+     "pos": "n.",
+     "zh": "球",
+     "ex": ""
+    },
+    {
+     "en": "bike",
+     "pos": "n.",
+     "zh": "自行车",
+     "ex": ""
+    },
+    {
+     "en": "football",
+     "pos": "n.",
+     "zh": "足球",
+     "ex": ""
+    },
+    {
+     "en": "game",
+     "pos": "n.",
+     "zh": "游戏",
+     "ex": ""
+    },
+    {
+     "en": "kite",
+     "pos": "n.",
+     "zh": "风筝",
+     "ex": ""
+    },
+    {
+     "en": "doll",
+     "pos": "n.",
+     "zh": "娃娃",
+     "ex": ""
+    },
+    {
+     "en": "painting",
+     "pos": "n.",
+     "zh": "画",
+     "ex": ""
+    },
+    {
+     "en": "photo",
+     "pos": "n.",
+     "zh": "照片",
+     "ex": ""
+    },
+    {
+     "en": "radio",
+     "pos": "n.",
+     "zh": "收音机",
+     "ex": ""
+    },
+    {
+     "en": "television",
+     "pos": "n.",
+     "zh": "电视",
+     "ex": ""
+    },
+    {
+     "en": "camera",
+     "pos": "n.",
+     "zh": "相机",
+     "ex": ""
+    },
+    {
+     "en": "guitar",
+     "pos": "n.",
+     "zh": "吉他",
+     "ex": ""
+    },
+    {
+     "en": "piano",
+     "pos": "n.",
+     "zh": "钢琴",
+     "ex": ""
+    },
+    {
+     "en": "toy",
+     "pos": "n.",
+     "zh": "玩具",
+     "ex": ""
+    },
+    {
+     "en": "teddy bear",
+     "pos": "n.",
+     "zh": "泰迪熊",
+     "ex": ""
+    },
+    {
+     "en": "train",
+     "pos": "n.",
+     "zh": "火车",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Time",
+   "words": [
+    {
+     "en": "afternoon",
+     "pos": "n.",
+     "zh": "下午",
+     "ex": ""
+    },
+    {
+     "en": "morning",
+     "pos": "n.",
+     "zh": "上午",
+     "ex": ""
+    },
+    {
+     "en": "day",
+     "pos": "n.",
+     "zh": "天",
+     "ex": ""
+    },
+    {
+     "en": "week",
+     "pos": "n.",
+     "zh": "星期",
+     "ex": ""
+    },
+    {
+     "en": "year",
+     "pos": "n.",
+     "zh": "年",
+     "ex": ""
+    },
+    {
+     "en": "birthday",
+     "pos": "n.",
+     "zh": "生日",
+     "ex": ""
+    },
+    {
+     "en": "holiday",
+     "pos": "n.",
+     "zh": "假期",
+     "ex": ""
+    },
+    {
+     "en": "today",
+     "pos": "adv.",
+     "zh": "今天",
+     "ex": ""
+    },
+    {
+     "en": "night",
+     "pos": "n.",
+     "zh": "夜晚",
+     "ex": ""
+    },
+    {
+     "en": "clock",
+     "pos": "n.",
+     "zh": "钟",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Transport",
+   "words": [
+    {
+     "en": "bus",
+     "pos": "n.",
+     "zh": "公共汽车",
+     "ex": ""
+    },
+    {
+     "en": "car",
+     "pos": "n.",
+     "zh": "小汽车",
+     "ex": ""
+    },
+    {
+     "en": "boat",
+     "pos": "n.",
+     "zh": "小船",
+     "ex": ""
+    },
+    {
+     "en": "plane",
+     "pos": "n.",
+     "zh": "飞机",
+     "ex": ""
+    },
+    {
+     "en": "lorry",
+     "pos": "n.",
+     "zh": "卡车",
+     "ex": ""
+    },
+    {
+     "en": "helicopter",
+     "pos": "n.",
+     "zh": "直升机",
+     "ex": ""
+    },
+    {
+     "en": "motorbike",
+     "pos": "n.",
+     "zh": "摩托车",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work",
+   "words": [
+    {
+     "en": "doctor",
+     "pos": "n.",
+     "zh": "医生",
+     "ex": ""
+    },
+    {
+     "en": "dentist",
+     "pos": "n.",
+     "zh": "牙医",
+     "ex": ""
+    },
+    {
+     "en": "farmer",
+     "pos": "n.",
+     "zh": "农夫",
+     "ex": ""
+    },
+    {
+     "en": "nurse",
+     "pos": "n.",
+     "zh": "护士",
+     "ex": ""
+    },
+    {
+     "en": "police officer",
+     "pos": "n.",
+     "zh": "警察",
+     "ex": ""
+    },
+    {
+     "en": "cook",
+     "pos": "n.",
+     "zh": "厨师",
+     "ex": ""
+    },
+    {
+     "en": "driver",
+     "pos": "n.",
+     "zh": "司机",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "The world around us",
+   "words": [
+    {
+     "en": "tree",
+     "pos": "n.",
+     "zh": "树",
+     "ex": ""
+    },
+    {
+     "en": "flower",
+     "pos": "n.",
+     "zh": "花",
+     "ex": ""
+    },
+    {
+     "en": "sun",
+     "pos": "n.",
+     "zh": "太阳",
+     "ex": ""
+    },
+    {
+     "en": "moon",
+     "pos": "n.",
+     "zh": "月亮",
+     "ex": ""
+    },
+    {
+     "en": "star",
+     "pos": "n.",
+     "zh": "星星",
+     "ex": ""
+    },
+    {
+     "en": "sea",
+     "pos": "n.",
+     "zh": "海",
+     "ex": ""
+    },
+    {
+     "en": "river",
+     "pos": "n.",
+     "zh": "河",
+     "ex": ""
+    },
+    {
+     "en": "rain",
+     "pos": "n.",
+     "zh": "雨",
+     "ex": ""
+    },
+    {
+     "en": "snow",
+     "pos": "n.",
+     "zh": "雪",
+     "ex": ""
+    },
+    {
+     "en": "grass",
+     "pos": "n.",
+     "zh": "草",
+     "ex": ""
+    },
+    {
+     "en": "sand",
+     "pos": "n.",
+     "zh": "沙子",
+     "ex": ""
+    },
+    {
+     "en": "cloud",
+     "pos": "n.",
+     "zh": "云",
+     "ex": ""
+    },
+    {
+     "en": "sky",
+     "pos": "n.",
+     "zh": "天空",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Verbs",
+   "words": [
+    {
+     "en": "come",
+     "pos": "v.",
+     "zh": "来",
+     "ex": ""
+    },
+    {
+     "en": "eat",
+     "pos": "v.",
+     "zh": "吃",
+     "ex": ""
+    },
+    {
+     "en": "go",
+     "pos": "v.",
+     "zh": "去",
+     "ex": ""
+    },
+    {
+     "en": "have",
+     "pos": "v.",
+     "zh": "有",
+     "ex": ""
+    },
+    {
+     "en": "like",
+     "pos": "v.",
+     "zh": "喜欢",
+     "ex": ""
+    },
+    {
+     "en": "live",
+     "pos": "v.",
+     "zh": "住",
+     "ex": ""
+    },
+    {
+     "en": "look",
+     "pos": "v.",
+     "zh": "看",
+     "ex": ""
+    },
+    {
+     "en": "play",
+     "pos": "v.",
+     "zh": "玩",
+     "ex": ""
+    },
+    {
+     "en": "read",
+     "pos": "v.",
+     "zh": "读",
+     "ex": ""
+    },
+    {
+     "en": "run",
+     "pos": "v.",
+     "zh": "跑",
+     "ex": ""
+    },
+    {
+     "en": "sit",
+     "pos": "v.",
+     "zh": "坐",
+     "ex": ""
+    },
+    {
+     "en": "sleep",
+     "pos": "v.",
+     "zh": "睡觉",
+     "ex": ""
+    },
+    {
+     "en": "swim",
+     "pos": "v.",
+     "zh": "游泳",
+     "ex": ""
+    },
+    {
+     "en": "walk",
+     "pos": "v.",
+     "zh": "走",
+     "ex": ""
+    },
+    {
+     "en": "write",
+     "pos": "v.",
+     "zh": "写",
+     "ex": ""
+    },
+    {
+     "en": "drink",
+     "pos": "v.",
+     "zh": "喝",
+     "ex": ""
+    },
+    {
+     "en": "jump",
+     "pos": "v.",
+     "zh": "跳",
+     "ex": ""
+    },
+    {
+     "en": "sing",
+     "pos": "v.",
+     "zh": "唱歌",
+     "ex": ""
+    },
+    {
+     "en": "draw",
+     "pos": "v.",
+     "zh": "画画",
+     "ex": ""
+    },
+    {
+     "en": "count",
+     "pos": "v.",
+     "zh": "数",
+     "ex": ""
+    },
+    {
+     "en": "open",
+     "pos": "v.",
+     "zh": "打开",
+     "ex": ""
+    },
+    {
+     "en": "close",
+     "pos": "v.",
+     "zh": "关上",
+     "ex": ""
+    },
+    {
+     "en": "put",
+     "pos": "v.",
+     "zh": "放",
+     "ex": ""
+    },
+    {
+     "en": "ride",
+     "pos": "v.",
+     "zh": "骑",
+     "ex": ""
+    },
+    {
+     "en": "talk",
+     "pos": "v.",
+     "zh": "说话",
+     "ex": ""
+    },
+    {
+     "en": "watch",
+     "pos": "v.",
+     "zh": "观看",
+     "ex": ""
+    },
+    {
+     "en": "wear",
+     "pos": "v.",
+     "zh": "穿",
+     "ex": ""
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "title": "Adjectives",
+   "words": [
+    {
+     "en": "big",
+     "pos": "adj.",
+     "zh": "大的",
+     "ex": ""
+    },
+    {
+     "en": "small",
+     "pos": "adj.",
+     "zh": "小的",
+     "ex": ""
+    },
+    {
+     "en": "long",
+     "pos": "adj.",
+     "zh": "长的",
+     "ex": ""
+    },
+    {
+     "en": "short",
+     "pos": "adj.",
+     "zh": "短的",
+     "ex": ""
+    },
+    {
+     "en": "happy",
+     "pos": "adj.",
+     "zh": "高兴的",
+     "ex": ""
+    },
+    {
+     "en": "sad",
+     "pos": "adj.",
+     "zh": "伤心的",
+     "ex": ""
+    },
+    {
+     "en": "hot",
+     "pos": "adj.",
+     "zh": "热的",
+     "ex": ""
+    },
+    {
+     "en": "cold",
+     "pos": "adj.",
+     "zh": "冷的",
+     "ex": ""
+    },
+    {
+     "en": "new",
+     "pos": "adj.",
+     "zh": "新的",
+     "ex": ""
+    },
+    {
+     "en": "old",
+     "pos": "adj.",
+     "zh": "旧的",
+     "ex": ""
+    },
+    {
+     "en": "good",
+     "pos": "adj.",
+     "zh": "好的",
+     "ex": ""
+    },
+    {
+     "en": "bad",
+     "pos": "adj.",
+     "zh": "坏的",
+     "ex": ""
+    },
+    {
+     "en": "fast",
+     "pos": "adj.",
+     "zh": "快的",
+     "ex": ""
+    },
+    {
+     "en": "slow",
+     "pos": "adj.",
+     "zh": "慢的",
+     "ex": ""
+    },
+    {
+     "en": "clean",
+     "pos": "adj.",
+     "zh": "干净的",
+     "ex": ""
+    },
+    {
+     "en": "dirty",
+     "pos": "adj.",
+     "zh": "脏的",
+     "ex": ""
+    },
+    {
+     "en": "beautiful",
+     "pos": "adj.",
+     "zh": "美丽的",
+     "ex": ""
+    },
+    {
+     "en": "young",
+     "pos": "adj.",
+     "zh": "年轻的",
+     "ex": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Studio · Wordlist</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .studio { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 22px; align-items: start; }
+  .panel { background: var(--bg-elev); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+  .panel h2 { margin: 0 0 4px; font-size: 15px; font-weight: 650; }
+  .panel p.hint { margin: 0 0 14px; font-size: 12.5px; color: var(--text-faint); line-height: 1.55; }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-size: 12px; font-weight: 650; letter-spacing: .04em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+  select, input[type=text], textarea {
+    width: 100%; font: inherit; font-size: 14px; color: var(--text);
+    background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    padding: 9px 11px; outline: none;
+  }
+  select:focus, input[type=text]:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  textarea { min-height: 250px; resize: vertical; font-family: var(--mono); font-size: 13px; line-height: 1.7; }
+  .row { display: flex; gap: 10px; }
+  .row > * { flex: 1; min-width: 0; }
+  .radio-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .radio-row label {
+    display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px;
+    border: 1px solid var(--line); border-radius: 999px; font-size: 13px; cursor: pointer;
+    background: var(--bg); text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--text-soft);
+  }
+  .radio-row input { accent-color: var(--accent); }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+  .glist { max-height: 60vh; overflow: auto; }
+  .grow { display: flex; justify-content: space-between; gap: 10px; padding: 7px 2px; border-bottom: 1px solid var(--line); font-size: 13.5px; }
+  .grow:last-child { border-bottom: 0; }
+  .grow small { color: var(--text-faint); font-variant-numeric: tabular-nums; }
+  .status { font-size: 12.5px; margin-top: 10px; color: var(--text-soft); min-height: 18px; }
+  .status.ok { color: #12805c; }
+  .status.err { color: #c0392b; }
+  @media (max-width: 900px) { .studio { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="长沙玮思双语学校 · WES Bilingual Academy">
+    <img class="brand-logo" src="assets/img/logo.png" width="551" height="128"
+         alt="长沙玮思双语学校 · WES Bilingual Academy">
+  </a>
+  <div style="flex:1"></div>
+  <div class="top-actions"><a class="btn ghost" href="index.html">← 回到词表</a></div>
+</header>
+
+<div class="content" style="max-width:1120px;margin:0 auto;padding-top:26px">
+  <div class="page-head">
+    <div class="page-eyebrow">Word Studio</div>
+    <h1 class="page-title">录词 / 导入</h1>
+    <p class="page-sub">把词表粘贴进来，选择要写入的分组，然后导出 JSON 提交到仓库即可永久生效。</p>
+  </div>
+
+  <div class="studio">
+    <div class="panel">
+      <h2>1 · 选择词表</h2>
+      <p class="hint">选好词表后再粘贴内容。修改会先保存在本浏览器（方便预览），导出 JSON 才算真正写进网站。</p>
+      <div class="field">
+        <select id="coll-select"></select>
+      </div>
+
+      <h2 style="margin-top:18px">2 · 粘贴单词</h2>
+      <p class="hint">
+        每行一个词。字段用 <b>竖线 |</b> 或 <b>Tab</b> 分隔：<br>
+        <code>word | pos | 中文 | example</code> — 只有单词也行，例：<code>apple | n. | 苹果 | I eat an apple.</code>
+      </p>
+      <div class="field">
+        <textarea id="paste" placeholder="apple | n. | 苹果 | I eat an apple every day.
+run | v. | 跑
+butterfly | n. | 蝴蝶"></textarea>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>写入哪个分组</label>
+          <select id="group-select"></select>
+        </div>
+        <div class="field">
+          <label>新分组名称（可选）</label>
+          <input type="text" id="new-group" placeholder="例：Unit 3 · Food">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>写入方式</label>
+        <div class="radio-row">
+          <label><input type="radio" name="mode" value="append" checked> 追加到分组末尾</label>
+          <label><input type="radio" name="mode" value="replace"> 替换该分组全部单词</label>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="btn-apply">应用到预览</button>
+        <button class="btn" id="btn-download">⬇ 导出 JSON</button>
+        <button class="btn" id="btn-reset">重置本词表</button>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+
+    <div class="panel">
+      <h2>当前词表</h2>
+      <p class="hint" id="coll-meta">—</p>
+      <div class="glist" id="glist"></div>
+      <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+      <h2 style="font-size:13px">发布步骤</h2>
+      <p class="hint" style="margin-bottom:0">
+        1. 点「导出 JSON」下载文件<br>
+        2. 用它覆盖仓库里对应的 <code>data/…json</code><br>
+        3. <code>git commit &amp;&amp; git push</code><br>
+        4. 等 1 分钟，Pages 自动更新
+      </p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+<script src="assets/js/studio.js"></script>
+</body>
+</html>
