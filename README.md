@@ -4,7 +4,7 @@ A static, zero-build wordlist site for three course series:
 
 | Series | Structure |
 | --- | --- |
-| **Cambridge** | Starters · Movers · Flyers · KET · PET · FCE (grouped by topic) |
+| **Cambridge** | Starters · Movers · Flyers · KET · PET · FCE, plus original topic-based FCE vocabulary |
 | **Team Together** | Books 1–5, each split into units |
 | **Crest Science** | Grade 1 Star Awards · Grade 2 Star Awards Plus · Grade 3 Super Star Award · Grade 4 Super Star Awards Plus · Grade 5 Discovery Award |
 | **ESL** | Grade 1–5 × Semester 1–2, each split into units (keeps 核心话题 / 句型 / 语法 per unit) |
@@ -76,7 +76,7 @@ While you work, edits are cached in your browser so you can preview them on `ind
 data/
 ├── manifest.json              ← sections + list of collections (this drives the sidebar)
 ├── cambridge/
-│   ├── starters.json  movers.json  flyers.json  ket.json  pet.json  fce.json
+│   ├── starters.json  movers.json  flyers.json  ket.json  pet.json  fce.json  fce-topics.json
 ├── team-together/
 │   ├── book-1.json … book-5.json
 ├── crest-science/
