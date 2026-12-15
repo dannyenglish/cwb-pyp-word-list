@@ -5,43 +5,1503 @@
  "groups": [
   {
    "id": "unit-1",
-   "title": "Unit 1",
-   "words": []
+   "title": "Unit 1 · Amazing Light",
+   "words": [
+    {
+     "en": "light source",
+     "pos": "",
+     "zh": "光源",
+     "ex": ""
+    },
+    {
+     "en": "natural light source",
+     "pos": "",
+     "zh": "自然光源",
+     "ex": ""
+    },
+    {
+     "en": "man-made light source",
+     "pos": "",
+     "zh": "人造光源",
+     "ex": ""
+    },
+    {
+     "en": "nuclear fusion",
+     "pos": "",
+     "zh": "核聚变",
+     "ex": ""
+    },
+    {
+     "en": "hydrogen",
+     "pos": "",
+     "zh": "氢",
+     "ex": ""
+    },
+    {
+     "en": "helium",
+     "pos": "",
+     "zh": "氦",
+     "ex": ""
+    },
+    {
+     "en": "energy",
+     "pos": "",
+     "zh": "能量",
+     "ex": ""
+    },
+    {
+     "en": "heat energy",
+     "pos": "",
+     "zh": "热能",
+     "ex": ""
+    },
+    {
+     "en": "light beam",
+     "pos": "",
+     "zh": "光束",
+     "ex": ""
+    },
+    {
+     "en": "straight line",
+     "pos": "",
+     "zh": "直线",
+     "ex": ""
+    },
+    {
+     "en": "reflection",
+     "pos": "",
+     "zh": "反射",
+     "ex": ""
+    },
+    {
+     "en": "absorption",
+     "pos": "",
+     "zh": "吸收",
+     "ex": ""
+    },
+    {
+     "en": "refraction",
+     "pos": "",
+     "zh": "折射",
+     "ex": ""
+    },
+    {
+     "en": "white light",
+     "pos": "",
+     "zh": "白光",
+     "ex": ""
+    },
+    {
+     "en": "spectrum",
+     "pos": "",
+     "zh": "光谱",
+     "ex": ""
+    },
+    {
+     "en": "prism",
+     "pos": "",
+     "zh": "棱镜",
+     "ex": ""
+    },
+    {
+     "en": "dispersion",
+     "pos": "",
+     "zh": "色散",
+     "ex": ""
+    },
+    {
+     "en": "rainbow",
+     "pos": "",
+     "zh": "彩虹",
+     "ex": ""
+    },
+    {
+     "en": "raindrop",
+     "pos": "",
+     "zh": "雨滴",
+     "ex": ""
+    },
+    {
+     "en": "optical illusion",
+     "pos": "",
+     "zh": "视觉错觉",
+     "ex": ""
+    },
+    {
+     "en": "Pepper's Ghost",
+     "pos": "",
+     "zh": "皮珀幻象",
+     "ex": ""
+    },
+    {
+     "en": "reflector",
+     "pos": "",
+     "zh": "反射板",
+     "ex": ""
+    },
+    {
+     "en": "lens",
+     "pos": "",
+     "zh": "透镜",
+     "ex": ""
+    },
+    {
+     "en": "torch",
+     "pos": "",
+     "zh": "手电筒",
+     "ex": ""
+    },
+    {
+     "en": "translucent",
+     "pos": "",
+     "zh": "半透明的",
+     "ex": ""
+    },
+    {
+     "en": "Isaac Newton",
+     "pos": "",
+     "zh": "艾萨克·牛顿",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-2",
-   "title": "Unit 2",
-   "words": []
+   "title": "Unit 2 · Vertical Farming",
+   "words": [
+    {
+     "en": "water cycle",
+     "pos": "",
+     "zh": "水循环",
+     "ex": ""
+    },
+    {
+     "en": "evaporation",
+     "pos": "",
+     "zh": "蒸发",
+     "ex": ""
+    },
+    {
+     "en": "water vapour",
+     "pos": "",
+     "zh": "水蒸气",
+     "ex": ""
+    },
+    {
+     "en": "condensation",
+     "pos": "",
+     "zh": "凝结",
+     "ex": ""
+    },
+    {
+     "en": "precipitation",
+     "pos": "",
+     "zh": "降水",
+     "ex": ""
+    },
+    {
+     "en": "cloud",
+     "pos": "",
+     "zh": "云",
+     "ex": ""
+    },
+    {
+     "en": "fog",
+     "pos": "",
+     "zh": "雾",
+     "ex": ""
+    },
+    {
+     "en": "freshwater",
+     "pos": "",
+     "zh": "淡水",
+     "ex": ""
+    },
+    {
+     "en": "saltwater",
+     "pos": "",
+     "zh": "咸水",
+     "ex": ""
+    },
+    {
+     "en": "aquifer",
+     "pos": "",
+     "zh": "含水层",
+     "ex": ""
+    },
+    {
+     "en": "glacier",
+     "pos": "",
+     "zh": "冰川",
+     "ex": ""
+    },
+    {
+     "en": "agriculture",
+     "pos": "",
+     "zh": "农业",
+     "ex": ""
+    },
+    {
+     "en": "irrigation",
+     "pos": "",
+     "zh": "灌溉",
+     "ex": ""
+    },
+    {
+     "en": "vertical farming",
+     "pos": "",
+     "zh": "垂直农业",
+     "ex": ""
+    },
+    {
+     "en": "crop yield",
+     "pos": "",
+     "zh": "作物产量",
+     "ex": ""
+    },
+    {
+     "en": "soil",
+     "pos": "",
+     "zh": "土壤",
+     "ex": ""
+    },
+    {
+     "en": "pesticide",
+     "pos": "",
+     "zh": "农药",
+     "ex": ""
+    },
+    {
+     "en": "greenhouse gas",
+     "pos": "",
+     "zh": "温室气体",
+     "ex": ""
+    },
+    {
+     "en": "fossil fuel",
+     "pos": "",
+     "zh": "化石燃料",
+     "ex": ""
+    },
+    {
+     "en": "renewable energy",
+     "pos": "",
+     "zh": "可再生能源",
+     "ex": ""
+    },
+    {
+     "en": "solar panel",
+     "pos": "",
+     "zh": "太阳能板",
+     "ex": ""
+    },
+    {
+     "en": "drought",
+     "pos": "",
+     "zh": "干旱",
+     "ex": ""
+    },
+    {
+     "en": "flood",
+     "pos": "",
+     "zh": "洪水",
+     "ex": ""
+    },
+    {
+     "en": "funnel",
+     "pos": "",
+     "zh": "漏斗",
+     "ex": ""
+    },
+    {
+     "en": "flexible plastic tube",
+     "pos": "",
+     "zh": "柔性塑料管",
+     "ex": ""
+    },
+    {
+     "en": "tee-piece",
+     "pos": "",
+     "zh": "三通接头",
+     "ex": ""
+    },
+    {
+     "en": "flow reducer",
+     "pos": "",
+     "zh": "流量限制器",
+     "ex": ""
+    },
+    {
+     "en": "flow restrictor",
+     "pos": "",
+     "zh": "节流器",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-3",
-   "title": "Unit 3",
-   "words": []
+   "title": "Unit 3 · Carnival Float",
+   "words": [
+    {
+     "en": "festival",
+     "pos": "",
+     "zh": "节日",
+     "ex": ""
+    },
+    {
+     "en": "carnival",
+     "pos": "",
+     "zh": "嘉年华",
+     "ex": ""
+    },
+    {
+     "en": "parade",
+     "pos": "",
+     "zh": "游行",
+     "ex": ""
+    },
+    {
+     "en": "procession",
+     "pos": "",
+     "zh": "游行队伍",
+     "ex": ""
+    },
+    {
+     "en": "costume",
+     "pos": "",
+     "zh": "服装",
+     "ex": ""
+    },
+    {
+     "en": "carnival float",
+     "pos": "",
+     "zh": "花车",
+     "ex": ""
+    },
+    {
+     "en": "Lent",
+     "pos": "",
+     "zh": "大斋期",
+     "ex": ""
+    },
+    {
+     "en": "fast",
+     "pos": "",
+     "zh": "斋戒",
+     "ex": ""
+    },
+    {
+     "en": "heritage",
+     "pos": "",
+     "zh": "文化遗产",
+     "ex": ""
+    },
+    {
+     "en": "rolling chassis",
+     "pos": "",
+     "zh": "滚动底盘",
+     "ex": ""
+    },
+    {
+     "en": "motor",
+     "pos": "",
+     "zh": "电动机",
+     "ex": ""
+    },
+    {
+     "en": "gearbox",
+     "pos": "",
+     "zh": "齿轮箱",
+     "ex": ""
+    },
+    {
+     "en": "motor shaft",
+     "pos": "",
+     "zh": "电机轴",
+     "ex": ""
+    },
+    {
+     "en": "output shaft",
+     "pos": "",
+     "zh": "输出轴",
+     "ex": ""
+    },
+    {
+     "en": "torque",
+     "pos": "",
+     "zh": "扭矩",
+     "ex": ""
+    },
+    {
+     "en": "spur gear",
+     "pos": "",
+     "zh": "直齿轮",
+     "ex": ""
+    },
+    {
+     "en": "gear ratio",
+     "pos": "",
+     "zh": "齿轮比",
+     "ex": ""
+    },
+    {
+     "en": "tangential force",
+     "pos": "",
+     "zh": "切向力",
+     "ex": ""
+    },
+    {
+     "en": "radius",
+     "pos": "",
+     "zh": "半径",
+     "ex": ""
+    },
+    {
+     "en": "axle",
+     "pos": "",
+     "zh": "车轴",
+     "ex": ""
+    },
+    {
+     "en": "axle holder",
+     "pos": "",
+     "zh": "轴座",
+     "ex": ""
+    },
+    {
+     "en": "idler wheel",
+     "pos": "",
+     "zh": "从动轮",
+     "ex": ""
+    },
+    {
+     "en": "driven wheel",
+     "pos": "",
+     "zh": "驱动轮",
+     "ex": ""
+    },
+    {
+     "en": "battery box",
+     "pos": "",
+     "zh": "电池盒",
+     "ex": ""
+    },
+    {
+     "en": "crocodile lead",
+     "pos": "",
+     "zh": "鳄鱼夹导线",
+     "ex": ""
+    },
+    {
+     "en": "short circuit",
+     "pos": "",
+     "zh": "短路",
+     "ex": ""
+    },
+    {
+     "en": "electric circuit",
+     "pos": "",
+     "zh": "电路",
+     "ex": ""
+    },
+    {
+     "en": "energy transformation",
+     "pos": "",
+     "zh": "能量转换",
+     "ex": ""
+    },
+    {
+     "en": "chemical energy",
+     "pos": "",
+     "zh": "化学能",
+     "ex": ""
+    },
+    {
+     "en": "electrical energy",
+     "pos": "",
+     "zh": "电能",
+     "ex": ""
+    },
+    {
+     "en": "kinetic energy",
+     "pos": "",
+     "zh": "动能",
+     "ex": ""
+    },
+    {
+     "en": "friction",
+     "pos": "",
+     "zh": "摩擦",
+     "ex": ""
+    },
+    {
+     "en": "LED light",
+     "pos": "",
+     "zh": "LED灯",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-4",
-   "title": "Unit 4",
-   "words": []
+   "title": "Unit 4 · Movie Magic",
+   "words": [
+    {
+     "en": "movie camera",
+     "pos": "",
+     "zh": "电影摄影机",
+     "ex": ""
+    },
+    {
+     "en": "film camera",
+     "pos": "",
+     "zh": "胶片摄影机",
+     "ex": ""
+    },
+    {
+     "en": "frame",
+     "pos": "",
+     "zh": "帧",
+     "ex": ""
+    },
+    {
+     "en": "frames per second",
+     "pos": "",
+     "zh": "每秒帧数",
+     "ex": ""
+    },
+    {
+     "en": "projector",
+     "pos": "",
+     "zh": "放映机",
+     "ex": ""
+    },
+    {
+     "en": "film stock",
+     "pos": "",
+     "zh": "胶片",
+     "ex": ""
+    },
+    {
+     "en": "digital media",
+     "pos": "",
+     "zh": "数字媒体",
+     "ex": ""
+    },
+    {
+     "en": "hard drive",
+     "pos": "",
+     "zh": "硬盘",
+     "ex": ""
+    },
+    {
+     "en": "flash memory",
+     "pos": "",
+     "zh": "闪存",
+     "ex": ""
+    },
+    {
+     "en": "animation",
+     "pos": "",
+     "zh": "动画",
+     "ex": ""
+    },
+    {
+     "en": "cartoon",
+     "pos": "",
+     "zh": "动画片",
+     "ex": ""
+    },
+    {
+     "en": "persistence of vision",
+     "pos": "",
+     "zh": "视觉暂留",
+     "ex": ""
+    },
+    {
+     "en": "still image",
+     "pos": "",
+     "zh": "静止图像",
+     "ex": ""
+    },
+    {
+     "en": "zoetrope",
+     "pos": "",
+     "zh": "旋转画筒",
+     "ex": ""
+    },
+    {
+     "en": "pulley",
+     "pos": "",
+     "zh": "滑轮",
+     "ex": ""
+    },
+    {
+     "en": "gear",
+     "pos": "",
+     "zh": "齿轮",
+     "ex": ""
+    },
+    {
+     "en": "motor mount",
+     "pos": "",
+     "zh": "电机座",
+     "ex": ""
+    },
+    {
+     "en": "viewing slits",
+     "pos": "",
+     "zh": "观察缝",
+     "ex": ""
+    },
+    {
+     "en": "image strip",
+     "pos": "",
+     "zh": "图片带",
+     "ex": ""
+    },
+    {
+     "en": "cage",
+     "pos": "",
+     "zh": "圆筒",
+     "ex": ""
+    },
+    {
+     "en": "rubber band",
+     "pos": "",
+     "zh": "橡皮筋",
+     "ex": ""
+    },
+    {
+     "en": "template",
+     "pos": "",
+     "zh": "模板",
+     "ex": ""
+    },
+    {
+     "en": "backflips",
+     "pos": "",
+     "zh": "后空翻",
+     "ex": ""
+    },
+    {
+     "en": "authentic",
+     "pos": "",
+     "zh": "真实的",
+     "ex": ""
+    },
+    {
+     "en": "sequence",
+     "pos": "",
+     "zh": "连续画面",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-5",
-   "title": "Unit 5",
-   "words": []
+   "title": "Unit 5 · Biomimicry",
+   "words": [
+    {
+     "en": "biomimicry",
+     "pos": "",
+     "zh": "仿生学",
+     "ex": ""
+    },
+    {
+     "en": "engineer",
+     "pos": "",
+     "zh": "工程师",
+     "ex": ""
+    },
+    {
+     "en": "Velcro",
+     "pos": "",
+     "zh": "魔术贴",
+     "ex": ""
+    },
+    {
+     "en": "hook-and-loop fastener",
+     "pos": "",
+     "zh": "魔术贴扣",
+     "ex": ""
+    },
+    {
+     "en": "hook",
+     "pos": "",
+     "zh": "钩",
+     "ex": ""
+    },
+    {
+     "en": "loop",
+     "pos": "",
+     "zh": "环",
+     "ex": ""
+    },
+    {
+     "en": "burdock",
+     "pos": "",
+     "zh": "牛蒡",
+     "ex": ""
+    },
+    {
+     "en": "seed",
+     "pos": "",
+     "zh": "种子",
+     "ex": ""
+    },
+    {
+     "en": "microscope",
+     "pos": "",
+     "zh": "显微镜",
+     "ex": ""
+    },
+    {
+     "en": "Shinkansen",
+     "pos": "",
+     "zh": "新干线",
+     "ex": ""
+    },
+    {
+     "en": "bullet train",
+     "pos": "",
+     "zh": "高铁列车",
+     "ex": ""
+    },
+    {
+     "en": "kingfisher",
+     "pos": "",
+     "zh": "翠鸟",
+     "ex": ""
+    },
+    {
+     "en": "bill",
+     "pos": "",
+     "zh": "鸟喙",
+     "ex": ""
+    },
+    {
+     "en": "tunnel boom",
+     "pos": "",
+     "zh": "隧道音爆",
+     "ex": ""
+    },
+    {
+     "en": "bird watcher",
+     "pos": "",
+     "zh": "观鸟者",
+     "ex": ""
+    },
+    {
+     "en": "insulation",
+     "pos": "",
+     "zh": "隔热保温",
+     "ex": ""
+    },
+    {
+     "en": "thermal barrier",
+     "pos": "",
+     "zh": "隔热层",
+     "ex": ""
+    },
+    {
+     "en": "thermal bottle",
+     "pos": "",
+     "zh": "保温瓶",
+     "ex": ""
+    },
+    {
+     "en": "polar bear",
+     "pos": "",
+     "zh": "北极熊",
+     "ex": ""
+    },
+    {
+     "en": "penguin",
+     "pos": "",
+     "zh": "企鹅",
+     "ex": ""
+    },
+    {
+     "en": "fat layer",
+     "pos": "",
+     "zh": "脂肪层",
+     "ex": ""
+    },
+    {
+     "en": "fur coat",
+     "pos": "",
+     "zh": "毛皮",
+     "ex": ""
+    },
+    {
+     "en": "feathers",
+     "pos": "",
+     "zh": "羽毛",
+     "ex": ""
+    },
+    {
+     "en": "down feathers",
+     "pos": "",
+     "zh": "绒羽",
+     "ex": ""
+    },
+    {
+     "en": "stationary air",
+     "pos": "",
+     "zh": "静止空气层",
+     "ex": ""
+    },
+    {
+     "en": "synthetic fibres",
+     "pos": "",
+     "zh": "合成纤维",
+     "ex": ""
+    },
+    {
+     "en": "bubble wrap",
+     "pos": "",
+     "zh": "气泡膜",
+     "ex": ""
+    },
+    {
+     "en": "aluminium foil",
+     "pos": "",
+     "zh": "铝箔",
+     "ex": ""
+    },
+    {
+     "en": "thermometer",
+     "pos": "",
+     "zh": "温度计",
+     "ex": ""
+    },
+    {
+     "en": "heat transfer",
+     "pos": "",
+     "zh": "热传递",
+     "ex": ""
+    },
+    {
+     "en": "paddle",
+     "pos": "",
+     "zh": "球拍",
+     "ex": ""
+    },
+    {
+     "en": "elastic",
+     "pos": "",
+     "zh": "弹力带",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-6",
-   "title": "Unit 6",
-   "words": []
+   "title": "Unit 6 · Detective Tools",
+   "words": [
+    {
+     "en": "spy",
+     "pos": "",
+     "zh": "间谍",
+     "ex": ""
+    },
+    {
+     "en": "secret information",
+     "pos": "",
+     "zh": "机密情报",
+     "ex": ""
+    },
+    {
+     "en": "identity",
+     "pos": "",
+     "zh": "身份",
+     "ex": ""
+    },
+    {
+     "en": "disguise",
+     "pos": "",
+     "zh": "伪装",
+     "ex": ""
+    },
+    {
+     "en": "gadget",
+     "pos": "",
+     "zh": "秘密工具",
+     "ex": ""
+    },
+    {
+     "en": "mission",
+     "pos": "",
+     "zh": "任务",
+     "ex": ""
+    },
+    {
+     "en": "trade secret",
+     "pos": "",
+     "zh": "商业机密",
+     "ex": ""
+    },
+    {
+     "en": "periscope",
+     "pos": "",
+     "zh": "潜望镜",
+     "ex": ""
+    },
+    {
+     "en": "cipher",
+     "pos": "",
+     "zh": "密码",
+     "ex": ""
+    },
+    {
+     "en": "cipher disk",
+     "pos": "",
+     "zh": "密码轮",
+     "ex": ""
+    },
+    {
+     "en": "encode",
+     "pos": "",
+     "zh": "编码",
+     "ex": ""
+    },
+    {
+     "en": "decode",
+     "pos": "",
+     "zh": "解码",
+     "ex": ""
+    },
+    {
+     "en": "cipher key",
+     "pos": "",
+     "zh": "密钥",
+     "ex": ""
+    },
+    {
+     "en": "Caesar cipher",
+     "pos": "",
+     "zh": "凯撒密码",
+     "ex": ""
+    },
+    {
+     "en": "shift",
+     "pos": "",
+     "zh": "移位",
+     "ex": ""
+    },
+    {
+     "en": "encrypt",
+     "pos": "",
+     "zh": "加密",
+     "ex": ""
+    },
+    {
+     "en": "alphabet",
+     "pos": "",
+     "zh": "字母表",
+     "ex": ""
+    },
+    {
+     "en": "mirror",
+     "pos": "",
+     "zh": "镜子",
+     "ex": ""
+    },
+    {
+     "en": "translucent",
+     "pos": "",
+     "zh": "半透明的",
+     "ex": ""
+    },
+    {
+     "en": "reflection",
+     "pos": "",
+     "zh": "反射",
+     "ex": ""
+    },
+    {
+     "en": "light ray",
+     "pos": "",
+     "zh": "光线",
+     "ex": ""
+    },
+    {
+     "en": "45° angle",
+     "pos": "",
+     "zh": "45度角",
+     "ex": ""
+    },
+    {
+     "en": "submarine",
+     "pos": "",
+     "zh": "潜艇",
+     "ex": ""
+    },
+    {
+     "en": "tank",
+     "pos": "",
+     "zh": "坦克",
+     "ex": ""
+    },
+    {
+     "en": "obstacle",
+     "pos": "",
+     "zh": "障碍物",
+     "ex": ""
+    },
+    {
+     "en": "stiff",
+     "pos": "",
+     "zh": "坚硬的",
+     "ex": ""
+    },
+    {
+     "en": "sticky",
+     "pos": "",
+     "zh": "有黏性的",
+     "ex": ""
+    },
+    {
+     "en": "poster tack",
+     "pos": "",
+     "zh": "蓝丁胶",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-7",
-   "title": "Unit 7",
-   "words": []
+   "title": "Unit 7 · Digestive System Operation",
+   "words": [
+    {
+     "en": "digestion",
+     "pos": "",
+     "zh": "消化",
+     "ex": ""
+    },
+    {
+     "en": "digestive system",
+     "pos": "",
+     "zh": "消化系统",
+     "ex": ""
+    },
+    {
+     "en": "digestive tract",
+     "pos": "",
+     "zh": "消化道",
+     "ex": ""
+    },
+    {
+     "en": "nutrient",
+     "pos": "",
+     "zh": "营养素",
+     "ex": ""
+    },
+    {
+     "en": "mouth",
+     "pos": "",
+     "zh": "口腔",
+     "ex": ""
+    },
+    {
+     "en": "teeth",
+     "pos": "",
+     "zh": "牙齿",
+     "ex": ""
+    },
+    {
+     "en": "salivary glands",
+     "pos": "",
+     "zh": "唾液腺",
+     "ex": ""
+    },
+    {
+     "en": "saliva",
+     "pos": "",
+     "zh": "唾液",
+     "ex": ""
+    },
+    {
+     "en": "esophagus",
+     "pos": "",
+     "zh": "食道",
+     "ex": ""
+    },
+    {
+     "en": "stomach",
+     "pos": "",
+     "zh": "胃",
+     "ex": ""
+    },
+    {
+     "en": "small intestine",
+     "pos": "",
+     "zh": "小肠",
+     "ex": ""
+    },
+    {
+     "en": "large intestine",
+     "pos": "",
+     "zh": "大肠",
+     "ex": ""
+    },
+    {
+     "en": "gallbladder",
+     "pos": "",
+     "zh": "胆囊",
+     "ex": ""
+    },
+    {
+     "en": "bile",
+     "pos": "",
+     "zh": "胆汁",
+     "ex": ""
+    },
+    {
+     "en": "liver",
+     "pos": "",
+     "zh": "肝脏",
+     "ex": ""
+    },
+    {
+     "en": "pancreas",
+     "pos": "",
+     "zh": "胰腺",
+     "ex": ""
+    },
+    {
+     "en": "enzyme",
+     "pos": "",
+     "zh": "酶",
+     "ex": ""
+    },
+    {
+     "en": "hormone",
+     "pos": "",
+     "zh": "激素",
+     "ex": ""
+    },
+    {
+     "en": "absorb",
+     "pos": "",
+     "zh": "吸收",
+     "ex": ""
+    },
+    {
+     "en": "intestinal wall",
+     "pos": "",
+     "zh": "肠壁",
+     "ex": ""
+    },
+    {
+     "en": "bloodstream",
+     "pos": "",
+     "zh": "血液",
+     "ex": ""
+    },
+    {
+     "en": "fibre",
+     "pos": "",
+     "zh": "膳食纤维",
+     "ex": ""
+    },
+    {
+     "en": "surgeon",
+     "pos": "",
+     "zh": "外科医生",
+     "ex": ""
+    },
+    {
+     "en": "operation",
+     "pos": "",
+     "zh": "手术",
+     "ex": ""
+    },
+    {
+     "en": "foreign object",
+     "pos": "",
+     "zh": "异物",
+     "ex": ""
+    },
+    {
+     "en": "infection",
+     "pos": "",
+     "zh": "感染",
+     "ex": ""
+    },
+    {
+     "en": "complication",
+     "pos": "",
+     "zh": "并发症",
+     "ex": ""
+    },
+    {
+     "en": "recovery",
+     "pos": "",
+     "zh": "康复",
+     "ex": ""
+    },
+    {
+     "en": "electrical conductor",
+     "pos": "",
+     "zh": "导体",
+     "ex": ""
+    },
+    {
+     "en": "electrical insulator",
+     "pos": "",
+     "zh": "绝缘体",
+     "ex": ""
+    },
+    {
+     "en": "conductivity",
+     "pos": "",
+     "zh": "导电性",
+     "ex": ""
+    },
+    {
+     "en": "buzzer",
+     "pos": "",
+     "zh": "蜂鸣器",
+     "ex": ""
+    },
+    {
+     "en": "tweezers",
+     "pos": "",
+     "zh": "镊子",
+     "ex": ""
+    },
+    {
+     "en": "aluminium wire",
+     "pos": "",
+     "zh": "铝线",
+     "ex": ""
+    },
+    {
+     "en": "cable tie",
+     "pos": "",
+     "zh": "扎带",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-8",
-   "title": "Unit 8",
-   "words": []
+   "title": "Unit 8 · Empower a Village",
+   "words": [
+    {
+     "en": "electricity grid",
+     "pos": "",
+     "zh": "电网",
+     "ex": ""
+    },
+    {
+     "en": "power generation",
+     "pos": "",
+     "zh": "发电",
+     "ex": ""
+    },
+    {
+     "en": "power transmission",
+     "pos": "",
+     "zh": "输电",
+     "ex": ""
+    },
+    {
+     "en": "power distribution",
+     "pos": "",
+     "zh": "配电",
+     "ex": ""
+    },
+    {
+     "en": "power station",
+     "pos": "",
+     "zh": "发电站",
+     "ex": ""
+    },
+    {
+     "en": "boiler",
+     "pos": "",
+     "zh": "锅炉",
+     "ex": ""
+    },
+    {
+     "en": "turbine",
+     "pos": "",
+     "zh": "涡轮机",
+     "ex": ""
+    },
+    {
+     "en": "generator",
+     "pos": "",
+     "zh": "发电机",
+     "ex": ""
+    },
+    {
+     "en": "steam",
+     "pos": "",
+     "zh": "蒸汽",
+     "ex": ""
+    },
+    {
+     "en": "cooling tower",
+     "pos": "",
+     "zh": "冷却塔",
+     "ex": ""
+    },
+    {
+     "en": "power line",
+     "pos": "",
+     "zh": "输电线路",
+     "ex": ""
+    },
+    {
+     "en": "voltage",
+     "pos": "",
+     "zh": "电压",
+     "ex": ""
+    },
+    {
+     "en": "step-up transformer",
+     "pos": "",
+     "zh": "升压变压器",
+     "ex": ""
+    },
+    {
+     "en": "step-down transformer",
+     "pos": "",
+     "zh": "降压变压器",
+     "ex": ""
+    },
+    {
+     "en": "substation",
+     "pos": "",
+     "zh": "变电站",
+     "ex": ""
+    },
+    {
+     "en": "consumer",
+     "pos": "",
+     "zh": "用户",
+     "ex": ""
+    },
+    {
+     "en": "renewable energy",
+     "pos": "",
+     "zh": "可再生能源",
+     "ex": ""
+    },
+    {
+     "en": "solar panel",
+     "pos": "",
+     "zh": "太阳能板",
+     "ex": ""
+    },
+    {
+     "en": "photovoltaic cell",
+     "pos": "",
+     "zh": "光伏电池",
+     "ex": ""
+    },
+    {
+     "en": "electron",
+     "pos": "",
+     "zh": "电子",
+     "ex": ""
+    },
+    {
+     "en": "hydroelectric power",
+     "pos": "",
+     "zh": "水力发电",
+     "ex": ""
+    },
+    {
+     "en": "dam",
+     "pos": "",
+     "zh": "水坝",
+     "ex": ""
+    },
+    {
+     "en": "reservoir",
+     "pos": "",
+     "zh": "水库",
+     "ex": ""
+    },
+    {
+     "en": "dam gate",
+     "pos": "",
+     "zh": "水闸",
+     "ex": ""
+    },
+    {
+     "en": "wind turbine",
+     "pos": "",
+     "zh": "风力发电机",
+     "ex": ""
+    },
+    {
+     "en": "rotor",
+     "pos": "",
+     "zh": "转子",
+     "ex": ""
+    },
+    {
+     "en": "circuit diagram",
+     "pos": "",
+     "zh": "电路图",
+     "ex": ""
+    },
+    {
+     "en": "series circuit",
+     "pos": "",
+     "zh": "串联电路",
+     "ex": ""
+    },
+    {
+     "en": "parallel circuit",
+     "pos": "",
+     "zh": "并联电路",
+     "ex": ""
+    },
+    {
+     "en": "filament bulb",
+     "pos": "",
+     "zh": "白炽灯泡",
+     "ex": ""
+    },
+    {
+     "en": "LED",
+     "pos": "",
+     "zh": "发光二极管",
+     "ex": ""
+    },
+    {
+     "en": "rechargeable battery",
+     "pos": "",
+     "zh": "可充电电池",
+     "ex": ""
+    },
+    {
+     "en": "remote village",
+     "pos": "",
+     "zh": "偏远村庄",
+     "ex": ""
+    },
+    {
+     "en": "finite",
+     "pos": "",
+     "zh": "有限的",
+     "ex": ""
+    },
+    {
+     "en": "charity",
+     "pos": "",
+     "zh": "慈善机构",
+     "ex": ""
+    }
+   ]
   }
  ]
 }

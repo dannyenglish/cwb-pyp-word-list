@@ -5,43 +5,699 @@
  "groups": [
   {
    "id": "unit-1",
-   "title": "Unit 1",
-   "words": []
+   "title": "Unit 1 · Building a Flood-proof House 建造一座防洪房屋",
+   "words": [
+    {
+     "en": "climate change",
+     "pos": "",
+     "zh": "气候变化",
+     "ex": ""
+    },
+    {
+     "en": "platform",
+     "pos": "",
+     "zh": "平台",
+     "ex": ""
+    },
+    {
+     "en": "climate resilience",
+     "pos": "",
+     "zh": "气候适应性",
+     "ex": ""
+    },
+    {
+     "en": "roof",
+     "pos": "",
+     "zh": "屋顶",
+     "ex": ""
+    },
+    {
+     "en": "dome",
+     "pos": "",
+     "zh": "圆顶",
+     "ex": ""
+    },
+    {
+     "en": "storm",
+     "pos": "",
+     "zh": "风暴、暴风雨",
+     "ex": ""
+    },
+    {
+     "en": "elevate",
+     "pos": "",
+     "zh": "抬高",
+     "ex": ""
+    },
+    {
+     "en": "strength",
+     "pos": "",
+     "zh": "强度",
+     "ex": ""
+    },
+    {
+     "en": "flood",
+     "pos": "",
+     "zh": "洪水",
+     "ex": ""
+    },
+    {
+     "en": "structure",
+     "pos": "",
+     "zh": "建筑物、结构",
+     "ex": ""
+    },
+    {
+     "en": "flood-proof",
+     "pos": "",
+     "zh": "防洪的",
+     "ex": ""
+    },
+    {
+     "en": "water level",
+     "pos": "",
+     "zh": "水位",
+     "ex": ""
+    },
+    {
+     "en": "foundation",
+     "pos": "",
+     "zh": "地基",
+     "ex": ""
+    },
+    {
+     "en": "weather",
+     "pos": "",
+     "zh": "天气",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-2",
-   "title": "Unit 2",
-   "words": []
+   "title": "Unit 2 · Sun, Earth and Moon Model 三球仪",
+   "words": [
+    {
+     "en": "Earth",
+     "pos": "",
+     "zh": "地球",
+     "ex": ""
+    },
+    {
+     "en": "revolve",
+     "pos": "",
+     "zh": "绕着……旋转",
+     "ex": ""
+    },
+    {
+     "en": "gear",
+     "pos": "",
+     "zh": "齿轮",
+     "ex": ""
+    },
+    {
+     "en": "shadow",
+     "pos": "",
+     "zh": "影子",
+     "ex": ""
+    },
+    {
+     "en": "mesh",
+     "pos": "",
+     "zh": "啮合",
+     "ex": ""
+    },
+    {
+     "en": "solar system",
+     "pos": "",
+     "zh": "太阳系",
+     "ex": ""
+    },
+    {
+     "en": "Moon",
+     "pos": "",
+     "zh": "月球",
+     "ex": ""
+    },
+    {
+     "en": "solar/lunar eclipse",
+     "pos": "",
+     "zh": "日食 / 月食",
+     "ex": ""
+    },
+    {
+     "en": "planet",
+     "pos": "",
+     "zh": "行星",
+     "ex": ""
+    },
+    {
+     "en": "star",
+     "pos": "",
+     "zh": "恒星",
+     "ex": ""
+    },
+    {
+     "en": "reflect",
+     "pos": "",
+     "zh": "反射",
+     "ex": ""
+    },
+    {
+     "en": "Sun",
+     "pos": "",
+     "zh": "太阳",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-3",
-   "title": "Unit 3",
-   "words": []
+   "title": "Unit 3 · Snow Globe 雪花玻璃球",
+   "words": [
+    {
+     "en": "air resistance",
+     "pos": "",
+     "zh": "空气阻力",
+     "ex": ""
+    },
+    {
+     "en": "matter",
+     "pos": "",
+     "zh": "物质",
+     "ex": ""
+    },
+    {
+     "en": "density",
+     "pos": "",
+     "zh": "密度",
+     "ex": ""
+    },
+    {
+     "en": "mixture",
+     "pos": "",
+     "zh": "混合物",
+     "ex": ""
+    },
+    {
+     "en": "fall",
+     "pos": "",
+     "zh": "下沉",
+     "ex": ""
+    },
+    {
+     "en": "property",
+     "pos": "",
+     "zh": "特性",
+     "ex": ""
+    },
+    {
+     "en": "flow",
+     "pos": "",
+     "zh": "流动",
+     "ex": ""
+    },
+    {
+     "en": "snowflake",
+     "pos": "",
+     "zh": "雪花",
+     "ex": ""
+    },
+    {
+     "en": "gas",
+     "pos": "",
+     "zh": "气体",
+     "ex": ""
+    },
+    {
+     "en": "solid",
+     "pos": "",
+     "zh": "固体",
+     "ex": ""
+    },
+    {
+     "en": "glycerin",
+     "pos": "",
+     "zh": "甘油",
+     "ex": ""
+    },
+    {
+     "en": "state",
+     "pos": "",
+     "zh": "（物质的）状态",
+     "ex": ""
+    },
+    {
+     "en": "liquid",
+     "pos": "",
+     "zh": "液体",
+     "ex": ""
+    },
+    {
+     "en": "viscosity",
+     "pos": "",
+     "zh": "粘度",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-4",
-   "title": "Unit 4",
-   "words": []
+   "title": "Unit 4 · Robotic Hand 机械手",
+   "words": [
+    {
+     "en": "bone",
+     "pos": "",
+     "zh": "骨、骨骼",
+     "ex": ""
+    },
+    {
+     "en": "muscle",
+     "pos": "",
+     "zh": "肌肉",
+     "ex": ""
+    },
+    {
+     "en": "contract",
+     "pos": "",
+     "zh": "收缩",
+     "ex": ""
+    },
+    {
+     "en": "precisely",
+     "pos": "",
+     "zh": "精确地",
+     "ex": ""
+    },
+    {
+     "en": "finger",
+     "pos": "",
+     "zh": "手指",
+     "ex": ""
+    },
+    {
+     "en": "relax",
+     "pos": "",
+     "zh": "放松",
+     "ex": ""
+    },
+    {
+     "en": "flexible",
+     "pos": "",
+     "zh": "可弯曲的；灵活的",
+     "ex": ""
+    },
+    {
+     "en": "robot",
+     "pos": "",
+     "zh": "机器人",
+     "ex": ""
+    },
+    {
+     "en": "hazardous",
+     "pos": "",
+     "zh": "危险的",
+     "ex": ""
+    },
+    {
+     "en": "skeleton",
+     "pos": "",
+     "zh": "骨架",
+     "ex": ""
+    },
+    {
+     "en": "joint",
+     "pos": "",
+     "zh": "关节",
+     "ex": ""
+    },
+    {
+     "en": "skin",
+     "pos": "",
+     "zh": "皮肤",
+     "ex": ""
+    },
+    {
+     "en": "movement",
+     "pos": "",
+     "zh": "活动、移动",
+     "ex": ""
+    },
+    {
+     "en": "support",
+     "pos": "",
+     "zh": "支撑",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-5",
-   "title": "Unit 5",
-   "words": []
+   "title": "Unit 5 · Planting Machine 播种机",
+   "words": [
+    {
+     "en": "battery",
+     "pos": "",
+     "zh": "电池",
+     "ex": ""
+    },
+    {
+     "en": "food",
+     "pos": "",
+     "zh": "食物",
+     "ex": ""
+    },
+    {
+     "en": "chute",
+     "pos": "",
+     "zh": "斜槽",
+     "ex": ""
+    },
+    {
+     "en": "grow",
+     "pos": "",
+     "zh": "生长",
+     "ex": ""
+    },
+    {
+     "en": "crop",
+     "pos": "",
+     "zh": "作物",
+     "ex": ""
+    },
+    {
+     "en": "harvest",
+     "pos": "",
+     "zh": "收割",
+     "ex": ""
+    },
+    {
+     "en": "electric circuit",
+     "pos": "",
+     "zh": "电路",
+     "ex": ""
+    },
+    {
+     "en": "motor/gearbox",
+     "pos": "",
+     "zh": "电机齿轮箱",
+     "ex": ""
+    },
+    {
+     "en": "electrical energy",
+     "pos": "",
+     "zh": "电能",
+     "ex": ""
+    },
+    {
+     "en": "nutrient",
+     "pos": "",
+     "zh": "营养",
+     "ex": ""
+    },
+    {
+     "en": "equipment",
+     "pos": "",
+     "zh": "设备",
+     "ex": ""
+    },
+    {
+     "en": "plant",
+     "pos": "",
+     "zh": "植物；种植",
+     "ex": ""
+    },
+    {
+     "en": "farmer",
+     "pos": "",
+     "zh": "农夫、农民",
+     "ex": ""
+    },
+    {
+     "en": "seed",
+     "pos": "",
+     "zh": "种子",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-6",
-   "title": "Unit 6",
-   "words": []
+   "title": "Unit 6 · Our Lungs 我们的肺",
+   "words": [
+    {
+     "en": "blood",
+     "pos": "",
+     "zh": "血液",
+     "ex": ""
+    },
+    {
+     "en": "organ",
+     "pos": "",
+     "zh": "器官",
+     "ex": ""
+    },
+    {
+     "en": "breathe",
+     "pos": "",
+     "zh": "呼吸",
+     "ex": ""
+    },
+    {
+     "en": "oxygen",
+     "pos": "",
+     "zh": "氧气",
+     "ex": ""
+    },
+    {
+     "en": "carbon dioxide",
+     "pos": "",
+     "zh": "二氧化碳",
+     "ex": ""
+    },
+    {
+     "en": "peak flow meter",
+     "pos": "",
+     "zh": "峰流速仪",
+     "ex": ""
+    },
+    {
+     "en": "engine",
+     "pos": "",
+     "zh": "引擎",
+     "ex": ""
+    },
+    {
+     "en": "rocket",
+     "pos": "",
+     "zh": "火箭",
+     "ex": ""
+    },
+    {
+     "en": "friction",
+     "pos": "",
+     "zh": "摩擦力",
+     "ex": ""
+    },
+    {
+     "en": "spirometer",
+     "pos": "",
+     "zh": "肺活量计",
+     "ex": ""
+    },
+    {
+     "en": "lung capacity",
+     "pos": "",
+     "zh": "肺活量",
+     "ex": ""
+    },
+    {
+     "en": "streamlined",
+     "pos": "",
+     "zh": "成流线型的",
+     "ex": ""
+    },
+    {
+     "en": "measure",
+     "pos": "",
+     "zh": "测量",
+     "ex": ""
+    },
+    {
+     "en": "variable",
+     "pos": "",
+     "zh": "变量",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-7",
-   "title": "Unit 7",
-   "words": []
+   "title": "Unit 7 · Building an Eco-Friendly House 建造一座环保型住宅",
+   "words": [
+    {
+     "en": "biodiversity",
+     "pos": "",
+     "zh": "生物多样性",
+     "ex": ""
+    },
+    {
+     "en": "insulate",
+     "pos": "",
+     "zh": "使隔热",
+     "ex": ""
+    },
+    {
+     "en": "deforestation",
+     "pos": "",
+     "zh": "森林砍伐",
+     "ex": ""
+    },
+    {
+     "en": "pollution",
+     "pos": "",
+     "zh": "污染",
+     "ex": ""
+    },
+    {
+     "en": "energy",
+     "pos": "",
+     "zh": "能源",
+     "ex": ""
+    },
+    {
+     "en": "resource",
+     "pos": "",
+     "zh": "资源",
+     "ex": ""
+    },
+    {
+     "en": "eco-friendly",
+     "pos": "",
+     "zh": "环保的",
+     "ex": ""
+    },
+    {
+     "en": "run out",
+     "pos": "",
+     "zh": "耗尽",
+     "ex": ""
+    },
+    {
+     "en": "environment",
+     "pos": "",
+     "zh": "环境",
+     "ex": ""
+    },
+    {
+     "en": "sustainability",
+     "pos": "",
+     "zh": "可持续发展",
+     "ex": ""
+    },
+    {
+     "en": "global warming",
+     "pos": "",
+     "zh": "全球变暖",
+     "ex": ""
+    },
+    {
+     "en": "wind turbine",
+     "pos": "",
+     "zh": "风力涡轮机",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-8",
-   "title": "Unit 8",
-   "words": []
+   "title": "Unit 8 · Volcano 火山",
+   "words": [
+    {
+     "en": "ash",
+     "pos": "",
+     "zh": "灰尘、火山灰",
+     "ex": ""
+    },
+    {
+     "en": "form",
+     "pos": "",
+     "zh": "形成",
+     "ex": ""
+    },
+    {
+     "en": "boundary",
+     "pos": "",
+     "zh": "边界",
+     "ex": ""
+    },
+    {
+     "en": "lava",
+     "pos": "",
+     "zh": "熔岩",
+     "ex": ""
+    },
+    {
+     "en": "collide",
+     "pos": "",
+     "zh": "相撞、碰撞",
+     "ex": ""
+    },
+    {
+     "en": "magma",
+     "pos": "",
+     "zh": "岩浆",
+     "ex": ""
+    },
+    {
+     "en": "continent",
+     "pos": "",
+     "zh": "大陆、大洲",
+     "ex": ""
+    },
+    {
+     "en": "mantle",
+     "pos": "",
+     "zh": "地幔",
+     "ex": ""
+    },
+    {
+     "en": "drift",
+     "pos": "",
+     "zh": "漂移",
+     "ex": ""
+    },
+    {
+     "en": "release",
+     "pos": "",
+     "zh": "释放",
+     "ex": ""
+    },
+    {
+     "en": "earthquake",
+     "pos": "",
+     "zh": "地震",
+     "ex": ""
+    },
+    {
+     "en": "tectonic plate",
+     "pos": "",
+     "zh": "构造板块",
+     "ex": ""
+    },
+    {
+     "en": "erupt",
+     "pos": "",
+     "zh": "喷发",
+     "ex": ""
+    },
+    {
+     "en": "volcano",
+     "pos": "",
+     "zh": "火山",
+     "ex": ""
+    }
+   ]
   }
  ]
 }

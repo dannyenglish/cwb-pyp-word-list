@@ -1070,6 +1070,1314 @@
      "ex": ""
     }
    ]
+  },
+  {
+   "id": "source-wordlist",
+   "title": "Source wordlist additions",
+   "words": [
+    {
+     "en": "could",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "country",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "countryside",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "cup",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "curly",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Daisy",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "daughter",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "difference",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "different",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "doctor",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "down",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "downstairs",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "dream",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "dress up",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "driver",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "drop",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "dry",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "DVD",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "DVD player",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "earache",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "elevator",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "email",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "every",
+     "pos": "det.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "everyone",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "everything",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "excuse me",
+     "pos": "dis.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fair",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fall",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fan",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "farmer",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fat",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "field",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "film",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fine",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "first",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fish",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "fly",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "forest",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Fred",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Friday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "frightened",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "get dressed",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "get off",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "get on",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "get undressed",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "get up",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "glass",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "go shopping",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grandchild",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "granddaughter",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grandparent",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grandson",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grass",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "ground",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "grown-up",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "have to",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "headache",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "holiday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hop",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hospital",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hot",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "how",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "how much",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "how often",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hundred",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "hurt",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "idea",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "internet",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "into",
+     "pos": "prep.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Jack",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Jane",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Jim",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "John",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "jungle",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "lake",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "last",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "laugh",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "leaf",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "leaves",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "library",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "lift",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Lily",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "lion",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "look for",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "loud",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "loudly",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "map",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Mary",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "matter",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "mean",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "message",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "mistake",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Monday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "moon",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "more",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "most",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "move",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "movie",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "must",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "naughty",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "near",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "noise",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "nothing",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "nurse",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "off",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "often",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "on",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "only",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "opposite",
+     "pos": "prep.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "out",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "out of",
+     "pos": "prep.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "outside",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pair",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "panda",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "parent",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pasta",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Paul",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pet",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Peter",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "picnic",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pirate",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "place",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "plant",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "plate",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pool",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "present",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "pretty",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "put on",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "quick",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "rabbit",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "rain",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "rainbow",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "ride",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "river",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "road",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "rock",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "roof",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "round",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "safe",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sail",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Sally",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sandwich",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Saturday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "seat",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "second",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "shall",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "shop",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "shopping",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "centre",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "shout",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "shower",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "skate",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "skip",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "slow",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "slowly",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "snow",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "someone",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "something",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "son",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sports centre",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "square",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "stair",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "star",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "stomach-ache",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "straight",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Sunday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sunny",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "supermarket",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "surprised",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "sweet",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "swim",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "swimming pool",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "take off",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "tall",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "tea",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "temperature",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "terrible",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "text",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "than",
+     "pos": "conj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "then",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "thin",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "thing",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "third",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Thursday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "ticket",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "tooth",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "teeth",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "toothache",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "toothbrush",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "top",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "treasure",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "trip",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Tuesday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "uncle",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "vegetable",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "wake",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "walk",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "waterfall",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "weak",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "weather",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "website",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "Wednesday",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "week",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "well",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "wet",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "when",
+     "pos": "adv.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "which",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "who",
+     "pos": "pron.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "why",
+     "pos": "int.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "wind",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "windy",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "work",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "world",
+     "pos": "n.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "worse",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "worst",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "would",
+     "pos": "v.",
+     "zh": "",
+     "ex": ""
+    },
+    {
+     "en": "wrong",
+     "pos": "adj.",
+     "zh": "",
+     "ex": ""
+    }
+   ]
   }
  ]
 }
