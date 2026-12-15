@@ -175,7 +175,6 @@
     });
 
     sb.appendChild(el("div", "nav-section", `
-      <a class="nav-item" href="studio.html"><span>✏️ Word Studio</span></a>
       <a class="nav-item" href="#/about"><span>ℹ️ 说明</span></a>
     `));
   }
