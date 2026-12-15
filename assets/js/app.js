@@ -8,6 +8,8 @@
     cache: new Map(),      // id -> collection object
     currentId: null,
     query: "",
+    searchIndex: null,
+    searchRequest: 0,
     collapsedSections: new Set(),
     sidebarInitialized: false
   };
@@ -414,7 +416,36 @@
   }
 
   /* ----------------------------------------------------------- search -- */
+  async function buildSearchIndex() {
+    const ids = state.manifest.sections.flatMap((s) => sectionCollections(s).map((x) => x.id));
+    const collections = await Promise.all(ids.map(async (id) => {
+      const meta = findCollection(id);
+      if (!meta) throw new Error("Unknown collection: " + id);
+      return { coll: await loadCollection(id), section: meta.section.title };
+    }));
+    return collections.flatMap(({ coll, section }) => coll.groups.flatMap((g) =>
+      g.words.map((w) => ({
+        w,
+        group: g.title,
+        coll,
+        section,
+        searchText: (w.en + " " + w.zh + " " + w.ex + " " + w.pos).toLowerCase()
+      }))
+    ));
+  }
+
+  function getSearchIndex() {
+    if (!state.searchIndex) {
+      state.searchIndex = buildSearchIndex().catch((error) => {
+        state.searchIndex = null;
+        throw error;
+      });
+    }
+    return state.searchIndex;
+  }
+
   async function globalSearch(q) {
+    const request = ++state.searchRequest;
     const query = q.trim().toLowerCase();
     const c = $("#content");
     c.innerHTML = `<div class="page-head">
@@ -423,21 +454,17 @@
         <p class="page-sub">全站搜索中…</p></div><div id="sres"></div>`;
     const box = $("#sres", c);
 
-    const ids = state.manifest.sections.flatMap((s) => sectionCollections(s).map((x) => x.id));
-    const results = [];
-    for (const id of ids) {
-      let coll;
-      try { coll = await loadCollection(id); } catch (e) { continue; }
-      const meta = findCollection(id);
-      coll.groups.forEach((g) => {
-        g.words.forEach((w) => {
-          const hay = (w.en + " " + w.zh + " " + w.ex).toLowerCase();
-          if (hay.includes(query)) {
-            results.push({ w, group: g.title, coll, section: meta.section.title });
-          }
-        });
-      });
+    let index;
+    try {
+      index = await getSearchIndex();
+    } catch (error) {
+      if (request !== state.searchRequest) return;
+      console.error("Global search failed", error);
+      box.innerHTML = `<div class="empty">全站搜索暂时无法完成，请刷新页面后重试。</div>`;
+      return;
     }
+    if (request !== state.searchRequest) return;
+    const results = index.filter((entry) => entry.searchText.includes(query));
 
     if (!results.length) {
       box.innerHTML = `<div class="empty">没有找到匹配的词条。<br>试试更短的词，或到 <b>Word Studio</b> 把它加进词表。</div>`;
@@ -459,6 +486,7 @@
 
   /* ------------------------------------------------------------ router -- */
   async function route() {
+    state.searchRequest++;
     const hash = location.hash || "#/";
     state.query = $("#search").value.trim();
     $("#search-clear").hidden = !state.query;
