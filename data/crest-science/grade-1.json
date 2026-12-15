@@ -5,7 +5,7 @@
  "groups": [
   {
    "id": "unit-1",
-   "title": "Unit 1",
+   "title": "Unit 1 · Octopus Diver 章鱼潜水员",
    "words": [
     {
      "en": "plant",
@@ -78,43 +78,830 @@
      "pos": "n.",
      "zh": "栖息地",
      "ex": ""
+    },
+    {
+     "en": "float",
+     "pos": "",
+     "zh": "漂浮；浮起",
+     "ex": ""
+    },
+    {
+     "en": "sink",
+     "pos": "",
+     "zh": "下沉；沉没",
+     "ex": ""
+    },
+    {
+     "en": "density",
+     "pos": "",
+     "zh": "密度",
+     "ex": ""
+    },
+    {
+     "en": "buoyancy",
+     "pos": "",
+     "zh": "浮力",
+     "ex": ""
+    },
+    {
+     "en": "compressed air",
+     "pos": "",
+     "zh": "压缩空气",
+     "ex": ""
+    },
+    {
+     "en": "compress",
+     "pos": "",
+     "zh": "压缩",
+     "ex": ""
+    },
+    {
+     "en": "squeeze",
+     "pos": "",
+     "zh": "捏；挤",
+     "ex": ""
+    },
+    {
+     "en": "pipette",
+     "pos": "",
+     "zh": "塑料滴管",
+     "ex": ""
+    },
+    {
+     "en": "foam sheet",
+     "pos": "",
+     "zh": "泡沫片",
+     "ex": ""
+    },
+    {
+     "en": "weight",
+     "pos": "",
+     "zh": "重量；重力",
+     "ex": ""
+    },
+    {
+     "en": "adjust",
+     "pos": "",
+     "zh": "调整",
+     "ex": ""
+    },
+    {
+     "en": "upright",
+     "pos": "",
+     "zh": "直立的",
+     "ex": ""
+    },
+    {
+     "en": "swim bladder",
+     "pos": "",
+     "zh": "鱼鳔",
+     "ex": ""
+    },
+    {
+     "en": "ballast tank",
+     "pos": "",
+     "zh": "压载舱",
+     "ex": ""
+    },
+    {
+     "en": "submarine",
+     "pos": "",
+     "zh": "潜艇",
+     "ex": ""
+    },
+    {
+     "en": "diver",
+     "pos": "",
+     "zh": "潜水器",
+     "ex": ""
     }
    ]
   },
   {
    "id": "unit-2",
-   "title": "Unit 2",
-   "words": []
+   "title": "Unit 2 · Electric Color Wheel 电动色轮",
+   "words": [
+    {
+     "en": "primary colour",
+     "pos": "",
+     "zh": "原色",
+     "ex": ""
+    },
+    {
+     "en": "secondary colour",
+     "pos": "",
+     "zh": "复色（次色）",
+     "ex": ""
+    },
+    {
+     "en": "tertiary colour",
+     "pos": "",
+     "zh": "第三色",
+     "ex": ""
+    },
+    {
+     "en": "mix",
+     "pos": "",
+     "zh": "混合",
+     "ex": ""
+    },
+    {
+     "en": "blend",
+     "pos": "",
+     "zh": "融合；混合",
+     "ex": ""
+    },
+    {
+     "en": "illusion",
+     "pos": "",
+     "zh": "幻觉；错觉",
+     "ex": ""
+    },
+    {
+     "en": "disc",
+     "pos": "",
+     "zh": "圆盘",
+     "ex": ""
+    },
+    {
+     "en": "spin",
+     "pos": "",
+     "zh": "快速旋转",
+     "ex": ""
+    },
+    {
+     "en": "pulley",
+     "pos": "",
+     "zh": "滑轮",
+     "ex": ""
+    },
+    {
+     "en": "motor",
+     "pos": "",
+     "zh": "电动机",
+     "ex": ""
+    },
+    {
+     "en": "circuit",
+     "pos": "",
+     "zh": "电路",
+     "ex": ""
+    },
+    {
+     "en": "battery",
+     "pos": "",
+     "zh": "电池",
+     "ex": ""
+    },
+    {
+     "en": "crocodile lead",
+     "pos": "",
+     "zh": "鳄鱼夹线",
+     "ex": ""
+    },
+    {
+     "en": "Newton disc",
+     "pos": "",
+     "zh": "牛顿色盘",
+     "ex": ""
+    },
+    {
+     "en": "Maxwell disc",
+     "pos": "",
+     "zh": "麦克斯韦色盘",
+     "ex": ""
+    },
+    {
+     "en": "predict",
+     "pos": "",
+     "zh": "预测",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-3",
-   "title": "Unit 3",
-   "words": []
+   "title": "Unit 3 · Craft Mobile 手工风铃",
+   "words": [
+    {
+     "en": "2D shape",
+     "pos": "",
+     "zh": "平面图形",
+     "ex": ""
+    },
+    {
+     "en": "3D shape",
+     "pos": "",
+     "zh": "立体图形",
+     "ex": ""
+    },
+    {
+     "en": "vertex",
+     "pos": "",
+     "zh": "顶点",
+     "ex": ""
+    },
+    {
+     "en": "edge",
+     "pos": "",
+     "zh": "棱",
+     "ex": ""
+    },
+    {
+     "en": "face",
+     "pos": "",
+     "zh": "面",
+     "ex": ""
+    },
+    {
+     "en": "side",
+     "pos": "",
+     "zh": "边",
+     "ex": ""
+    },
+    {
+     "en": "cube",
+     "pos": "",
+     "zh": "正方体",
+     "ex": ""
+    },
+    {
+     "en": "pyramid",
+     "pos": "",
+     "zh": "棱锥",
+     "ex": ""
+    },
+    {
+     "en": "octahedron",
+     "pos": "",
+     "zh": "八面体",
+     "ex": ""
+    },
+    {
+     "en": "triangle",
+     "pos": "",
+     "zh": "三角形",
+     "ex": ""
+    },
+    {
+     "en": "square",
+     "pos": "",
+     "zh": "正方形",
+     "ex": ""
+    },
+    {
+     "en": "pipe cleaner",
+     "pos": "",
+     "zh": "绒毛吸管",
+     "ex": ""
+    },
+    {
+     "en": "straw",
+     "pos": "",
+     "zh": "吸管",
+     "ex": ""
+    },
+    {
+     "en": "corrugated plastic",
+     "pos": "",
+     "zh": "瓦楞塑料",
+     "ex": ""
+    },
+    {
+     "en": "aluminium wire",
+     "pos": "",
+     "zh": "铝线",
+     "ex": ""
+    },
+    {
+     "en": "stiff",
+     "pos": "",
+     "zh": "坚硬的",
+     "ex": ""
+    },
+    {
+     "en": "flexible",
+     "pos": "",
+     "zh": "柔韧的",
+     "ex": ""
+    },
+    {
+     "en": "ductile",
+     "pos": "",
+     "zh": "可延展的；可拉丝的",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-4",
-   "title": "Unit 4",
-   "words": []
+   "title": "Unit 4 · Build an Eye Model 眼睛模型",
+   "words": [
+    {
+     "en": "iris",
+     "pos": "",
+     "zh": "虹膜",
+     "ex": ""
+    },
+    {
+     "en": "pupil",
+     "pos": "",
+     "zh": "瞳孔",
+     "ex": ""
+    },
+    {
+     "en": "lens",
+     "pos": "",
+     "zh": "晶状体；透镜",
+     "ex": ""
+    },
+    {
+     "en": "cornea",
+     "pos": "",
+     "zh": "角膜",
+     "ex": ""
+    },
+    {
+     "en": "retina",
+     "pos": "",
+     "zh": "视网膜",
+     "ex": ""
+    },
+    {
+     "en": "optic nerve",
+     "pos": "",
+     "zh": "视神经",
+     "ex": ""
+    },
+    {
+     "en": "sight",
+     "pos": "",
+     "zh": "视觉",
+     "ex": ""
+    },
+    {
+     "en": "sense",
+     "pos": "",
+     "zh": "感官",
+     "ex": ""
+    },
+    {
+     "en": "braille",
+     "pos": "",
+     "zh": "盲文",
+     "ex": ""
+    },
+    {
+     "en": "signal",
+     "pos": "",
+     "zh": "信号",
+     "ex": ""
+    },
+    {
+     "en": "brain",
+     "pos": "",
+     "zh": "大脑",
+     "ex": ""
+    },
+    {
+     "en": "image",
+     "pos": "",
+     "zh": "图像；影像",
+     "ex": ""
+    },
+    {
+     "en": "upside down",
+     "pos": "",
+     "zh": "上下颠倒的",
+     "ex": ""
+    },
+    {
+     "en": "focus",
+     "pos": "",
+     "zh": "聚焦；对焦",
+     "ex": ""
+    },
+    {
+     "en": "torch",
+     "pos": "",
+     "zh": "手电筒",
+     "ex": ""
+    },
+    {
+     "en": "transmit",
+     "pos": "",
+     "zh": "传送；传递",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-5",
-   "title": "Unit 5",
-   "words": []
+   "title": "Unit 5 · How Trees ‘Drink’ Water 大树喝水",
+   "words": [
+    {
+     "en": "root",
+     "pos": "",
+     "zh": "根",
+     "ex": ""
+    },
+    {
+     "en": "trunk",
+     "pos": "",
+     "zh": "树干",
+     "ex": ""
+    },
+    {
+     "en": "branch",
+     "pos": "",
+     "zh": "树枝",
+     "ex": ""
+    },
+    {
+     "en": "leaf",
+     "pos": "",
+     "zh": "叶子",
+     "ex": ""
+    },
+    {
+     "en": "capillary action",
+     "pos": "",
+     "zh": "毛细现象",
+     "ex": ""
+    },
+    {
+     "en": "transpiration",
+     "pos": "",
+     "zh": "蒸腾作用",
+     "ex": ""
+    },
+    {
+     "en": "evaporate",
+     "pos": "",
+     "zh": "蒸发",
+     "ex": ""
+    },
+    {
+     "en": "absorb",
+     "pos": "",
+     "zh": "吸收",
+     "ex": ""
+    },
+    {
+     "en": "soil",
+     "pos": "",
+     "zh": "土壤",
+     "ex": ""
+    },
+    {
+     "en": "tube",
+     "pos": "",
+     "zh": "细管",
+     "ex": ""
+    },
+    {
+     "en": "fibre",
+     "pos": "",
+     "zh": "纤维",
+     "ex": ""
+    },
+    {
+     "en": "food colouring",
+     "pos": "",
+     "zh": "食用色素",
+     "ex": ""
+    },
+    {
+     "en": "filter paper",
+     "pos": "",
+     "zh": "滤纸",
+     "ex": ""
+    },
+    {
+     "en": "celery",
+     "pos": "",
+     "zh": "芹菜",
+     "ex": ""
+    },
+    {
+     "en": "water level",
+     "pos": "",
+     "zh": "水位",
+     "ex": ""
+    },
+    {
+     "en": "predict",
+     "pos": "",
+     "zh": "预测",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-6",
-   "title": "Unit 6",
-   "words": []
+   "title": "Unit 6 · Musical Fruit Card 音乐水果贺卡",
+   "words": [
+    {
+     "en": "fruit",
+     "pos": "",
+     "zh": "水果",
+     "ex": ""
+    },
+    {
+     "en": "seed",
+     "pos": "",
+     "zh": "种子",
+     "ex": ""
+    },
+    {
+     "en": "pollinate",
+     "pos": "",
+     "zh": "授粉",
+     "ex": ""
+    },
+    {
+     "en": "greeting card",
+     "pos": "",
+     "zh": "贺卡",
+     "ex": ""
+    },
+    {
+     "en": "occasion",
+     "pos": "",
+     "zh": "场合；节日",
+     "ex": ""
+    },
+    {
+     "en": "birthday",
+     "pos": "",
+     "zh": "生日",
+     "ex": ""
+    },
+    {
+     "en": "envelope",
+     "pos": "",
+     "zh": "信封",
+     "ex": ""
+    },
+    {
+     "en": "record",
+     "pos": "",
+     "zh": "录音",
+     "ex": ""
+    },
+    {
+     "en": "playback",
+     "pos": "",
+     "zh": "回放",
+     "ex": ""
+    },
+    {
+     "en": "microphone",
+     "pos": "",
+     "zh": "麦克风",
+     "ex": ""
+    },
+    {
+     "en": "speaker",
+     "pos": "",
+     "zh": "扬声器",
+     "ex": ""
+    },
+    {
+     "en": "circuit",
+     "pos": "",
+     "zh": "电路",
+     "ex": ""
+    },
+    {
+     "en": "foam sheet",
+     "pos": "",
+     "zh": "泡沫片",
+     "ex": ""
+    },
+    {
+     "en": "felt tip pen",
+     "pos": "",
+     "zh": "彩色马克笔",
+     "ex": ""
+    },
+    {
+     "en": "decorate",
+     "pos": "",
+     "zh": "装饰",
+     "ex": ""
+    },
+    {
+     "en": "recipient",
+     "pos": "",
+     "zh": "收信人",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-7",
-   "title": "Unit 7",
-   "words": []
+   "title": "Unit 7 · Robot Frog 机械青蛙",
+   "words": [
+    {
+     "en": "frog",
+     "pos": "",
+     "zh": "青蛙",
+     "ex": ""
+    },
+    {
+     "en": "swamp",
+     "pos": "",
+     "zh": "沼泽",
+     "ex": ""
+    },
+    {
+     "en": "pond",
+     "pos": "",
+     "zh": "池塘",
+     "ex": ""
+    },
+    {
+     "en": "damp",
+     "pos": "",
+     "zh": "潮湿的",
+     "ex": ""
+    },
+    {
+     "en": "predator",
+     "pos": "",
+     "zh": "天敌；捕食者",
+     "ex": ""
+    },
+    {
+     "en": "jump",
+     "pos": "",
+     "zh": "跳；跳跃",
+     "ex": ""
+    },
+    {
+     "en": "circuit",
+     "pos": "",
+     "zh": "电路",
+     "ex": ""
+    },
+    {
+     "en": "motor",
+     "pos": "",
+     "zh": "电动机",
+     "ex": ""
+    },
+    {
+     "en": "pulley",
+     "pos": "",
+     "zh": "滑轮",
+     "ex": ""
+    },
+    {
+     "en": "turning force",
+     "pos": "",
+     "zh": "转动力；扭矩",
+     "ex": ""
+    },
+    {
+     "en": "cam",
+     "pos": "",
+     "zh": "凸轮",
+     "ex": ""
+    },
+    {
+     "en": "axle",
+     "pos": "",
+     "zh": "轴",
+     "ex": ""
+    },
+    {
+     "en": "wheel",
+     "pos": "",
+     "zh": "轮子",
+     "ex": ""
+    },
+    {
+     "en": "frame",
+     "pos": "",
+     "zh": "框架",
+     "ex": ""
+    },
+    {
+     "en": "rubber band",
+     "pos": "",
+     "zh": "橡皮筋",
+     "ex": ""
+    },
+    {
+     "en": "template",
+     "pos": "",
+     "zh": "模板",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-8",
-   "title": "Unit 8",
-   "words": []
+   "title": "Unit 8 · Weather Station 气象站",
+   "words": [
+    {
+     "en": "weather",
+     "pos": "",
+     "zh": "天气",
+     "ex": ""
+    },
+    {
+     "en": "forecast",
+     "pos": "",
+     "zh": "预报",
+     "ex": ""
+    },
+    {
+     "en": "instrument",
+     "pos": "",
+     "zh": "仪器",
+     "ex": ""
+    },
+    {
+     "en": "rain gauge",
+     "pos": "",
+     "zh": "雨量计",
+     "ex": ""
+    },
+    {
+     "en": "thermometer",
+     "pos": "",
+     "zh": "温度计",
+     "ex": ""
+    },
+    {
+     "en": "wind vane",
+     "pos": "",
+     "zh": "风向标",
+     "ex": ""
+    },
+    {
+     "en": "anemometer",
+     "pos": "",
+     "zh": "风速计；风车",
+     "ex": ""
+    },
+    {
+     "en": "rainfall",
+     "pos": "",
+     "zh": "降雨量",
+     "ex": ""
+    },
+    {
+     "en": "temperature",
+     "pos": "",
+     "zh": "温度",
+     "ex": ""
+    },
+    {
+     "en": "wind speed",
+     "pos": "",
+     "zh": "风速",
+     "ex": ""
+    },
+    {
+     "en": "wind direction",
+     "pos": "",
+     "zh": "风向",
+     "ex": ""
+    },
+    {
+     "en": "measure",
+     "pos": "",
+     "zh": "测量",
+     "ex": ""
+    },
+    {
+     "en": "compass",
+     "pos": "",
+     "zh": "指南针；罗盘",
+     "ex": ""
+    },
+    {
+     "en": "data",
+     "pos": "",
+     "zh": "数据",
+     "ex": ""
+    },
+    {
+     "en": "survey",
+     "pos": "",
+     "zh": "观测；调查",
+     "ex": ""
+    },
+    {
+     "en": "record",
+     "pos": "",
+     "zh": "记录",
+     "ex": ""
+    }
+   ]
   }
  ]
 }

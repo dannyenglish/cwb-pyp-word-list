@@ -5,43 +5,735 @@
  "groups": [
   {
    "id": "unit-1",
-   "title": "Unit 1",
-   "words": []
+   "title": "Unit 1 · Building Tower Bridge 建造塔桥",
+   "words": [
+    {
+     "en": "abutment",
+     "pos": "",
+     "zh": "桥台",
+     "ex": ""
+    },
+    {
+     "en": "pier",
+     "pos": "",
+     "zh": "桥墩",
+     "ex": ""
+    },
+    {
+     "en": "arch",
+     "pos": "",
+     "zh": "拱形（结构）",
+     "ex": ""
+    },
+    {
+     "en": "stable",
+     "pos": "",
+     "zh": "稳定的",
+     "ex": ""
+    },
+    {
+     "en": "beam",
+     "pos": "",
+     "zh": "梁、栋梁",
+     "ex": ""
+    },
+    {
+     "en": "steel",
+     "pos": "",
+     "zh": "钢材",
+     "ex": ""
+    },
+    {
+     "en": "cable",
+     "pos": "",
+     "zh": "缆索",
+     "ex": ""
+    },
+    {
+     "en": "suspender",
+     "pos": "",
+     "zh": "悬索、吊索",
+     "ex": ""
+    },
+    {
+     "en": "compression",
+     "pos": "",
+     "zh": "压力",
+     "ex": ""
+    },
+    {
+     "en": "tension",
+     "pos": "",
+     "zh": "拉力",
+     "ex": ""
+    },
+    {
+     "en": "concrete",
+     "pos": "",
+     "zh": "混凝土",
+     "ex": ""
+    },
+    {
+     "en": "tower",
+     "pos": "",
+     "zh": "塔架、塔楼",
+     "ex": ""
+    },
+    {
+     "en": "deck",
+     "pos": "",
+     "zh": "桥面",
+     "ex": ""
+    },
+    {
+     "en": "truss",
+     "pos": "",
+     "zh": "桁架",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-2",
-   "title": "Unit 2",
-   "words": []
+   "title": "Unit 2 · Combination Padlock 数字密码锁",
+   "words": [
+    {
+     "en": "abacus",
+     "pos": "",
+     "zh": "算盘",
+     "ex": ""
+    },
+    {
+     "en": "keyway",
+     "pos": "",
+     "zh": "钥匙槽",
+     "ex": ""
+    },
+    {
+     "en": "chance",
+     "pos": "",
+     "zh": "机会、概率",
+     "ex": ""
+    },
+    {
+     "en": "number system",
+     "pos": "",
+     "zh": "数字系统",
+     "ex": ""
+    },
+    {
+     "en": "combination",
+     "pos": "",
+     "zh": "组合；开锁密码",
+     "ex": ""
+    },
+    {
+     "en": "secure",
+     "pos": "",
+     "zh": "安全的",
+     "ex": ""
+    },
+    {
+     "en": "dial",
+     "pos": "",
+     "zh": "转盘",
+     "ex": ""
+    },
+    {
+     "en": "sequence",
+     "pos": "",
+     "zh": "顺序；一连串",
+     "ex": ""
+    },
+    {
+     "en": "digit",
+     "pos": "",
+     "zh": "数字（0 到 9）",
+     "ex": ""
+    },
+    {
+     "en": "shackle",
+     "pos": "",
+     "zh": "锁扣",
+     "ex": ""
+    },
+    {
+     "en": "guess",
+     "pos": "",
+     "zh": "猜测",
+     "ex": ""
+    },
+    {
+     "en": "symbol",
+     "pos": "",
+     "zh": "符号",
+     "ex": ""
+    },
+    {
+     "en": "key",
+     "pos": "",
+     "zh": "钥匙",
+     "ex": ""
+    },
+    {
+     "en": "tally mark",
+     "pos": "",
+     "zh": "计数符号",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-3",
-   "title": "Unit 3",
-   "words": []
+   "title": "Unit 3 · Lunar Rover 月球探测车",
+   "words": [
+    {
+     "en": "antenna",
+     "pos": "",
+     "zh": "天线",
+     "ex": ""
+    },
+    {
+     "en": "planet",
+     "pos": "",
+     "zh": "行星",
+     "ex": ""
+    },
+    {
+     "en": "atmosphere",
+     "pos": "",
+     "zh": "大气层",
+     "ex": ""
+    },
+    {
+     "en": "probe",
+     "pos": "",
+     "zh": "探测器",
+     "ex": ""
+    },
+    {
+     "en": "axle",
+     "pos": "",
+     "zh": "轴",
+     "ex": ""
+    },
+    {
+     "en": "robust",
+     "pos": "",
+     "zh": "坚固的、结实的",
+     "ex": ""
+    },
+    {
+     "en": "bearing",
+     "pos": "",
+     "zh": "轴承",
+     "ex": ""
+    },
+    {
+     "en": "satellite",
+     "pos": "",
+     "zh": "卫星",
+     "ex": ""
+    },
+    {
+     "en": "breathable",
+     "pos": "",
+     "zh": "适宜人类呼吸的",
+     "ex": ""
+    },
+    {
+     "en": "solar system",
+     "pos": "",
+     "zh": "太阳系",
+     "ex": ""
+    },
+    {
+     "en": "chassis",
+     "pos": "",
+     "zh": "底盘",
+     "ex": ""
+    },
+    {
+     "en": "steer",
+     "pos": "",
+     "zh": "驾驶（交通工具）",
+     "ex": ""
+    },
+    {
+     "en": "extreme",
+     "pos": "",
+     "zh": "极端的",
+     "ex": ""
+    },
+    {
+     "en": "torque",
+     "pos": "",
+     "zh": "扭矩",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-4",
-   "title": "Unit 4",
-   "words": []
+   "title": "Unit 4 · Paper Plane Launcher 纸飞机发射器",
+   "words": [
+    {
+     "en": "drag",
+     "pos": "",
+     "zh": "阻力",
+     "ex": ""
+    },
+    {
+     "en": "lift",
+     "pos": "",
+     "zh": "升力",
+     "ex": ""
+    },
+    {
+     "en": "engine",
+     "pos": "",
+     "zh": "发动机",
+     "ex": ""
+    },
+    {
+     "en": "parallel circuit",
+     "pos": "",
+     "zh": "并联电路",
+     "ex": ""
+    },
+    {
+     "en": "flight",
+     "pos": "",
+     "zh": "飞行",
+     "ex": ""
+    },
+    {
+     "en": "passenger",
+     "pos": "",
+     "zh": "乘客",
+     "ex": ""
+    },
+    {
+     "en": "fuselage",
+     "pos": "",
+     "zh": "飞机机身",
+     "ex": ""
+    },
+    {
+     "en": "series circuit",
+     "pos": "",
+     "zh": "串联电路",
+     "ex": ""
+    },
+    {
+     "en": "glider",
+     "pos": "",
+     "zh": "滑翔机",
+     "ex": ""
+    },
+    {
+     "en": "thrust",
+     "pos": "",
+     "zh": "推力、驱动力",
+     "ex": ""
+    },
+    {
+     "en": "hot-air balloon",
+     "pos": "",
+     "zh": "热气球",
+     "ex": ""
+    },
+    {
+     "en": "volt",
+     "pos": "",
+     "zh": "伏特（电压单位）",
+     "ex": ""
+    },
+    {
+     "en": "launch",
+     "pos": "",
+     "zh": "发射",
+     "ex": ""
+    },
+    {
+     "en": "weight",
+     "pos": "",
+     "zh": "重力、重量",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-5",
-   "title": "Unit 5",
-   "words": []
+   "title": "Unit 5 · Shadow Puppet Theater 皮影戏",
+   "words": [
+    {
+     "en": "animated",
+     "pos": "",
+     "zh": "能活动的",
+     "ex": ""
+    },
+    {
+     "en": "opaque",
+     "pos": "",
+     "zh": "不透明的",
+     "ex": ""
+    },
+    {
+     "en": "block",
+     "pos": "",
+     "zh": "阻挡",
+     "ex": ""
+    },
+    {
+     "en": "puppeteer",
+     "pos": "",
+     "zh": "皮影戏艺师",
+     "ex": ""
+    },
+    {
+     "en": "cast",
+     "pos": "",
+     "zh": "把（光或影）投向",
+     "ex": ""
+    },
+    {
+     "en": "scenery",
+     "pos": "",
+     "zh": "（舞台）布景",
+     "ex": ""
+    },
+    {
+     "en": "dimension",
+     "pos": "",
+     "zh": "维度",
+     "ex": ""
+    },
+    {
+     "en": "shadow",
+     "pos": "",
+     "zh": "影子",
+     "ex": ""
+    },
+    {
+     "en": "interfere with",
+     "pos": "",
+     "zh": "妨碍、干扰",
+     "ex": ""
+    },
+    {
+     "en": "shadow puppetry",
+     "pos": "",
+     "zh": "皮影戏、影子戏",
+     "ex": ""
+    },
+    {
+     "en": "light",
+     "pos": "",
+     "zh": "光",
+     "ex": ""
+    },
+    {
+     "en": "storyboard",
+     "pos": "",
+     "zh": "故事板",
+     "ex": ""
+    },
+    {
+     "en": "narrate",
+     "pos": "",
+     "zh": "讲（故事）",
+     "ex": ""
+    },
+    {
+     "en": "translucent",
+     "pos": "",
+     "zh": "半透明的",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-6",
-   "title": "Unit 6",
-   "words": []
+   "title": "Unit 6 · Building a Foosball Table 桌上足球机",
+   "words": [
+    {
+     "en": "balance",
+     "pos": "",
+     "zh": "平衡感；保持平衡",
+     "ex": ""
+    },
+    {
+     "en": "sense",
+     "pos": "",
+     "zh": "感官",
+     "ex": ""
+    },
+    {
+     "en": "detect",
+     "pos": "",
+     "zh": "探测",
+     "ex": ""
+    },
+    {
+     "en": "sight",
+     "pos": "",
+     "zh": "视觉",
+     "ex": ""
+    },
+    {
+     "en": "foosball",
+     "pos": "",
+     "zh": "桌上足球",
+     "ex": ""
+    },
+    {
+     "en": "signal",
+     "pos": "",
+     "zh": "信号",
+     "ex": ""
+    },
+    {
+     "en": "friction",
+     "pos": "",
+     "zh": "摩擦力",
+     "ex": ""
+    },
+    {
+     "en": "smell",
+     "pos": "",
+     "zh": "嗅觉",
+     "ex": ""
+    },
+    {
+     "en": "goalkeeper",
+     "pos": "",
+     "zh": "守门员",
+     "ex": ""
+    },
+    {
+     "en": "stiff",
+     "pos": "",
+     "zh": "刚硬的、不易弯曲的",
+     "ex": ""
+    },
+    {
+     "en": "hearing",
+     "pos": "",
+     "zh": "听觉",
+     "ex": ""
+    },
+    {
+     "en": "strong",
+     "pos": "",
+     "zh": "坚固结实的",
+     "ex": ""
+    },
+    {
+     "en": "nerve",
+     "pos": "",
+     "zh": "神经",
+     "ex": ""
+    },
+    {
+     "en": "taste",
+     "pos": "",
+     "zh": "味觉",
+     "ex": ""
+    },
+    {
+     "en": "receptor cell",
+     "pos": "",
+     "zh": "感受器细胞",
+     "ex": ""
+    },
+    {
+     "en": "touch",
+     "pos": "",
+     "zh": "触觉",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-7",
-   "title": "Unit 7",
-   "words": []
+   "title": "Unit 7 · Air Filter Model 空气过滤器模型",
+   "words": [
+    {
+     "en": "bacteria",
+     "pos": "",
+     "zh": "细菌",
+     "ex": ""
+    },
+    {
+     "en": "layer",
+     "pos": "",
+     "zh": "层",
+     "ex": ""
+    },
+    {
+     "en": "ducting",
+     "pos": "",
+     "zh": "通风管、管道",
+     "ex": ""
+    },
+    {
+     "en": "mask",
+     "pos": "",
+     "zh": "口罩、面罩",
+     "ex": ""
+    },
+    {
+     "en": "fan",
+     "pos": "",
+     "zh": "风扇",
+     "ex": ""
+    },
+    {
+     "en": "particle",
+     "pos": "",
+     "zh": "颗粒物",
+     "ex": ""
+    },
+    {
+     "en": "filter mesh",
+     "pos": "",
+     "zh": "过滤网",
+     "ex": ""
+    },
+    {
+     "en": "protozoa",
+     "pos": "",
+     "zh": "原生动物",
+     "ex": ""
+    },
+    {
+     "en": "fungi",
+     "pos": "",
+     "zh": "真菌",
+     "ex": ""
+    },
+    {
+     "en": "spread",
+     "pos": "",
+     "zh": "传播、散布",
+     "ex": ""
+    },
+    {
+     "en": "germs",
+     "pos": "",
+     "zh": "病菌",
+     "ex": ""
+    },
+    {
+     "en": "vaccinate",
+     "pos": "",
+     "zh": "给……接种疫苗",
+     "ex": ""
+    },
+    {
+     "en": "infection",
+     "pos": "",
+     "zh": "感染",
+     "ex": ""
+    },
+    {
+     "en": "virus",
+     "pos": "",
+     "zh": "病毒",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-8",
-   "title": "Unit 8",
-   "words": []
+   "title": "Unit 8 · Chair-o-plane 旋转飞椅",
+   "words": [
+    {
+     "en": "centrifugal force",
+     "pos": "",
+     "zh": "离心力",
+     "ex": ""
+    },
+    {
+     "en": "gravitational force",
+     "pos": "",
+     "zh": "重力",
+     "ex": ""
+    },
+    {
+     "en": "centripetal force",
+     "pos": "",
+     "zh": "向心力",
+     "ex": ""
+    },
+    {
+     "en": "pillar",
+     "pos": "",
+     "zh": "支柱",
+     "ex": ""
+    },
+    {
+     "en": "chain",
+     "pos": "",
+     "zh": "链条",
+     "ex": ""
+    },
+    {
+     "en": "rotate",
+     "pos": "",
+     "zh": "（使）旋转、（使）转动",
+     "ex": ""
+    },
+    {
+     "en": "circular motion",
+     "pos": "",
+     "zh": "圆周运动",
+     "ex": ""
+    },
+    {
+     "en": "spin",
+     "pos": "",
+     "zh": "（快速）旋转",
+     "ex": ""
+    },
+    {
+     "en": "constant",
+     "pos": "",
+     "zh": "恒久不变的",
+     "ex": ""
+    },
+    {
+     "en": "stationary",
+     "pos": "",
+     "zh": "静止的、稳定的",
+     "ex": ""
+    },
+    {
+     "en": "fairground",
+     "pos": "",
+     "zh": "露天游乐场",
+     "ex": ""
+    },
+    {
+     "en": "swing",
+     "pos": "",
+     "zh": "摆动、摇晃",
+     "ex": ""
+    },
+    {
+     "en": "force",
+     "pos": "",
+     "zh": "力",
+     "ex": ""
+    },
+    {
+     "en": "thrilling",
+     "pos": "",
+     "zh": "刺激的、令人兴奋的",
+     "ex": ""
+    }
+   ]
   }
  ]
 }

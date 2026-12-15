@@ -69,7 +69,7 @@ C_LEVELS.append(("starters", "Starters", "Pre A1 · Cambridge English Qualificat
         W("apple", "n.", "苹果"), W("banana", "n.", "香蕉"), W("bread", "n.", "面包"),
         W("cake", "n.", "蛋糕"), W("carrot", "n.", "胡萝卜"), W("cheese", "n.", "奶酪"),
         W("chips", "n.", "薯条"), W("egg", "n.", "鸡蛋"), W("ice cream", "n.", "冰淇淋"),
-        W("juice", "n.", "果汁"), W("milk", "n.", "牛奶"), W("orange", "n.", "橙子"),
+        W("juice", "n.", "果汁"), W("milk", "n.", "牛奶"),
         W("potato", "n.", "土豆"), W("rice", "n.", "米饭"), W("tomato", "n.", "西红柿"),
         W("water", "n.", "水"), W("burger", "n.", "汉堡"), W("sandwich", "n.", "三明治"),
         W("sausage", "n.", "香肠"), W("lemon", "n.", "柠檬"), W("mango", "n.", "芒果"),
@@ -449,6 +449,14 @@ CS_SAMPLE = [
     W("grow", "v.", "生长"), W("living thing", "n.", "生物"), W("habitat", "n.", "栖息地"),
 ]
 
+# Keep Cambridge source-data merges stable when the seed script is re-run.
+for _i, (_cid, _title, _subtitle, _groups) in enumerate(C_LEVELS):
+    if _cid in ("starters", "movers", "flyers"):
+        _path = os.path.join(BASE, "cambridge", _cid + ".json")
+        if os.path.exists(_path):
+            with open(_path, "r", encoding="utf-8") as _file:
+                _data = json.load(_file)
+            C_LEVELS[_i] = (_cid, _data["title"], _data["subtitle"], _data["groups"])
 
 def main():
     print("Writing data/ ...")
@@ -472,9 +480,17 @@ def main():
 
     cs = []
     for gid, title, sub in CS_GRADES:
-        groups = [group("unit-1", "Unit 1", CS_SAMPLE if gid == "grade-1" else [])]
-        for u in range(2, 9):
-            groups.append(group(f"unit-{u}", f"Unit {u}", []))
+        crest_path = os.path.join(BASE, "crest-science", gid + ".json")
+        if os.path.exists(crest_path):
+            with open(crest_path, "r", encoding="utf-8") as crest_file:
+                existing = json.load(crest_file)
+            groups = existing["groups"]
+            title = existing["title"]
+            sub = existing["subtitle"]
+        else:
+            groups = [group("unit-1", "Unit 1", CS_SAMPLE if gid == "grade-1" else [])]
+            for u in range(2, 9):
+                groups.append(group(f"unit-{u}", f"Unit {u}", []))
         dump(f"crest-science/{gid}.json", {"id": gid, "title": title, "subtitle": sub, "groups": groups})
         total = sum(len(g["words"]) for g in groups)
         cs.append({"id": gid, "title": title, "subtitle": sub,

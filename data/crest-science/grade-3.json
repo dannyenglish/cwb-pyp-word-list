@@ -5,43 +5,771 @@
  "groups": [
   {
    "id": "unit-1",
-   "title": "Unit 1",
-   "words": []
+   "title": "Unit 1 · Artificial Leg 人造腿",
+   "words": [
+    {
+     "en": "arm",
+     "pos": "",
+     "zh": "手臂",
+     "ex": ""
+    },
+    {
+     "en": "movement",
+     "pos": "",
+     "zh": "动作、运动",
+     "ex": ""
+    },
+    {
+     "en": "artificial",
+     "pos": "",
+     "zh": "人造的",
+     "ex": ""
+    },
+    {
+     "en": "muscle",
+     "pos": "",
+     "zh": "肌肉",
+     "ex": ""
+    },
+    {
+     "en": "biceps",
+     "pos": "",
+     "zh": "肱二头肌",
+     "ex": ""
+    },
+    {
+     "en": "muscular system",
+     "pos": "",
+     "zh": "肌肉系统",
+     "ex": ""
+    },
+    {
+     "en": "bone",
+     "pos": "",
+     "zh": "骨、骨骼",
+     "ex": ""
+    },
+    {
+     "en": "quadriceps",
+     "pos": "",
+     "zh": "股四头肌",
+     "ex": ""
+    },
+    {
+     "en": "cardiac muscle",
+     "pos": "",
+     "zh": "心肌",
+     "ex": ""
+    },
+    {
+     "en": "relax",
+     "pos": "",
+     "zh": "舒张",
+     "ex": ""
+    },
+    {
+     "en": "contract",
+     "pos": "",
+     "zh": "收缩",
+     "ex": ""
+    },
+    {
+     "en": "skeletal muscle",
+     "pos": "",
+     "zh": "骨骼肌",
+     "ex": ""
+    },
+    {
+     "en": "hamstring",
+     "pos": "",
+     "zh": "腘绳肌",
+     "ex": ""
+    },
+    {
+     "en": "smooth muscle",
+     "pos": "",
+     "zh": "平滑肌",
+     "ex": ""
+    },
+    {
+     "en": "leg",
+     "pos": "",
+     "zh": "腿",
+     "ex": ""
+    },
+    {
+     "en": "triceps",
+     "pos": "",
+     "zh": "肱三头肌",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-2",
-   "title": "Unit 2",
-   "words": []
+   "title": "Unit 2 · Create ‘Fossils’ 制作“化石”",
+   "words": [
+    {
+     "en": "bury",
+     "pos": "",
+     "zh": "掩埋",
+     "ex": ""
+    },
+    {
+     "en": "plaster of Paris",
+     "pos": "",
+     "zh": "熟石膏",
+     "ex": ""
+    },
+    {
+     "en": "coral",
+     "pos": "",
+     "zh": "珊瑚",
+     "ex": ""
+    },
+    {
+     "en": "relic",
+     "pos": "",
+     "zh": "遗物、遗迹",
+     "ex": ""
+    },
+    {
+     "en": "dinosaur",
+     "pos": "",
+     "zh": "恐龙",
+     "ex": ""
+    },
+    {
+     "en": "remain",
+     "pos": "",
+     "zh": "留存",
+     "ex": ""
+    },
+    {
+     "en": "extinct",
+     "pos": "",
+     "zh": "灭绝的、绝种的",
+     "ex": ""
+    },
+    {
+     "en": "rock",
+     "pos": "",
+     "zh": "岩石",
+     "ex": ""
+    },
+    {
+     "en": "fossilize",
+     "pos": "",
+     "zh": "石化",
+     "ex": ""
+    },
+    {
+     "en": "rock layer",
+     "pos": "",
+     "zh": "岩层",
+     "ex": ""
+    },
+    {
+     "en": "fossil",
+     "pos": "",
+     "zh": "化石",
+     "ex": ""
+    },
+    {
+     "en": "shell",
+     "pos": "",
+     "zh": "外壳、贝壳",
+     "ex": ""
+    },
+    {
+     "en": "living thing",
+     "pos": "",
+     "zh": "生物",
+     "ex": ""
+    },
+    {
+     "en": "squeeze",
+     "pos": "",
+     "zh": "挤压",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-3",
-   "title": "Unit 3",
-   "words": []
+   "title": "Unit 3 · Make a Glowing Mask 制作发光面具",
+   "words": [
+    {
+     "en": "battery",
+     "pos": "",
+     "zh": "电池",
+     "ex": ""
+    },
+    {
+     "en": "glow",
+     "pos": "",
+     "zh": "发光",
+     "ex": ""
+    },
+    {
+     "en": "connect",
+     "pos": "",
+     "zh": "连接",
+     "ex": ""
+    },
+    {
+     "en": "mask",
+     "pos": "",
+     "zh": "面具",
+     "ex": ""
+    },
+    {
+     "en": "electric circuit",
+     "pos": "",
+     "zh": "电路",
+     "ex": ""
+    },
+    {
+     "en": "parallel circuit",
+     "pos": "",
+     "zh": "并联电路",
+     "ex": ""
+    },
+    {
+     "en": "electrical conductor",
+     "pos": "",
+     "zh": "导电体",
+     "ex": ""
+    },
+    {
+     "en": "resistor",
+     "pos": "",
+     "zh": "电阻器",
+     "ex": ""
+    },
+    {
+     "en": "electrical insulator",
+     "pos": "",
+     "zh": "绝缘体",
+     "ex": ""
+    },
+    {
+     "en": "series circuit",
+     "pos": "",
+     "zh": "串联电路",
+     "ex": ""
+    },
+    {
+     "en": "electricity",
+     "pos": "",
+     "zh": "电",
+     "ex": ""
+    },
+    {
+     "en": "switch",
+     "pos": "",
+     "zh": "开关",
+     "ex": ""
+    },
+    {
+     "en": "flow",
+     "pos": "",
+     "zh": "流动",
+     "ex": ""
+    },
+    {
+     "en": "template",
+     "pos": "",
+     "zh": "模板",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-4",
-   "title": "Unit 4",
-   "words": []
+   "title": "Unit 4 · Build and Launch a Rocket 制作并发射火箭",
+   "words": [
+    {
+     "en": "air resistance",
+     "pos": "",
+     "zh": "空气阻力",
+     "ex": ""
+    },
+    {
+     "en": "reaction force",
+     "pos": "",
+     "zh": "反作用力",
+     "ex": ""
+    },
+    {
+     "en": "astronaut",
+     "pos": "",
+     "zh": "宇航员",
+     "ex": ""
+    },
+    {
+     "en": "rocket",
+     "pos": "",
+     "zh": "火箭",
+     "ex": ""
+    },
+    {
+     "en": "Earth",
+     "pos": "",
+     "zh": "地球",
+     "ex": ""
+    },
+    {
+     "en": "satellite",
+     "pos": "",
+     "zh": "人造卫星",
+     "ex": ""
+    },
+    {
+     "en": "fin",
+     "pos": "",
+     "zh": "尾翼",
+     "ex": ""
+    },
+    {
+     "en": "space station",
+     "pos": "",
+     "zh": "空间站",
+     "ex": ""
+    },
+    {
+     "en": "gravity",
+     "pos": "",
+     "zh": "重力",
+     "ex": ""
+    },
+    {
+     "en": "spacecraft",
+     "pos": "",
+     "zh": "宇宙飞船",
+     "ex": ""
+    },
+    {
+     "en": "launch",
+     "pos": "",
+     "zh": "发射",
+     "ex": ""
+    },
+    {
+     "en": "space",
+     "pos": "",
+     "zh": "太空",
+     "ex": ""
+    },
+    {
+     "en": "opposite",
+     "pos": "",
+     "zh": "相反的",
+     "ex": ""
+    },
+    {
+     "en": "streamlined",
+     "pos": "",
+     "zh": "成流线型的",
+     "ex": ""
+    },
+    {
+     "en": "planet",
+     "pos": "",
+     "zh": "行星",
+     "ex": ""
+    },
+    {
+     "en": "thrust",
+     "pos": "",
+     "zh": "推力",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-5",
-   "title": "Unit 5",
-   "words": []
+   "title": "Unit 5 · Beat the Flood 战胜洪水",
+   "words": [
+    {
+     "en": "absorb",
+     "pos": "",
+     "zh": "吸收",
+     "ex": ""
+    },
+    {
+     "en": "fossil fuel",
+     "pos": "",
+     "zh": "化石燃料",
+     "ex": ""
+    },
+    {
+     "en": "atmosphere",
+     "pos": "",
+     "zh": "大气层",
+     "ex": ""
+    },
+    {
+     "en": "gas",
+     "pos": "",
+     "zh": "气体、天然气",
+     "ex": ""
+    },
+    {
+     "en": "carbon dioxide",
+     "pos": "",
+     "zh": "二氧化碳",
+     "ex": ""
+    },
+    {
+     "en": "global warming",
+     "pos": "",
+     "zh": "全球变暖",
+     "ex": ""
+    },
+    {
+     "en": "climate change",
+     "pos": "",
+     "zh": "气候变化",
+     "ex": ""
+    },
+    {
+     "en": "greenhouse effect",
+     "pos": "",
+     "zh": "温室效应",
+     "ex": ""
+    },
+    {
+     "en": "coal",
+     "pos": "",
+     "zh": "煤炭",
+     "ex": ""
+    },
+    {
+     "en": "melt",
+     "pos": "",
+     "zh": "融化",
+     "ex": ""
+    },
+    {
+     "en": "drought",
+     "pos": "",
+     "zh": "干旱",
+     "ex": ""
+    },
+    {
+     "en": "oil",
+     "pos": "",
+     "zh": "石油",
+     "ex": ""
+    },
+    {
+     "en": "extreme weather",
+     "pos": "",
+     "zh": "极端天气",
+     "ex": ""
+    },
+    {
+     "en": "release",
+     "pos": "",
+     "zh": "释出",
+     "ex": ""
+    },
+    {
+     "en": "flood wall",
+     "pos": "",
+     "zh": "防洪墙",
+     "ex": ""
+    },
+    {
+     "en": "sandbag",
+     "pos": "",
+     "zh": "沙袋",
+     "ex": ""
+    },
+    {
+     "en": "flood",
+     "pos": "",
+     "zh": "洪水",
+     "ex": ""
+    },
+    {
+     "en": "storm",
+     "pos": "",
+     "zh": "风暴",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-6",
-   "title": "Unit 6",
-   "words": []
+   "title": "Unit 6 · Design and Make a 3D Logo 设计并制作3D徽标",
+   "words": [
+    {
+     "en": "brand",
+     "pos": "",
+     "zh": "品牌",
+     "ex": ""
+    },
+    {
+     "en": "logo",
+     "pos": "",
+     "zh": "徽标",
+     "ex": ""
+    },
+    {
+     "en": "characteristic",
+     "pos": "",
+     "zh": "特征",
+     "ex": ""
+    },
+    {
+     "en": "memorable",
+     "pos": "",
+     "zh": "难忘的",
+     "ex": ""
+    },
+    {
+     "en": "convey",
+     "pos": "",
+     "zh": "传递",
+     "ex": ""
+    },
+    {
+     "en": "message",
+     "pos": "",
+     "zh": "信息",
+     "ex": ""
+    },
+    {
+     "en": "customer",
+     "pos": "",
+     "zh": "客户",
+     "ex": ""
+    },
+    {
+     "en": "product",
+     "pos": "",
+     "zh": "产品",
+     "ex": ""
+    },
+    {
+     "en": "design",
+     "pos": "",
+     "zh": "设计",
+     "ex": ""
+    },
+    {
+     "en": "remember",
+     "pos": "",
+     "zh": "记住",
+     "ex": ""
+    },
+    {
+     "en": "impression",
+     "pos": "",
+     "zh": "印象",
+     "ex": ""
+    },
+    {
+     "en": "symbol",
+     "pos": "",
+     "zh": "象征",
+     "ex": ""
+    },
+    {
+     "en": "LED",
+     "pos": "",
+     "zh": "发光二极管",
+     "ex": ""
+    },
+    {
+     "en": "unique",
+     "pos": "",
+     "zh": "独特的",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-7",
-   "title": "Unit 7",
-   "words": []
+   "title": "Unit 7 · Ocean Cleanup Device 海洋清洁装置",
+   "words": [
+    {
+     "en": "buoyant",
+     "pos": "",
+     "zh": "可漂浮的",
+     "ex": ""
+    },
+    {
+     "en": "plastic",
+     "pos": "",
+     "zh": "塑料",
+     "ex": ""
+    },
+    {
+     "en": "degrade",
+     "pos": "",
+     "zh": "降解",
+     "ex": ""
+    },
+    {
+     "en": "pollution",
+     "pos": "",
+     "zh": "污染",
+     "ex": ""
+    },
+    {
+     "en": "device",
+     "pos": "",
+     "zh": "装置",
+     "ex": ""
+    },
+    {
+     "en": "recycle",
+     "pos": "",
+     "zh": "再循环、回收再用",
+     "ex": ""
+    },
+    {
+     "en": "ecosystem",
+     "pos": "",
+     "zh": "生态系统",
+     "ex": ""
+    },
+    {
+     "en": "reduce",
+     "pos": "",
+     "zh": "减少",
+     "ex": ""
+    },
+    {
+     "en": "marine animal",
+     "pos": "",
+     "zh": "海洋生物",
+     "ex": ""
+    },
+    {
+     "en": "reusable",
+     "pos": "",
+     "zh": "可重复使用的",
+     "ex": ""
+    },
+    {
+     "en": "ocean",
+     "pos": "",
+     "zh": "海洋",
+     "ex": ""
+    },
+    {
+     "en": "reuse",
+     "pos": "",
+     "zh": "再利用",
+     "ex": ""
+    },
+    {
+     "en": "packaging",
+     "pos": "",
+     "zh": "包装",
+     "ex": ""
+    },
+    {
+     "en": "threaten",
+     "pos": "",
+     "zh": "威胁",
+     "ex": ""
+    }
+   ]
   },
   {
    "id": "unit-8",
-   "title": "Unit 8",
-   "words": []
+   "title": "Unit 8 · Sound 声音",
+   "words": [
+    {
+     "en": "adjust",
+     "pos": "",
+     "zh": "调整",
+     "ex": ""
+    },
+    {
+     "en": "sound",
+     "pos": "",
+     "zh": "声音",
+     "ex": ""
+    },
+    {
+     "en": "air particle",
+     "pos": "",
+     "zh": "空气粒子",
+     "ex": ""
+    },
+    {
+     "en": "string",
+     "pos": "",
+     "zh": "琴弦",
+     "ex": ""
+    },
+    {
+     "en": "guitar",
+     "pos": "",
+     "zh": "吉他",
+     "ex": ""
+    },
+    {
+     "en": "transmit",
+     "pos": "",
+     "zh": "传播",
+     "ex": ""
+    },
+    {
+     "en": "pitch",
+     "pos": "",
+     "zh": "音调",
+     "ex": ""
+    },
+    {
+     "en": "tune",
+     "pos": "",
+     "zh": "为（乐器）调音",
+     "ex": ""
+    },
+    {
+     "en": "pluck",
+     "pos": "",
+     "zh": "弹拨",
+     "ex": ""
+    },
+    {
+     "en": "vibrate",
+     "pos": "",
+     "zh": "振动",
+     "ex": ""
+    },
+    {
+     "en": "produce",
+     "pos": "",
+     "zh": "产生",
+     "ex": ""
+    },
+    {
+     "en": "vocal cords",
+     "pos": "",
+     "zh": "声带",
+     "ex": ""
+    },
+    {
+     "en": "solid",
+     "pos": "",
+     "zh": "固体",
+     "ex": ""
+    },
+    {
+     "en": "wave",
+     "pos": "",
+     "zh": "波、波浪",
+     "ex": ""
+    }
+   ]
   }
  ]
 }
