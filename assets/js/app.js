@@ -174,9 +174,6 @@
       sb.appendChild(box);
     });
 
-    sb.appendChild(el("div", "nav-section", `
-      <a class="nav-item" href="#/about"><span>ℹ️ 说明</span></a>
-    `));
   }
 
   /* --------------------------------------------------------------- home -- */
@@ -474,8 +471,6 @@
     } else if (hash.startsWith("#/s/")) {
       renderSection(decodeURIComponent(hash.slice(4)));
       renderSidebar();
-    } else if (hash === "#/about") {
-      renderAbout();
     } else if (hash.startsWith("#/search/")) {
       await globalSearch(decodeURIComponent(hash.slice(9)));
     } else {
@@ -485,20 +480,6 @@
     }
     $("#sidebar").classList.remove("open");
     window.scrollTo({ top: 0 });
-  }
-
-  function renderAbout() {
-    $("#content").innerHTML = `
-      <div class="page-head">
-        <div class="page-eyebrow">About</div>
-        <h1 class="page-title">关于这个词表站</h1>
-      </div>
-      <div class="group" style="max-width:64ch">
-        <p><b>结构</b>：三大体系 → 级别/册 → 单元/主题 → 词条。所有数据都是 <code>data/</code> 目录下的 JSON 文件，纯静态，可直接放 GitHub Pages。</p>
-        <p><b>加词</b>：打开 <a href="studio.html" style="color:var(--accent)">Word Studio</a>，选词表 → 粘贴 <code>单词 | 词性 | 中文 | 例句</code> → 导出 JSON 覆盖到仓库里对应文件并提交。</p>
-        <p><b>快捷操作</b>：<kbd>/</kbd> 聚焦搜索，搜索框回车全站搜索，<kbd>←</kbd> <kbd>→</kbd> 在卡片模式翻页，<kbd>空格</kbd> 翻面。</p>
-        <p style="color:var(--text-faint)">Cambridge 词表依据剑桥官方 Starters / Movers / Flyers / A2 Key / B1 Preliminary / B2 First 词汇范围整理，仅作教学参考；Team Together 与 Crest Science 部分由所在机构自行录入；ESL 按年级与学期分组。</p>
-      </div>`;
   }
 
   /* -------------------------------------------------------------- init -- */
