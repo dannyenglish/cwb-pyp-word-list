@@ -1,0 +1,196 @@
+{
+ "id": "ielts-academic",
+ "title": "IELTS Vocabulary",
+ "subtitle": "Original curated academic and topic vocabulary",
+ "groups": [
+  {
+   "id": "academic-language",
+   "title": "Academic Language",
+   "words": [
+    { "en": "analyze", "pos": "v.", "zh": "分析", "ex": "" },
+    { "en": "assess", "pos": "v.", "zh": "评估", "ex": "" },
+    { "en": "assume", "pos": "v.", "zh": "假设", "ex": "" },
+    { "en": "benefit", "pos": "n./v.", "zh": "益处；受益", "ex": "" },
+    { "en": "clarify", "pos": "v.", "zh": "澄清；阐明", "ex": "" },
+    { "en": "compare", "pos": "v.", "zh": "比较", "ex": "" },
+    { "en": "contribute", "pos": "v.", "zh": "贡献；促成", "ex": "" },
+    { "en": "demonstrate", "pos": "v.", "zh": "证明；展示", "ex": "" },
+    { "en": "determine", "pos": "v.", "zh": "确定", "ex": "" },
+    { "en": "evaluate", "pos": "v.", "zh": "评价；评估", "ex": "" },
+    { "en": "identify", "pos": "v.", "zh": "识别；确定", "ex": "" },
+    { "en": "indicate", "pos": "v.", "zh": "表明；指出", "ex": "" },
+    { "en": "interpret", "pos": "v.", "zh": "解释；理解", "ex": "" },
+    { "en": "justify", "pos": "v.", "zh": "证明……合理", "ex": "" },
+    { "en": "require", "pos": "v.", "zh": "需要；要求", "ex": "" }
+   ]
+  },
+  {
+   "id": "education-research",
+   "title": "Education and Research",
+   "words": [
+    { "en": "assignment", "pos": "n.", "zh": "作业；任务", "ex": "" },
+    { "en": "curriculum", "pos": "n.", "zh": "课程", "ex": "" },
+    { "en": "degree", "pos": "n.", "zh": "学位；程度", "ex": "" },
+    { "en": "education", "pos": "n.", "zh": "教育", "ex": "" },
+    { "en": "institution", "pos": "n.", "zh": "机构；院校", "ex": "" },
+    { "en": "lecture", "pos": "n./v.", "zh": "讲座；讲授", "ex": "" },
+    { "en": "literacy", "pos": "n.", "zh": "读写能力；素养", "ex": "" },
+    { "en": "methodology", "pos": "n.", "zh": "方法；方法论", "ex": "" },
+    { "en": "outcome", "pos": "n.", "zh": "结果", "ex": "" },
+    { "en": "participant", "pos": "n.", "zh": "参与者", "ex": "" },
+    { "en": "qualification", "pos": "n.", "zh": "资历；资格", "ex": "" },
+    { "en": "research", "pos": "n./v.", "zh": "研究", "ex": "" },
+    { "en": "scholarship", "pos": "n.", "zh": "奖学金；学术研究", "ex": "" },
+    { "en": "strategy", "pos": "n.", "zh": "策略", "ex": "" },
+    { "en": "theory", "pos": "n.", "zh": "理论", "ex": "" }
+   ]
+  },
+  {
+   "id": "environment",
+   "title": "Environment",
+   "words": [
+    { "en": "biodiversity", "pos": "n.", "zh": "生物多样性", "ex": "" },
+    { "en": "climate", "pos": "n.", "zh": "气候", "ex": "" },
+    { "en": "conservation", "pos": "n.", "zh": "保护；保育", "ex": "" },
+    { "en": "consumption", "pos": "n.", "zh": "消费；消耗", "ex": "" },
+    { "en": "ecosystem", "pos": "n.", "zh": "生态系统", "ex": "" },
+    { "en": "emission", "pos": "n.", "zh": "排放物；排放", "ex": "" },
+    { "en": "energy", "pos": "n.", "zh": "能源；能量", "ex": "" },
+    { "en": "habitat", "pos": "n.", "zh": "栖息地", "ex": "" },
+    { "en": "pollution", "pos": "n.", "zh": "污染", "ex": "" },
+    { "en": "renewable", "pos": "adj.", "zh": "可再生的", "ex": "" },
+    { "en": "resource", "pos": "n.", "zh": "资源", "ex": "" },
+    { "en": "sustainability", "pos": "n.", "zh": "可持续性", "ex": "" },
+    { "en": "waste", "pos": "n./v.", "zh": "废弃物；浪费", "ex": "" },
+    { "en": "wildlife", "pos": "n.", "zh": "野生动物", "ex": "" },
+    { "en": "drought", "pos": "n.", "zh": "干旱", "ex": "" }
+   ]
+  },
+  {
+   "id": "society",
+   "title": "Society",
+   "words": [
+    { "en": "community", "pos": "n.", "zh": "社区；群体", "ex": "" },
+    { "en": "inequality", "pos": "n.", "zh": "不平等", "ex": "" },
+    { "en": "migration", "pos": "n.", "zh": "迁移；移民", "ex": "" },
+    { "en": "population", "pos": "n.", "zh": "人口", "ex": "" },
+    { "en": "poverty", "pos": "n.", "zh": "贫困", "ex": "" },
+    { "en": "public", "pos": "adj./n.", "zh": "公共的；公众", "ex": "" },
+    { "en": "relationship", "pos": "n.", "zh": "关系", "ex": "" },
+    { "en": "resident", "pos": "n.", "zh": "居民", "ex": "" },
+    { "en": "responsibility", "pos": "n.", "zh": "责任", "ex": "" },
+    { "en": "rural", "pos": "adj.", "zh": "乡村的", "ex": "" },
+    { "en": "social", "pos": "adj.", "zh": "社会的；社交的", "ex": "" },
+    { "en": "urban", "pos": "adj.", "zh": "城市的", "ex": "" },
+    { "en": "welfare", "pos": "n.", "zh": "福利；福祉", "ex": "" },
+    { "en": "access", "pos": "n.", "zh": "使用机会；通道", "ex": "" },
+    { "en": "diversity", "pos": "n.", "zh": "多样性", "ex": "" }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Health",
+   "words": [
+    { "en": "well-being", "pos": "n.", "zh": "健康；幸福", "ex": "" },
+    { "en": "disease", "pos": "n.", "zh": "疾病", "ex": "" },
+    { "en": "healthcare", "pos": "n.", "zh": "医疗保健", "ex": "" },
+    { "en": "nutrition", "pos": "n.", "zh": "营养", "ex": "" },
+    { "en": "prevention", "pos": "n.", "zh": "预防", "ex": "" },
+    { "en": "treatment", "pos": "n.", "zh": "治疗；处理", "ex": "" },
+    { "en": "mental health", "pos": "n.", "zh": "心理健康", "ex": "" },
+    { "en": "physical", "pos": "adj.", "zh": "身体的；物理的", "ex": "" },
+    { "en": "diagnosis", "pos": "n.", "zh": "诊断", "ex": "" },
+    { "en": "exercise", "pos": "n./v.", "zh": "锻炼；练习", "ex": "" },
+    { "en": "hygiene", "pos": "n.", "zh": "卫生", "ex": "" },
+    { "en": "medicine", "pos": "n.", "zh": "医学；药物", "ex": "" },
+    { "en": "risk", "pos": "n./v.", "zh": "风险；使……冒险", "ex": "" },
+    { "en": "stress", "pos": "n./v.", "zh": "压力；强调", "ex": "" },
+    { "en": "symptom", "pos": "n.", "zh": "症状", "ex": "" }
+   ]
+  },
+  {
+   "id": "technology",
+   "title": "Technology",
+   "words": [
+    { "en": "artificial intelligence", "pos": "n.", "zh": "人工智能", "ex": "" },
+    { "en": "automation", "pos": "n.", "zh": "自动化", "ex": "" },
+    { "en": "digital", "pos": "adj.", "zh": "数字的；数码的", "ex": "" },
+    { "en": "device", "pos": "n.", "zh": "设备；装置", "ex": "" },
+    { "en": "innovation", "pos": "n.", "zh": "创新", "ex": "" },
+    { "en": "internet", "pos": "n.", "zh": "互联网", "ex": "" },
+    { "en": "privacy", "pos": "n.", "zh": "隐私", "ex": "" },
+    { "en": "platform", "pos": "n.", "zh": "平台", "ex": "" },
+    { "en": "technology", "pos": "n.", "zh": "技术", "ex": "" },
+    { "en": "communication", "pos": "n.", "zh": "交流；通信", "ex": "" },
+    { "en": "data", "pos": "n.", "zh": "数据", "ex": "" },
+    { "en": "infrastructure", "pos": "n.", "zh": "基础设施", "ex": "" },
+    { "en": "security", "pos": "n.", "zh": "安全；安保", "ex": "" },
+    { "en": "software", "pos": "n.", "zh": "软件", "ex": "" },
+    { "en": "virtual", "pos": "adj.", "zh": "虚拟的", "ex": "" }
+   ]
+  },
+  {
+   "id": "economy",
+   "title": "Economy and Work",
+   "words": [
+    { "en": "employment", "pos": "n.", "zh": "就业；雇用", "ex": "" },
+    { "en": "economy", "pos": "n.", "zh": "经济；节约", "ex": "" },
+    { "en": "income", "pos": "n.", "zh": "收入", "ex": "" },
+    { "en": "industry", "pos": "n.", "zh": "产业；工业", "ex": "" },
+    { "en": "investment", "pos": "n.", "zh": "投资", "ex": "" },
+    { "en": "labour", "pos": "n.", "zh": "劳动；劳动力", "ex": "" },
+    { "en": "market", "pos": "n.", "zh": "市场", "ex": "" },
+    { "en": "productivity", "pos": "n.", "zh": "生产率", "ex": "" },
+    { "en": "profit", "pos": "n./v.", "zh": "利润；获利", "ex": "" },
+    { "en": "trade", "pos": "n./v.", "zh": "贸易；交易", "ex": "" },
+    { "en": "unemployment", "pos": "n.", "zh": "失业", "ex": "" },
+    { "en": "consumer", "pos": "n.", "zh": "消费者", "ex": "" },
+    { "en": "finance", "pos": "n./v.", "zh": "金融；为……提供资金", "ex": "" },
+    { "en": "salary", "pos": "n.", "zh": "薪水", "ex": "" },
+    { "en": "workforce", "pos": "n.", "zh": "劳动力；员工总数", "ex": "" }
+   ]
+  },
+  {
+   "id": "government",
+   "title": "Government and Citizenship",
+   "words": [
+    { "en": "authority", "pos": "n.", "zh": "当局；权威", "ex": "" },
+    { "en": "campaign", "pos": "n./v.", "zh": "活动；发起运动", "ex": "" },
+    { "en": "citizen", "pos": "n.", "zh": "公民", "ex": "" },
+    { "en": "democracy", "pos": "n.", "zh": "民主", "ex": "" },
+    { "en": "election", "pos": "n.", "zh": "选举", "ex": "" },
+    { "en": "government", "pos": "n.", "zh": "政府", "ex": "" },
+    { "en": "legislation", "pos": "n.", "zh": "法律；立法", "ex": "" },
+    { "en": "parliament", "pos": "n.", "zh": "议会", "ex": "" },
+    { "en": "policy", "pos": "n.", "zh": "政策", "ex": "" },
+    { "en": "regulation", "pos": "n.", "zh": "规定；监管", "ex": "" },
+    { "en": "rights", "pos": "n.", "zh": "权利", "ex": "" },
+    { "en": "tax", "pos": "n./v.", "zh": "税；征税", "ex": "" },
+    { "en": "transparency", "pos": "n.", "zh": "透明度", "ex": "" },
+    { "en": "vote", "pos": "n./v.", "zh": "选票；投票", "ex": "" },
+    { "en": "public service", "pos": "n.", "zh": "公共服务", "ex": "" }
+   ]
+  },
+  {
+   "id": "culture-media",
+   "title": "Culture and Media",
+   "words": [
+    { "en": "art", "pos": "n.", "zh": "艺术", "ex": "" },
+    { "en": "audience", "pos": "n.", "zh": "观众；听众", "ex": "" },
+    { "en": "broadcast", "pos": "n./v.", "zh": "广播；播送", "ex": "" },
+    { "en": "culture", "pos": "n.", "zh": "文化", "ex": "" },
+    { "en": "heritage", "pos": "n.", "zh": "遗产；传统", "ex": "" },
+    { "en": "identity", "pos": "n.", "zh": "身份；特征", "ex": "" },
+    { "en": "language", "pos": "n.", "zh": "语言", "ex": "" },
+    { "en": "literature", "pos": "n.", "zh": "文学", "ex": "" },
+    { "en": "media", "pos": "n.", "zh": "媒体", "ex": "" },
+    { "en": "news", "pos": "n.", "zh": "新闻", "ex": "" },
+    { "en": "opinion", "pos": "n.", "zh": "观点；意见", "ex": "" },
+    { "en": "tradition", "pos": "n.", "zh": "传统", "ex": "" },
+    { "en": "tourism", "pos": "n.", "zh": "旅游业", "ex": "" },
+    { "en": "value", "pos": "n./v.", "zh": "价值；重视", "ex": "" },
+    { "en": "visual", "pos": "adj.", "zh": "视觉的", "ex": "" }
+   ]
+  }
+ ]
+}

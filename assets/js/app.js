@@ -100,6 +100,99 @@
     return out;
   }
 
+  function exportCollection(coll) {
+    const rows = [
+      ["Group", "English", "Part of speech", "Chinese", "Example"],
+      ...flatWords(coll).map(({ g, w }) => [g, w.en, w.pos, w.zh, w.ex])
+    ];
+    const csv = "\uFEFF" + rows.map((row) =>
+      row.map((value) => `"${String(value || "").replace(/"/g, '""')}"`).join(",")
+    ).join("\r\n");
+    const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    const link = el("a");
+    link.href = url;
+    link.download = `${coll.id}.csv`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function openFlashcards(coll, trigger) {
+    const cards = flatWords(coll).map(({ g, w }) => ({ group: g, word: w }));
+    if (!cards.length) return;
+
+    const dialog = el("dialog", "flashcard-dialog");
+    dialog.setAttribute("aria-labelledby", "flashcard-title");
+    dialog.setAttribute("aria-describedby", "flashcard-progress");
+    dialog.innerHTML = `
+      <div class="flashcard-inner">
+        <div class="flashcard-head">
+          <div>
+            <div class="page-eyebrow">FLASHCARDS</div>
+            <h2 class="flashcard-title" id="flashcard-title">${esc(coll.title)}</h2>
+          </div>
+          <button class="chip flashcard-close" type="button" aria-label="关闭卡片">✕</button>
+        </div>
+        <p class="flashcard-progress" id="flashcard-progress" aria-live="polite"></p>
+        <button class="flashcard-face" type="button"></button>
+        <div class="flashcard-controls">
+          <button class="chip" type="button" data-action="previous">上一个</button>
+          <button class="chip" type="button" data-action="shuffle">🔀 洗牌</button>
+          <button class="chip" type="button" data-action="next">下一个</button>
+        </div>
+      </div>`;
+
+    let index = 0;
+    let revealed = false;
+    const face = $(".flashcard-face", dialog);
+    const progress = $(".flashcard-progress", dialog);
+    const renderCard = () => {
+      const card = cards[index];
+      progress.textContent = `第 ${index + 1} / ${cards.length} 张 · ${card.group}`;
+      face.setAttribute("aria-label", revealed ? "显示英文单词" : "翻开卡片查看答案");
+      face.innerHTML = revealed
+        ? `<span class="flashcard-label">答案</span>
+          <strong>${esc(card.word.zh || "（暂无中文翻译）")}</strong>
+          <span class="flashcard-context">${esc(card.word.en)}${card.word.pos ? ` · ${esc(card.word.pos)}` : ""}</span>
+          ${card.word.ex ? `<span class="flashcard-example">${esc(card.word.ex)}</span>` : ""}`
+        : `<span class="flashcard-label">ENGLISH</span>
+          <strong>${esc(card.word.en)}</strong>
+          <span class="flashcard-hint">点击卡片翻看答案</span>`;
+    };
+    const move = (offset) => {
+      index = (index + offset + cards.length) % cards.length;
+      revealed = false;
+      renderCard();
+    };
+
+    face.addEventListener("click", () => {
+      revealed = !revealed;
+      renderCard();
+    });
+    $(".flashcard-close", dialog).addEventListener("click", () => dialog.close());
+    $('[data-action="previous"]', dialog).addEventListener("click", () => move(-1));
+    $('[data-action="next"]', dialog).addEventListener("click", () => move(1));
+    $('[data-action="shuffle"]', dialog).addEventListener("click", () => {
+      for (let i = cards.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [cards[i], cards[j]] = [cards[j], cards[i]];
+      }
+      index = 0;
+      revealed = false;
+      renderCard();
+    });
+    dialog.addEventListener("close", () => {
+      dialog.remove();
+      if (trigger.isConnected) trigger.focus();
+    }, { once: true });
+
+    document.body.appendChild(dialog);
+    renderCard();
+    dialog.showModal();
+    face.focus();
+  }
+
   function toast(msg, ms = 2000) {
     const t = $("#toast");
     t.textContent = msg;
@@ -189,7 +282,7 @@
     c.innerHTML = `
       <div class="hero">
         <h1>${esc(st.title || "Wordlist")}</h1>
-        <p>${esc(st.subtitle || "")} — 按体系、级别、单元整理的在线单词表。支持全站搜索、卡片记忆、打印与一键导出。</p>
+        <p>${esc(st.subtitle || "")} — 按体系、级别、单元整理的在线单词表。支持全站搜索、卡片记忆、打印与 CSV 导出。</p>
         <div class="hero-stats">
           <div class="hero-stat"><b>${state.manifest.sections.length}</b><span>体系 Series</span></div>
           <div class="hero-stat"><b>${totalCollections}</b><span>词表 Lists</span></div>
@@ -292,6 +385,11 @@
       }));
     });
     tb.appendChild(el("span", "spacer"));
+    if (total) {
+      const flashcardBtn = chip("🧠 卡片记忆", () => openFlashcards(coll, flashcardBtn));
+      tb.appendChild(flashcardBtn);
+      tb.appendChild(chip("⬇ 导出 CSV", () => exportCollection(coll)));
+    }
     const printBtn = chip("🖨 打印", () => window.print());
     tb.appendChild(printBtn);
 
@@ -485,6 +583,8 @@
 
   /* ------------------------------------------------------------ router -- */
   async function route() {
+    const openDialog = $("dialog.flashcard-dialog[open]");
+    if (openDialog) openDialog.close();
     state.searchRequest++;
     const hash = location.hash || "#/";
     state.query = $("#search").value.trim();

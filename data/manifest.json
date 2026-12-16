@@ -1,7 +1,7 @@
 {
  "site": {
   "title": "WES Bilingual Academy English Vocabulary Database",
-  "subtitle": "Cambridge · Team Together · Crest Science · ESL"
+  "subtitle": "Cambridge · Team Together · Crest Science · ESL · IELTS"
  },
  "sections": [
   {
@@ -242,6 +242,19 @@
        "count": 25
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "ielts",
+   "title": "IELTS",
+   "collections": [
+    {
+     "id": "ielts-academic",
+     "title": "IELTS Vocabulary",
+     "subtitle": "Original curated academic and topic vocabulary · independent from supplied PDFs",
+     "file": "data/ielts/ielts-academic.json",
+     "count": 135
     }
    ]
   }
