@@ -4,11 +4,10 @@ A static, zero-build vocabulary site:
 
 | Series | Structure |
 | --- | --- |
-| **Cambridge** | Starters · Movers · Flyers · KET · PET · FCE |
+| **Cambridge** | Starters · Movers · Flyers · KET · PET · FCE · IELTS Vocabulary (supplemental) |
 | **Team Together** | Books 1–5, each split into units |
 | **Crest Science** | Grade 1 Star Awards · Grade 2 Star Awards Plus · Grade 3 Super Star Award · Grade 4 Super Star Awards Plus · Grade 5 Discovery Award |
 | **ESL** | Grade 1–5 × Semester 1–2, each split into units (keeps 核心话题 / 句型 / 语法 per unit) |
-| **IELTS** | Original curated academic and topic vocabulary |
 
 Features: full-site search, per-list filtering, flashcard review, CSV export, print-friendly layout, and light pastel colors.
 
@@ -77,15 +76,13 @@ While you work, edits are cached in your browser so you can preview them on `ind
 data/
 ├── manifest.json              ← sections + list of collections (this drives the sidebar)
 ├── cambridge/
-│   ├── starters.json  movers.json  flyers.json  ket.json  pet.json  fce.json
+│   ├── starters.json  movers.json  flyers.json  ket.json  pet.json  fce.json  ielts.json
 ├── team-together/
 │   ├── book-1.json … book-5.json
 ├── crest-science/
 │   ├── grade-1.json … grade-5.json
-├── esl/
-│   ├── esl-g1-s1.json … esl-g5-s2.json
-└── ielts/
-    └── ielts-academic.json
+└── esl/
+    └── esl-g1-s1.json … esl-g5-s2.json
 ```
 
 Every list file has the same shape:
