@@ -161,6 +161,6 @@ Team Together and Crest Science word lists are **not** included: those are copyr
 
 The ESL section is built from `ESL知识清单.docx` — Grade 1–5, Semester 1–2, 66 units, 581 entries. Each unit keeps its 核心话题 / 句型 / 语法 as unit metadata. Words are English-only (the source has no Chinese), so the 中文 column is hidden for those lists; add translations in Word Studio if you want them shown. Obvious typos in the source were corrected (`giraff`→`giraffe`, `solder`→`soldier`, `flish`→`fish`, `walk head`→`walk ahead`).
 
-The IELTS collection is an independently curated set of 135 common academic and topic words with Chinese translations. It does not reproduce the supplied IELTS PDFs.
+The IELTS collection contains 2,048 unique headwords: core B2 vocabulary from the site's FCE list plus an independently curated academic and topic set. It does not reproduce the supplied IELTS PDFs.
 
 Placeholder names for Crest Science follow the ones you gave (Star Awards → Discovery Award). Rename freely in `data/manifest.json` and the grade JSON files.

@@ -53,9 +53,9 @@
     {
      "id": "ielts-academic",
      "title": "IELTS Vocabulary",
-     "subtitle": "Original curated academic and topic vocabulary · independent from supplied PDFs",
+     "subtitle": "IELTS preparation · original topic vocabulary plus core B2 vocabulary",
      "file": "data/cambridge/ielts.json",
-     "count": 135
+     "count": 2048
     }
    ]
   },
