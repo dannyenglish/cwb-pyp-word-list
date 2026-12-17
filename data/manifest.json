@@ -1,7 +1,7 @@
 {
  "site": {
   "title": "WES Bilingual Academy English Vocabulary Database",
-  "subtitle": "Cambridge · Team Together · Crest Science · ESL · IELTS"
+  "subtitle": "Cambridge · Team Together · Crest Science · ESL"
  },
  "sections": [
   {
@@ -49,6 +49,13 @@
      "subtitle": "B2 First · core vocabulary with original topic-based supplements",
      "file": "data/cambridge/fce.json",
      "count": 1881
+    },
+    {
+     "id": "ielts-academic",
+     "title": "IELTS Vocabulary",
+     "subtitle": "Original curated academic and topic vocabulary · independent from supplied PDFs",
+     "file": "data/cambridge/ielts.json",
+     "count": 135
     }
    ]
   },
@@ -242,19 +249,6 @@
        "count": 25
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "ielts",
-   "title": "IELTS",
-   "collections": [
-    {
-     "id": "ielts-academic",
-     "title": "IELTS Vocabulary",
-     "subtitle": "Original curated academic and topic vocabulary · independent from supplied PDFs",
-     "file": "data/ielts/ielts-academic.json",
-     "count": 135
     }
    ]
   }
