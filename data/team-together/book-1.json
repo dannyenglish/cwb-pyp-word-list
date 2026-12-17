@@ -4,9 +4,9 @@
   "subtitle": "Team Together · Level 1",
   "groups": [
     {
-      "id": "unit-1",
-      "title": "Unit 1 · Classroom Language",
-      "note": "Vocabulary: Classroom Language",
+      "id": "starter",
+      "title": "Starter · Hello!",
+      "note": "Vocabulary: Classroom Language · Numbers · Colours",
       "words": [
         {
           "en": "write",
@@ -115,14 +115,7 @@
           "pos": "",
           "zh": "你几岁了？",
           "ex": "How old are you?  I'm seven"
-        }
-      ]
-    },
-    {
-      "id": "unit-2",
-      "title": "Unit 2 · Numbers",
-      "note": "Vocabulary: Numbers",
-      "words": [
+        },
         {
           "en": "one",
           "pos": "",
@@ -188,14 +181,7 @@
           "pos": "",
           "zh": "多少",
           "ex": "How many balloons?"
-        }
-      ]
-    },
-    {
-      "id": "unit-3",
-      "title": "Unit 3 · Colours",
-      "note": "Vocabulary: Colours",
-      "words": [
+        },
         {
           "en": "red",
           "pos": "",
@@ -265,8 +251,8 @@
       ]
     },
     {
-      "id": "unit-4",
-      "title": "Unit 4 · Indoor Toys",
+      "id": "unit-1",
+      "title": "Unit 1 · Look at my toys!",
       "note": "Vocabulary: Indoor Toys",
       "words": [
         {
@@ -464,8 +450,8 @@
       ]
     },
     {
-      "id": "unit-5",
-      "title": "Unit 5 · Classroom Objects",
+      "id": "unit-2",
+      "title": "Unit 2 · Where's my classroom?",
       "note": "Vocabulary: Classroom Objects",
       "words": [
         {
@@ -693,9 +679,9 @@
       ]
     },
     {
-      "id": "unit-6",
-      "title": "Unit 6 · Body",
-      "note": "Vocabulary: Body",
+      "id": "unit-3",
+      "title": "Unit 3 · Move your body!",
+      "note": "Vocabulary: Body · Movement Verbs",
       "words": [
         {
           "en": "head",
@@ -864,14 +850,7 @@
           "pos": "",
           "zh": "姜饼人",
           "ex": "My favourite book is the Gingerbread Man"
-        }
-      ]
-    },
-    {
-      "id": "unit-7",
-      "title": "Unit 7 · Movement Verbs",
-      "note": "Vocabulary: Movement Verbs",
-      "words": [
+        },
         {
           "en": "move",
           "pos": "",
@@ -941,8 +920,8 @@
       ]
     },
     {
-      "id": "unit-8",
-      "title": "Unit 8 · Family",
+      "id": "unit-4",
+      "title": "Unit 4 · Meet my family",
       "note": "Vocabulary: Family",
       "words": [
         {
@@ -1146,8 +1125,8 @@
       ]
     },
     {
-      "id": "unit-9",
-      "title": "Unit 9 · Pets",
+      "id": "unit-5",
+      "title": "Unit 5 · Help the animals!",
       "note": "Vocabulary: Pets",
       "words": [
         {
@@ -1363,9 +1342,9 @@
       ]
     },
     {
-      "id": "unit-10",
-      "title": "Unit 10 · Food 1",
-      "note": "Vocabulary: Food 1",
+      "id": "unit-6",
+      "title": "Unit 6 · Do you like food?",
+      "note": "Vocabulary: Food 1 · Food 2",
       "words": [
         {
           "en": "apple",
@@ -1504,14 +1483,7 @@
           "pos": "",
           "zh": "山羊",
           "ex": "Carlos gives the goat juice and a carrot"
-        }
-      ]
-    },
-    {
-      "id": "unit-11",
-      "title": "Unit 11 · Food 2",
-      "note": "Vocabulary: Food 2",
-      "words": [
+        },
         {
           "en": "chicken",
           "pos": "",
@@ -1647,8 +1619,8 @@
       ]
     },
     {
-      "id": "unit-12",
-      "title": "Unit 12 · Weather",
+      "id": "unit-7",
+      "title": "Unit 7 · It's windy!",
       "note": "Vocabulary: Weather",
       "words": [
         {
@@ -1822,8 +1794,8 @@
       ]
     },
     {
-      "id": "unit-13",
-      "title": "Unit 13 · House",
+      "id": "unit-8",
+      "title": "Unit 8 · Who's at home?",
       "note": "Vocabulary: House",
       "words": [
         {
@@ -2039,8 +2011,8 @@
       ]
     },
     {
-      "id": "unit-14",
-      "title": "Unit 14 · Actions",
+      "id": "unit-9",
+      "title": "Unit 9 · Let's play outside",
       "note": "Vocabulary: Actions",
       "words": [
         {
@@ -2244,9 +2216,9 @@
       ]
     },
     {
-      "id": "unit-15",
-      "title": "Unit 15 · What's a beach like",
-      "note": "Vocabulary: What's a beach like",
+      "id": "supplementary",
+      "title": "Supplementary · Beach and Earth Day",
+      "note": "Vocabulary: What's a beach like · Earth Day",
       "words": [
         {
           "en": "beach",
@@ -2343,14 +2315,7 @@
           "pos": "",
           "zh": "篝火",
           "ex": "We had a big bonfire"
-        }
-      ]
-    },
-    {
-      "id": "unit-16",
-      "title": "Unit 16 · Earth Day",
-      "note": "Vocabulary: Earth Day",
-      "words": [
+        },
         {
           "en": "pick up",
           "pos": "",

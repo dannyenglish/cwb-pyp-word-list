@@ -4,9 +4,9 @@
   "subtitle": "Team Together · Level 2",
   "groups": [
     {
-      "id": "unit-1",
-      "title": "Unit 1 · Back to school",
-      "note": "Vocabulary: Back to school",
+      "id": "starter",
+      "title": "Starter · Back to school",
+      "note": "Vocabulary: Back to school · Numbers",
       "words": [
         {
           "en": "hold up",
@@ -79,14 +79,7 @@
           "pos": "",
           "zh": "关",
           "ex": "Turn off the lights when you leave, please"
-        }
-      ]
-    },
-    {
-      "id": "unit-2",
-      "title": "Unit 2 · Numbers",
-      "note": "Vocabulary: Numbers",
-      "words": [
+        },
         {
           "en": "eleven",
           "pos": "",
@@ -204,9 +197,9 @@
       ]
     },
     {
-      "id": "unit-3",
-      "title": "Unit 3 · Daily routines",
-      "note": "Vocabulary: Daily routines",
+      "id": "unit-1",
+      "title": "Unit 1 · It's a happy day!",
+      "note": "Vocabulary: Daily routines · How do we tell the time",
       "words": [
         {
           "en": "get up",
@@ -405,12 +398,84 @@
           "pos": "",
           "zh": "蛋糕",
           "ex": "Jake's got a bike, a cake, a kite and a plane"
+        },
+        {
+          "en": "minute hand",
+          "pos": "",
+          "zh": "分针",
+          "ex": "The minute hand points to twelve"
+        },
+        {
+          "en": "o'clock",
+          "pos": "",
+          "zh": "点钟",
+          "ex": "It's six o'clock!"
+        },
+        {
+          "en": "five to",
+          "pos": "",
+          "zh": "五到",
+          "ex": "It's five to 4, so we still have some time"
+        },
+        {
+          "en": "five past",
+          "pos": "",
+          "zh": "过去五",
+          "ex": "The train leaves at five past 2"
+        },
+        {
+          "en": "quarter to",
+          "pos": "",
+          "zh": "四分之一到",
+          "ex": "When the minute hand is at nine and the hour hand is at six, it's quarter to seven"
+        },
+        {
+          "en": "quarter past",
+          "pos": "",
+          "zh": "过去一刻",
+          "ex": "When the minute hand is at three and the hour hand is at six, it's quarter past six"
+        },
+        {
+          "en": "twenty to",
+          "pos": "",
+          "zh": "二十到",
+          "ex": "It's twenty to 9; don't be late!"
+        },
+        {
+          "en": "twenty past",
+          "pos": "",
+          "zh": "二十过去",
+          "ex": "We'll meet again at twenty past 5"
+        },
+        {
+          "en": "twenty five to",
+          "pos": "",
+          "zh": "二十五到",
+          "ex": "The bus arrives at twenty-five to 8"
+        },
+        {
+          "en": "twenty five past",
+          "pos": "",
+          "zh": "过去二十五",
+          "ex": "The movie starts at twenty-five past 7"
+        },
+        {
+          "en": "half past",
+          "pos": "",
+          "zh": "过去半",
+          "ex": "When the minute hand and the hour hand are at six, it's half past six"
+        },
+        {
+          "en": "hour hand",
+          "pos": "",
+          "zh": "时针",
+          "ex": "The hour hand points to six"
         }
       ]
     },
     {
-      "id": "unit-4",
-      "title": "Unit 4 · Clothes",
+      "id": "unit-2",
+      "title": "Unit 2 · Let's dress up!",
       "note": "Vocabulary: Clothes",
       "words": [
         {
@@ -620,8 +685,8 @@
       ]
     },
     {
-      "id": "unit-5",
-      "title": "Unit 5 · Activities",
+      "id": "unit-3",
+      "title": "Unit 3 · The activity centre",
       "note": "Vocabulary: Activities",
       "words": [
         {
@@ -795,87 +860,8 @@
       ]
     },
     {
-      "id": "unit-6",
-      "title": "Unit 6 · How do we tell the time",
-      "note": "Vocabulary: How do we tell the time",
-      "words": [
-        {
-          "en": "minute hand",
-          "pos": "",
-          "zh": "分针",
-          "ex": "The minute hand points to twelve"
-        },
-        {
-          "en": "o'clock",
-          "pos": "",
-          "zh": "点钟",
-          "ex": "It's six o'clock!"
-        },
-        {
-          "en": "five to",
-          "pos": "",
-          "zh": "五到",
-          "ex": "It's five to 4, so we still have some time"
-        },
-        {
-          "en": "five past",
-          "pos": "",
-          "zh": "过去五",
-          "ex": "The train leaves at five past 2"
-        },
-        {
-          "en": "quarter to",
-          "pos": "",
-          "zh": "四分之一到",
-          "ex": "When the minute hand is at nine and the hour hand is at six, it's quarter to seven"
-        },
-        {
-          "en": "quarter past",
-          "pos": "",
-          "zh": "过去一刻",
-          "ex": "When the minute hand is at three and the hour hand is at six, it's quarter past six"
-        },
-        {
-          "en": "twenty to",
-          "pos": "",
-          "zh": "二十到",
-          "ex": "It's twenty to 9; don't be late!"
-        },
-        {
-          "en": "twenty past",
-          "pos": "",
-          "zh": "二十过去",
-          "ex": "We'll meet again at twenty past 5"
-        },
-        {
-          "en": "twenty five to",
-          "pos": "",
-          "zh": "二十五到",
-          "ex": "The bus arrives at twenty-five to 8"
-        },
-        {
-          "en": "twenty five past",
-          "pos": "",
-          "zh": "过去二十五",
-          "ex": "The movie starts at twenty-five past 7"
-        },
-        {
-          "en": "half past",
-          "pos": "",
-          "zh": "过去半",
-          "ex": "When the minute hand and the hour hand are at six, it's half past six"
-        },
-        {
-          "en": "hour hand",
-          "pos": "",
-          "zh": "时针",
-          "ex": "The hour hand points to six"
-        }
-      ]
-    },
-    {
-      "id": "unit-7",
-      "title": "Unit 7 · Jobs",
+      "id": "unit-4",
+      "title": "Unit 4 · I want to be a cook!",
       "note": "Vocabulary: Jobs",
       "words": [
         {
@@ -1037,8 +1023,8 @@
       ]
     },
     {
-      "id": "unit-8",
-      "title": "Unit 8 · Farm animals",
+      "id": "unit-5",
+      "title": "Unit 5 · Fun on the farm",
       "note": "Vocabulary: Farm animals",
       "words": [
         {
@@ -1176,8 +1162,8 @@
       ]
     },
     {
-      "id": "unit-9",
-      "title": "Unit 9 · Adjectives",
+      "id": "unit-6",
+      "title": "Unit 6 · Out in the forest",
       "note": "Vocabulary: Adjectives",
       "words": [
         {
@@ -1369,81 +1355,8 @@
       ]
     },
     {
-      "id": "unit-10",
-      "title": "Unit 10 · What can we see on a map",
-      "note": "Vocabulary: What can we see on a map",
-      "words": [
-        {
-          "en": "map",
-          "pos": "",
-          "zh": "地图",
-          "ex": "Maps are drawings of places"
-        },
-        {
-          "en": "compass",
-          "pos": "",
-          "zh": "罗盘",
-          "ex": "The compass shows north, south, east and west"
-        },
-        {
-          "en": "satellite",
-          "pos": "",
-          "zh": "卫星",
-          "ex": "Satellite images are different"
-        },
-        {
-          "en": "north",
-          "pos": "",
-          "zh": "北",
-          "ex": "The North is colder than the South in the winter"
-        },
-        {
-          "en": "south",
-          "pos": "",
-          "zh": "南",
-          "ex": "I live in the south of the city"
-        },
-        {
-          "en": "east",
-          "pos": "",
-          "zh": "东方",
-          "ex": "I live in the East side of town"
-        },
-        {
-          "en": "west",
-          "pos": "",
-          "zh": "西方",
-          "ex": "The sun sets in the West every evening"
-        },
-        {
-          "en": "underground",
-          "pos": "",
-          "zh": "地下",
-          "ex": "The subway, or underground, is the fastest way to get to the city center"
-        },
-        {
-          "en": "hospital",
-          "pos": "",
-          "zh": "医院",
-          "ex": "The hospital is where people go when they are sick"
-        },
-        {
-          "en": "museum",
-          "pos": "",
-          "zh": "博物馆",
-          "ex": "We visited the museum to see the art and artifacts"
-        },
-        {
-          "en": "fountain",
-          "pos": "",
-          "zh": "喷泉",
-          "ex": "The fountain in the park is beautiful and refreshing"
-        }
-      ]
-    },
-    {
-      "id": "unit-11",
-      "title": "Unit 11 · Furniture",
+      "id": "unit-7",
+      "title": "Unit 7 · Look at the stars",
       "note": "Vocabulary: Furniture",
       "words": [
         {
@@ -1575,8 +1488,8 @@
       ]
     },
     {
-      "id": "unit-12",
-      "title": "Unit 12 · Wild animals",
+      "id": "unit-8",
+      "title": "Unit 8 · Animals are fun!",
       "note": "Vocabulary: Wild animals",
       "words": [
         {
@@ -1750,8 +1663,8 @@
       ]
     },
     {
-      "id": "unit-13",
-      "title": "Unit 13 · Places in town",
+      "id": "unit-9",
+      "title": "Unit 9 · Party at the park",
       "note": "Vocabulary: Places in town",
       "words": [
         {
@@ -1895,10 +1808,76 @@
       ]
     },
     {
-      "id": "unit-14",
-      "title": "Unit 14 · Months and seasons",
-      "note": "Vocabulary: Months and seasons",
+      "id": "supplementary",
+      "title": "Supplementary · Maps and Festivals",
+      "note": "Vocabulary: What can we see on a map · Months and seasons",
       "words": [
+        {
+          "en": "map",
+          "pos": "",
+          "zh": "地图",
+          "ex": "Maps are drawings of places"
+        },
+        {
+          "en": "compass",
+          "pos": "",
+          "zh": "罗盘",
+          "ex": "The compass shows north, south, east and west"
+        },
+        {
+          "en": "satellite",
+          "pos": "",
+          "zh": "卫星",
+          "ex": "Satellite images are different"
+        },
+        {
+          "en": "north",
+          "pos": "",
+          "zh": "北",
+          "ex": "The North is colder than the South in the winter"
+        },
+        {
+          "en": "south",
+          "pos": "",
+          "zh": "南",
+          "ex": "I live in the south of the city"
+        },
+        {
+          "en": "east",
+          "pos": "",
+          "zh": "东方",
+          "ex": "I live in the East side of town"
+        },
+        {
+          "en": "west",
+          "pos": "",
+          "zh": "西方",
+          "ex": "The sun sets in the West every evening"
+        },
+        {
+          "en": "underground",
+          "pos": "",
+          "zh": "地下",
+          "ex": "The subway, or underground, is the fastest way to get to the city center"
+        },
+        {
+          "en": "hospital",
+          "pos": "",
+          "zh": "医院",
+          "ex": "The hospital is where people go when they are sick"
+        },
+        {
+          "en": "museum",
+          "pos": "",
+          "zh": "博物馆",
+          "ex": "We visited the museum to see the art and artifacts"
+        },
+        {
+          "en": "fountain",
+          "pos": "",
+          "zh": "喷泉",
+          "ex": "The fountain in the park is beautiful and refreshing"
+        },
         {
           "en": "winter",
           "pos": "",
