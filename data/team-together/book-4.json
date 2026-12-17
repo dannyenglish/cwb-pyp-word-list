@@ -4,8 +4,8 @@
   "subtitle": "Team Together · Level 4",
   "groups": [
     {
-      "id": "unit-1",
-      "title": "Unit 1 · Starter",
+      "id": "starter",
+      "title": "Starter · Welcome back",
       "note": "Vocabulary: Starter",
       "words": [
         {
@@ -95,8 +95,8 @@
       ]
     },
     {
-      "id": "unit-2",
-      "title": "Unit 2 · Talent show",
+      "id": "unit-1",
+      "title": "Unit 1 · Talent show",
       "note": "Vocabulary: Talent show",
       "words": [
         {
@@ -306,8 +306,8 @@
       ]
     },
     {
-      "id": "unit-3",
-      "title": "Unit 3 · Then and now",
+      "id": "unit-2",
+      "title": "Unit 2 · Then and now",
       "note": "Vocabulary: Then and now",
       "words": [
         {
@@ -511,8 +511,8 @@
       ]
     },
     {
-      "id": "unit-4",
-      "title": "Unit 4 · Let's explore",
+      "id": "unit-3",
+      "title": "Unit 3 · Let's explore!",
       "note": "Vocabulary: Let's explore",
       "words": [
         {
@@ -728,8 +728,8 @@
       ]
     },
     {
-      "id": "unit-5",
-      "title": "Unit 5 · Off to the shop",
+      "id": "unit-4",
+      "title": "Unit 4 · Off to the shops",
       "note": "Vocabulary: Off to the shop",
       "words": [
         {
@@ -951,8 +951,8 @@
       ]
     },
     {
-      "id": "unit-6",
-      "title": "Unit 6 · Animals in danger",
+      "id": "unit-5",
+      "title": "Unit 5 · Animals in danger",
       "note": "Vocabulary: Animals in danger",
       "words": [
         {
@@ -1174,8 +1174,8 @@
       ]
     },
     {
-      "id": "unit-7",
-      "title": "Unit 7 · Staying healthy",
+      "id": "unit-6",
+      "title": "Unit 6 · Staying healthy",
       "note": "Vocabulary: Staying healthy",
       "words": [
         {
@@ -1385,8 +1385,8 @@
       ]
     },
     {
-      "id": "unit-8",
-      "title": "Unit 8 · Curtain up!",
+      "id": "unit-7",
+      "title": "Unit 7 · Curtain up!",
       "note": "Vocabulary: Curtain up!",
       "words": [
         {
@@ -1548,8 +1548,8 @@
       ]
     },
     {
-      "id": "unit-9",
-      "title": "Unit 9 · Let’s get creative!",
+      "id": "unit-8",
+      "title": "Unit 8 · Let's get creative!",
       "note": "Vocabulary: Let’s get creative!",
       "words": [
         {
@@ -1771,8 +1771,8 @@
       ]
     },
     {
-      "id": "unit-10",
-      "title": "Unit 10 · Into the wild",
+      "id": "unit-9",
+      "title": "Unit 9 · Into the wild",
       "note": "Vocabulary: Into the wild",
       "words": [
         {
@@ -1952,8 +1952,8 @@
       ]
     },
     {
-      "id": "unit-11",
-      "title": "Unit 11 · Learning Club",
+      "id": "supplementary",
+      "title": "Supplementary · Language Boosters",
       "note": "Vocabulary: Learning Club",
       "words": [
         {

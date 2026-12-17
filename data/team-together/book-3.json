@@ -4,8 +4,8 @@
   "subtitle": "Team Together · Level 3",
   "groups": [
     {
-      "id": "unit-1",
-      "title": "Unit 1 · Starter",
+      "id": "starter",
+      "title": "Starter · New neighbours",
       "note": "Vocabulary: Starter",
       "words": [
         {
@@ -227,8 +227,8 @@
       ]
     },
     {
-      "id": "unit-2",
-      "title": "Unit 2 · New School",
+      "id": "unit-1",
+      "title": "Unit 1 · New School",
       "note": "Vocabulary: New School",
       "words": [
         {
@@ -378,8 +378,8 @@
       ]
     },
     {
-      "id": "unit-3",
-      "title": "Unit 3 · Picnic time!",
+      "id": "unit-2",
+      "title": "Unit 2 · Picnic time!",
       "note": "Vocabulary: Picnic time!",
       "words": [
         {
@@ -601,8 +601,8 @@
       ]
     },
     {
-      "id": "unit-4",
-      "title": "Unit 4 · Along the river",
+      "id": "unit-3",
+      "title": "Unit 3 · Along the river",
       "note": "Vocabulary: Along the river",
       "words": [
         {
@@ -896,8 +896,8 @@
       ]
     },
     {
-      "id": "unit-5",
-      "title": "Unit 5 · All about jobs",
+      "id": "unit-4",
+      "title": "Unit 4 · All about jobs",
       "note": "Vocabulary: All about jobs",
       "words": [
         {
@@ -1143,8 +1143,8 @@
       ]
     },
     {
-      "id": "unit-6",
-      "title": "Unit 6 · Hobbies",
+      "id": "unit-5",
+      "title": "Unit 5 · Hobbies",
       "note": "Vocabulary: Hobbies",
       "words": [
         {
@@ -1366,8 +1366,8 @@
       ]
     },
     {
-      "id": "unit-7",
-      "title": "Unit 7 · Our town",
+      "id": "unit-6",
+      "title": "Unit 6 · Our town",
       "note": "Vocabulary: Our town",
       "words": [
         {
@@ -1571,8 +1571,8 @@
       ]
     },
     {
-      "id": "unit-8",
-      "title": "Unit 8 · In Roman times",
+      "id": "unit-7",
+      "title": "Unit 7 · In Roman times",
       "note": "Vocabulary: In Roman times",
       "words": [
         {
@@ -1812,8 +1812,8 @@
       ]
     },
     {
-      "id": "unit-9",
-      "title": "Unit 9 · Let's celebrate",
+      "id": "unit-8",
+      "title": "Unit 8 · Let's celebrate!",
       "note": "Vocabulary: Let's celebrate",
       "words": [
         {
@@ -2101,8 +2101,8 @@
       ]
     },
     {
-      "id": "unit-10",
-      "title": "Unit 10 · Holiday time",
+      "id": "unit-9",
+      "title": "Unit 9 · Holiday time!",
       "note": "Vocabulary: Holiday time",
       "words": [
         {
@@ -2318,8 +2318,8 @@
       ]
     },
     {
-      "id": "unit-11",
-      "title": "Unit 11 · Transport",
+      "id": "supplementary",
+      "title": "Supplementary · Transport and Festivals",
       "note": "Vocabulary: Transport",
       "words": [
         {

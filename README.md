@@ -5,7 +5,7 @@ A static, zero-build vocabulary site:
 | Series | Structure |
 | --- | --- |
 | **Cambridge** | Starters · Movers · Flyers · KET · PET · FCE · IELTS Vocabulary (supplemental) |
-| **Team Together** | Books 1–5, each split into units |
+| **Team Together** | Books 1–5, each with 9 numbered units; starters and supplements labeled separately |
 | **Crest Science** | Grade 1 Star Awards · Grade 2 Star Awards Plus · Grade 3 Super Star Award · Grade 4 Super Star Awards Plus · Grade 5 Discovery Award |
 | **ESL** | Grade 1–5 × Semester 1–2, each split into units (keeps 核心话题 / 句型 / 语法 per unit) |
 
@@ -157,7 +157,9 @@ Useful if you'd rather keep one big source of truth (or want to bulk-import a CS
 
 Cambridge lists are organised against the published Cambridge English vocabulary ranges (Starters / Movers / Flyers / A2 Key / B1 Preliminary / B2 First). KET, PET and FCE here are starter sets — the official lists are much longer, so extend them from your own teaching material.
 
-Team Together and Crest Science word lists are **not** included: those are copyrighted coursebooks, so the unit skeletons are empty on purpose. Paste your own lists in through Word Studio or the JSON files.
+Team Together and Crest Science are copyrighted coursebooks. This site contains vocabulary data, not full coursebook pages; verify you have permission before publishing source-derived material.
+
+Team Together unit names and ordering follow the nine numbered units in each supplied Pupil's Book. Starter, language booster, festival, and cross-curricular vocabulary is kept in separately labeled groups.
 
 The ESL section is built from `ESL知识清单.docx` — Grade 1–5, Semester 1–2, 66 units, 581 entries. Each unit keeps its 核心话题 / 句型 / 语法 as unit metadata. Words are English-only (the source has no Chinese), so the 中文 column is hidden for those lists; add translations in Word Studio if you want them shown. Obvious typos in the source were corrected (`giraff`→`giraffe`, `solder`→`soldier`, `flish`→`fish`, `walk head`→`walk ahead`).
 
